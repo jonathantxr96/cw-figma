@@ -29,4 +29,5 @@ Para regras completas de design (DS Chef, superfícies, tokens, handoff), carreg
 ## Arquivos
 
 Catálogo dos arquivos, páginas e bibliotecas: `docs/arquivos-cw.md`. Atualize quando descobrir página ou chave nova.
+Regras de implementação de tabela (DS Chef): `docs/regras-tabela.md`. Ler antes de mexer em qualquer tabela.
 Snippets reutilizáveis para `figma_execute`: `snippets/`.
