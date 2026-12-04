@@ -1,7 +1,7 @@
 # CW Figma · workspace de Product Design da Cardápio Web
 
 Workspace para trabalhar os arquivos Figma do time Cardápio Web (CW) pelo **figma-console MCP (Desktop Bridge)**.
-Para regras completas de design (DS Chef, superfícies, tokens, handoff), carregue a skill `pdcw` no início da sessão.
+**Sempre carregar a skill `pdcw` antes de ler ou mexer em qualquer protótipo, tela, tabela ou componente Figma da CW**, inclusive em follow-ups curtos. Boas práticas mais atuais: antes de mexer numa família de componente, reler a documentação dela no DS Chef (está em WIP); `docs/` guarda resumos datados, não a fonte da verdade. Versão atualizada da skill para subir no claude.ai: `skill/pdcw/`.
 
 ## Conexão (sempre primeiro)
 
