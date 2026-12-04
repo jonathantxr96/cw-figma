@@ -52,3 +52,17 @@ Registrar aqui cada chave de set/variante descoberta (nome · key · onde foi us
 
 | Componente | Key do set | Observação |
 |---|---|---|
+| Card/Base | `5270c6c0030ffea08aa10604fbda09418fae7da4` | Variante `☰ Padding=Flush, ◇ State=Default` para tabela. Slots ⇄ Header, ⇄ Body, ⇄ Footer. Receita: DS node `3398:143854`. (Há um Card/Base antigo no Portal, key `d7850763…`, com variantes Interaction: não usar.) |
+| Table 2/CardHeader | `48be9e3bbe7d62bbb22ad1464461955504398e59` | Title, Subtitle, Action 1/2 (Button aninhado) |
+| Table 2/DataHeaderRow | `c39658fcbe079bfc16e8bfa3c87486e8f380c157` | Fill White/Gray; slot ⇄ Cells; desligar Show Selection |
+| Table 2/HeaderCell | `d0a5dfafbacb19a8110c2082141efeda513c5709` | Type Text/Number |
+| Table 2/HeaderCellSort | `fa5c147c8b9c905a22f8b28c6c1e69035b773cce` | Type × Mode (None/Asc/Desc) × State |
+| Table 2/DataRow | `d321be9318edf49edb5587d8820203d16fec7f05` | Density 44/52 × State; slot ⇄ Cells; Show Divider (desligar na última) |
+| Table 2/Cell | `d9f395e3fa6728294d687b0664ca4ef8dc54adc8` | Text, Text 2 Lines, Date, Currency (In/Out), Percent, Status, Action, Paid, More, Selection, Switch, Number. Padding horizontal `spacing/inset-sm` |
+| Table 2/DataTotalRow | `141bddffa6b942c44b0e3d1407e6797a7ac14311` | Linha de total no fim do body |
+| Table 2/Footer | `9c99b4405d90db3f757dcf391af967605f981993` | Total / Pagination |
+| Table 2/Status | `b08be5c2035d92dc912c42d67fe5547a0c91d37b` | Neutral, Warning, Error, Brand |
+| Table 2/Table | `4c7c0438c4bc789e4b22f4b40714df8528e3558a` | Tabela monolítica antiga; preferir a receita Card/Base + Table 2 |
+| Button | `4534b81b50c4f20997de973b097aec990b3f672c` | |
+| IconButton | `61dfbf66e24ef19752a6da3b5dd50a5b3c37c0a7` | |
+| Switch | `7ee0fece2086e7607c31d9aee2ec3388be78c2ff` | |
