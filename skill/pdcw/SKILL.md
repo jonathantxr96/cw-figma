@@ -196,7 +196,7 @@ Fonte: DS Chef, section `🚧 WIP · 06 · Table — documentação (01/12/2026)
 - A documentação diz `Card/Header` quando há até 1 ação, mas a ação dele é Button Link XS; a decisão do Jonathan vence (conflito registrado; a regra do DS é leitura da gestão a confirmar com o Mailton).
 - Título, subtítulo e CTA que estão soltos acima da tabela na tela (ex.: frame `caixas-header`, `g` com título e subtítulo, botão do `PageHeader`) **entram no cabeçalho do card**; o original é ocultado e renomeado `❌ DEPRECATED`. Se o CTA vier de um componente (ex.: `PageHeader`), desligar pela propriedade dele (`❖ Show Primary`), não por override de camada.
 
-**Altura da linha (decisão do Jonathan, 04/12/2026)**: nas telas do Portal, mesmo em card, a linha usa a altura máxima da doc, `Table 2/DataRow` ◇ Density=**52** (célula 44 + `spacing/inset-xs` 4 em cima e embaixo), porque a de 44 ficou apertada. Cabeçalho de colunas segue White 36 em card. Conflito com a doc (44 em card) registrado.
+**Altura da linha (decisão do Jonathan, 04/12/2026)**: nas telas do Portal, mesmo em card, a linha usa a altura máxima da doc, `Table 2/DataRow` ◇ Density=**52** (célula 44 + `spacing/inset-xs` 4 em cima e embaixo), porque a de 44 ficou apertada. O cabeçalho de colunas acompanha: ◇ Fill=**Gray** (`surface/background`), 36, como na tabela de tela cheia, já que essas tabelas são o conteúdo principal da tela. Conflito com a doc (44 e White em card) registrado.
 
 **Montagem (inviável)**
 1. **Coluna alinhada ao cabeçalho** (Mailton, 01/12): cabeçalho, linhas e total com a mesma largura total; cada coluna começa no mesmo x e tem a mesma largura em todos. Conferir por script (x e largura de cada célula) antes de mostrar.
@@ -216,7 +216,7 @@ Fonte: DS Chef, section `🚧 WIP · 06 · Table — documentação (01/12/2026)
 
 **Pegadinhas de API**: encaixes (⇄) são nós SLOT: dá para esvaziar (`remove`) e pôr filhos (`appendChild`/`insertChild`); `clone()` de linha dentro de instância gera instância solta com os overrides; `findAll` dentro de algumas instâncias de `Table 2/Table` quebra com "node does not exist" (sublayer órfão): ler filhos diretos em vez de `findAll` nelas; esconder camada de componente ligada a propriedade booleana muda a propriedade (preferir `setProperties`).
 
-**Auditoria de tabela antes de mostrar** (relatar os números): vão `spacing/gap-sm` em todos os encaixes; cabeçalho White em card; 0 divergência de x/largura entre cabeçalho e linhas; 0 coluna com alinhamento trocado (Number ↔ Currency/Number/Percent/Actions); 0 texto truncado; última linha sem divisória; nenhuma linha abaixo de 52 e nenhuma célula abaixo de 44; cabeçalho sem quebra (36); CTA Primary; conteúdo posto em slot com 0 valor solto.
+**Auditoria de tabela antes de mostrar** (relatar os números): vão `spacing/gap-sm` em todos os encaixes; cabeçalho Gray 36 nas tabelas do Portal (Regra 6, altura da linha); 0 divergência de x/largura entre cabeçalho e linhas; 0 coluna com alinhamento trocado (Number ↔ Currency/Number/Percent/Actions); 0 texto truncado; última linha sem divisória; nenhuma linha abaixo de 52 e nenhuma célula abaixo de 44; cabeçalho sem quebra (36); CTA Primary; conteúdo posto em slot com 0 valor solto.
 
 **Pendências declaradas pelo DS**: estado misto do "selecionar todos"; loading na linha genérica; tabular-nums no Number; peça de celular; contraste do cinza e do desabilitado não medidos; vão 0/8/16; Card/Header × Table 2/CardHeader.
 
