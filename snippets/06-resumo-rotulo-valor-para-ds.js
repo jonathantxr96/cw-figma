@@ -2,7 +2,7 @@
 // em Card/Base Flush + Table 2/CardHeader (sem ação) + DataHeaderRow Gray + DataRow 52 + DataTotalRow 52.
 // Colunas: rótulo (elástica, Text) e Valor (100 nos cards de 311, para o título da 1ª coluna caber em uma linha; Currency / Currency In se verde / Currency Out se vermelho; header Number).
 // A primeira linha depois do divisor vira DataTotalRow. "detalhe · ..." ganha recuo pelo token do respiro da linha.
-// COLS: rótulo da 1ª coluna por nome do card (inferido, a validar).
+// COLS: rótulo da 1ª coluna por nome do card (aprovados pelo Jonathan em 04/12/2026).
 const IDS = [];
 const DATE = '04/12/2026';
 const COLS = { 'Valores em dinheiro': 'Movimentação', 'Vendas por forma de pagamento': 'Forma de pagamento', 'Vendas por tipo de pedido': 'Tipo de pedido' };
