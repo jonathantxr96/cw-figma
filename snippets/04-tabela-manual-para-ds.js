@@ -76,7 +76,7 @@ for (const id of IDS) {
       if (c.type === 'TEXT') {
         n = cellV.createInstance(); rs.appendChild(n);
         n.setProperties({ [pk(n, '✎ Text')]: c.characters }); n.name = colName;
-        const t = n.findOne(x => x.type === 'TEXT'); t.textTruncation = 'DISABLED'; t.maxLines = null; t.textAutoResize = 'HEIGHT';
+        const t = n.findOne(x => x.type === 'TEXT'); t.textAutoResize = 'HEIGHT'; t.maxLines = 1; t.textTruncation = 'ENDING'; /* 1 linha + Tooltip no hover (Jonathan, 04/12/2026) */
         n.layoutSizingVertical = 'HUG';
       } else {
         if (c.type === 'FRAME') { n = c.clone(); rs.appendChild(n); }

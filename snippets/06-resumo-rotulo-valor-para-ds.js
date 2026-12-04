@@ -68,7 +68,7 @@ for (const id of IDS) {
     const rs = r.children.find(c => c.type === 'SLOT'); rs.children.forEach(c => c.remove()); rs.setBoundVariable('itemSpacing', gap);
     const c1 = V('cell', '☰ Type=Text').createInstance(); rs.appendChild(c1);
     c1.setProperties({ [pk(c1, '✎ Text')]: it.label }); c1.name = col1; c1.layoutSizingHorizontal = 'FILL';
-    const t = c1.findOne(x => x.type === 'TEXT'); t.textTruncation = 'DISABLED'; t.maxLines = null; t.textAutoResize = 'HEIGHT';
+    const t = c1.findOne(x => x.type === 'TEXT'); t.textAutoResize = 'HEIGHT'; t.maxLines = 1; t.textTruncation = 'ENDING'; /* 1 linha + Tooltip no hover (Jonathan, 04/12/2026) */
     const c2 = V('cell', '☰ Type=' + it.kind).createInstance(); rs.appendChild(c2);
     c2.setProperties({ [pk(c2, '✎ Amount')]: it.value }); c2.name = 'Valor'; c2.layoutSizingHorizontal = 'FIXED'; c2.resize(VALW, c2.height);
     rowsMade.push({ r, c1, c2, detail: it.detail });

@@ -23,7 +23,7 @@ Cinza dentro de card não; branco em tela cheia não (gestão, a confirmar com o
 6. **Coluna de ações** reserva a mesma largura no cabeçalho, na linha e no total.
 7. **Divisória**: ligada entre linhas, **desligada na última** antes do total, do rodapé ou do fim do card.
 8. **Seleção**: `❖ Show Selection` ligado junto no cabeçalho, em todas as linhas e no total, ou as colunas desalinham 32.
-9. **Sem texto truncado** (0 nos cards e telas do DS). Quebra de linha em vez de reticências.
+9. **Dado em 1 linha com reticências** (Jonathan, 04/12/2026; a doc do DS diz "0 truncado", conflito registrado): `maxLines 1` + `textTruncation ENDING` em todo texto de dado; texto completo no `Tooltip` (DS) ao passar o mouse e no foco. Célula FIXED 44 (Text 2 Lines 52).
 10. **Tamanho de texto** (Mailton): web 14 padrão; 12 só em caption, selo de situação, segunda linha, contagem e total do rodapé.
 11. **Larguras de referência das células**: Text 120 · Text 2 Lines 184×52 · Date 104 · Currency 116 · Percent 116 · Status 112 · Action 100 · Paid 100 · More 32 · Selection 32 · Switch 48 · Number 80 (mínimo 72) · Actions 112 · Icon Text 171.
 12. **Estados em card**: carregando = 3 `DataRow` 44 com barras skeleton/base (3ª sem divisória); vazio e erro = `Card/State/Empty` e `Card/State/Error` MD. Cabeçalho de colunas visível em vazio, erro e carregando.

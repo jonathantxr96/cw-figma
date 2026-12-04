@@ -76,7 +76,7 @@ for (const id of IDS) {
       } else {
         n = cellOf(kind === 'Actions' ? 'Actions' : kind).createInstance(); rs.appendChild(n);
         const txt = c.type === 'TEXT' ? c.characters : (c.findOne ? (c.findOne(x => x.type === 'TEXT') || {}).characters : '');
-        if (kind === 'Text') { n.setProperties({ [pk(n, '✎ Text')]: txt }); const t = n.findOne(x => x.type === 'TEXT'); t.textTruncation = 'DISABLED'; t.maxLines = null; t.textAutoResize = 'HEIGHT'; }
+        if (kind === 'Text') { n.setProperties({ [pk(n, '✎ Text')]: txt }); const t = n.findOne(x => x.type === 'TEXT'); t.textAutoResize = 'HEIGHT'; t.maxLines = 1; t.textTruncation = 'ENDING'; /* 1 linha + Tooltip no hover (Jonathan, 04/12/2026) */ }
         if (kind === 'Date') n.setProperties({ [pk(n, '✎ Date')]: txt });
         if (kind === 'Currency') n.setProperties({ [pk(n, '✎ Amount')]: txt });
         if (kind === 'Status') { const st = n.children[0]; st.setProperties({ [pk(st, '✎ Label')]: txt, [pk(st, '☰ Type')]: 'Brand' }); }
