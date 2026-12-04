@@ -3,6 +3,10 @@
 Workspace para trabalhar os arquivos Figma do time Cardápio Web (CW) pelo **figma-console MCP (Desktop Bridge)**.
 **Sempre carregar a skill `pdcw` antes de ler ou mexer em qualquer protótipo, tela, tabela ou componente Figma da CW**, inclusive em follow-ups curtos. Boas práticas mais atuais: antes de mexer numa família de componente, reler a documentação dela no DS Chef (está em WIP); `docs/` guarda resumos datados, não a fonte da verdade. Versão atualizada da skill para subir no claude.ai: `skill/pdcw/`.
 
+## Commit automático (autorizado)
+
+Autorização permanente do Jonathan (04/12/2026): toda melhoria neste workspace (docs, snippets, skill `pdcw`, CLAUDE.md) é commitada na hora, sem perguntar, com mensagem em pt-BR que diga o que mudou. Se a skill mudar, regerar `skill/pdcw.zip` antes do commit. Push e remoto continuam só com pedido explícito.
+
 ## Conexão (sempre primeiro)
 
 1. Figma Desktop aberto no arquivo de trabalho, com o plugin **Desktop Bridge** rodando (Plugins > Development > Figma Desktop Bridge; manifest em `~/.figma-console-mcp/plugin/manifest.json`).
