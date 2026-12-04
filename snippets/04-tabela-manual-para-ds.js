@@ -1,6 +1,9 @@
 // figma_execute (timeout 120000) · converte tabelas montadas à mão (frame vertical com "linha · cabeçalho" + "linha · X")
 // em Card/Base (Flush) + Table 2/DataHeaderRow + Table 2/DataRow do DS Chef.
 // Original fica oculto e renomeado ❌ DEPRECATED no mesmo lugar. Preencha IDS.
+// Cabeçalho: se o irmão visível logo acima for 'caixas-header' ou 'g' (título, subtítulo, Button),
+// ele vira Table 2/CardHeader (CTA na Action 1, à direita, alinhado ao título) e o bloco original é ocultado.
+// Chave do CardHeader: 48be9e3bbe7d62bbb22ad1464461955504398e59 (variante '◇ State=Rest').
 const IDS = [];
 const DATE = '04/12/2026';
 const K = { card: '5270c6c0030ffea08aa10604fbda09418fae7da4', hdr: 'c39658fcbe079bfc16e8bfa3c87486e8f380c157', row: 'd321be9318edf49edb5587d8820203d16fec7f05', cell: 'd9f395e3fa6728294d687b0664ca4ef8dc54adc8', hcell: 'd0a5dfafbacb19a8110c2082141efeda513c5709' };
