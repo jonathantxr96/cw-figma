@@ -16,7 +16,7 @@ Cinza dentro de card não; branco em tela cheia não (gestão, a confirmar com o
 ## Regras de montagem
 
 1. **Coluna alinhada ao cabeçalho** (Mailton, 01/12): cabeçalho e linha com a mesma largura total; cada coluna começa no mesmo x e tem a mesma largura no cabeçalho, nas linhas e no total.
-2. **Número à direita nos dois**: célula `Currency` / `Currency In` / `Currency Out` / `Number` / `Percent` com `HeaderCell` ou `HeaderCellSort` **☰ Type=Number**. Texto à esquerda com Type=Text.
+2. **Número à direita nos dois**: célula `Currency` / `Currency In` / `Currency Out` / `Number` / `Percent` com `HeaderCell` ou `HeaderCellSort` **◇ Align=Right**. Texto à esquerda com ◇ Align=Left. (07/12/2026: o HeaderCell perdeu o ☰ Type Text/Number e virou ◇ Align=Left/Center/Right; a Cell é ☰ Type × ◇ Density=44|60; a DataRow é ◇ Density=44|60 × ◇ State.)
 3. **Vão entre colunas 0** (peças do DS de 04/12/2026): o respiro é o de dentro da célula (`spacing/inset-md-plus` 20 de cada lado). Célula 60 (Text 2 Lines 80), cabeçalho 44, linha sem padding. A doc da Table ainda mostra 36/44/52: valem as peças.
 4. **Uma coluna elástica** (FILL); as demais com largura fixa definida pela tela.
 5. **Célula = componente base**: Button XS, IconButton SM, Checkbox XS, Switch SM, etiqueta. Não redesenhar. Ações: `Cell Actions` (1 a 3 IconButton SM); mais que 3 vai para `Cell More`.
