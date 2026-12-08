@@ -143,6 +143,14 @@ Restrições por superfície:
 
 Card que mistura os dois: rotular explicitamente o que é `[AS IS]` e o que é `[TO BE]`.
 
+## ⚠ Regra número 3b · Estrutura de página do Portal (casca do DS Chef)
+
+Decisão do Jonathan (08/12/2026): toda tela web do Portal segue a casca do frame E1 do DS Chef (node `3398:125202` em 1440, `3398:126571` em 1280; página "🚧 WIP ▸ Table", section 05 · Lançamentos). O painel cinza de conteúdo **sobe para a linha da topbar**: a busca e os seletores ficam dentro dele. Isso é o padrão, não um defeito.
+- Frame vertical com fill `surface/elevated`: `Topo · mestre` (64; pad `spacing/inset-sm` em cima e à direita; 244 à esquerda; traço de baixo 1 `surface/brand-subtle`; `Logo` Wordmark Inline Purple ABSOLUTE em 32,30 com 170×20) com a `Cabeça do painel` (fill `surface/background`, cantos de cima `radius/media`, pad lateral `spacing/inset-lg`: Busca 400×32 + Guia de configuração, Recebendo pedidos, sino e conta) e `Corpo` (fill `surface/chrome`, pad direita `spacing/inset-sm`, gap `spacing/gap-xs`) com `Menu · mestre` (240; pad `inset-lg`/`inset-sm-plus`/`inset-sm`; gap `gap-lg`; cartão da loja, Principal, Grupos, Configurações) e o painel de conteúdo (fill `surface/background`, cantos de baixo `radius/media`, traço 1 nos lados e embaixo, pad `spacing/inset-lg`, gap `spacing/gap-xl`).
+- Item ativo do menu: fill `surface/brand-subtle`, `radius/control`, texto `action/link`, ícone Weight=Fill. Telas de Caixa ativam "Operação".
+- Não há componente de casca no DS (TopBar e NavBar são do Tablet de Mesa). Na página Múltiplos caixas a casca é frame montado com instâncias do DS; ao criar tela nova, clonar `Topo · mestre` e `Menu · mestre` de uma tela pronta. Os componentes locais antigos `App · Header` e `Sidebar` (main em página DEPRECATED, centenas de instâncias) não se editam.
+- Text styles da casca: `control/sm` (itens e loja), `text/paragraph`, `text/caption`, `control/xs` (selo). Os `_doc/*` da referência são de documentação e não se importam.
+
 ## ⚠ Regra número 4 · Ler a demanda e cobrir a operação real
 
 Antes de desenhar, ler a demanda (task, HU, PRD, blueprint, conversa com produto) e listar caminho feliz, caminho triste, estados vazios e variações de conteúdo. Food service tem muitos casos de borda que a demanda raramente escreve. Checklist mínimo, aplicar o que couber:
