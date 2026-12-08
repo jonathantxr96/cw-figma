@@ -264,6 +264,7 @@ Fonte: DS Chef, section `🚧 WIP · 06 · Table — documentação (01/12/2026)
 - **Não decidir regra de negócio sozinho** (preço de meio a meio, taxa, cancelamento, cupom, cashback, permissão): marcar "a validar com Produto".
 - **Protótipo não mente**: só ligar interação quando o destino existe de verdade, e dizer ao Jonathan o que ficou sem.
 - **Sem travessão** em UI e documentos (usar "·", vírgula ou dois-pontos), mesmo onde nomes antigos da CW usam "—". pt-BR, UTF-8, maiúscula no início de frase.
+- **Copy neutra em gênero ao falar com quem usa** (decisão do Jonathan, 08/12/2026): o usuário pode ser homem ou mulher, então adjetivo ou particípio que se refere a "você" vai sempre com as duas formas, como "atrelado(a)", "conectado(a)", "bem-vindo(a)". Quando der, prefira reescrever sem flexão ("Seus caixas: Balcão e Salão"). Nome de pessoa específica no mockup segue o gênero dela.
 - **Sem lorem ipsum nem placeholder** em nada que produto ou dev vá ver, inclusive estados internos de componentes que aparecem no Present.
 - **Não criar protótipo navegável por conta própria**: construir no handoff e replicar só quando ele mandar.
 - **Nunca deletar e recriar frames de tela do protótipo** (reactions externas morrem); atualizar por swapChildren (§4).
