@@ -5,3 +5,4 @@
 node_modules/
 exports/
 .claude/settings.local.json
+.playwright-mcp/
