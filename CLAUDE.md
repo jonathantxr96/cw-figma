@@ -7,6 +7,10 @@ Workspace para trabalhar os arquivos Figma do time Cardápio Web (CW) pelo **fig
 
 Autorização permanente do Jonathan (04/12/2026): toda melhoria neste workspace (docs, snippets, skill `pdcw`, CLAUDE.md) é commitada na hora, sem perguntar, com mensagem em pt-BR que diga o que mudou. Se a skill mudar, regerar `skill/pdcw.zip` antes do commit. Push e remoto continuam só com pedido explícito.
 
+## Orçamento de contexto (antes de executar)
+
+Antes de iniciar qualquer comando ou atividade, estimar o contexto já usado mais o custo da execução. Se for passar de 80% ou chegar perto, não começar: documentar o que faltar em `docs/sessoes/`, commitar e pedir ao Jonathan para rodar `/compact` (só ele dispara), ou fazer a passagem de sessão se a conversa já compactou. Detalhes na Regra 00.1 da skill `pdcw`.
+
 ## Conexão (sempre primeiro)
 
 1. Figma Desktop aberto no arquivo de trabalho, com o plugin **Desktop Bridge** rodando (Plugins > Development > Figma Desktop Bridge; manifest em `~/.figma-console-mcp/plugin/manifest.json`).

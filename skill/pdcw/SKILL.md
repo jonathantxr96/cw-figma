@@ -20,6 +20,17 @@ Decisão do Jonathan (04/12/2026):
 - **Boas práticas mais atuais, sempre lidas da fonte**: a documentação do DS Chef está em refino (páginas `🚧 WIP`). Antes de montar ou alterar uma família de componente (tabela, card, campo, modal…), reler a documentação dela no DS Chef (página do componente e quadros de uso) e comparar com o que esta skill diz. Se a documentação mudou, vale a documentação mais nova, e a diferença vira proposta de atualização desta skill (com data).
 - Decisão explícita do Jonathan vence a documentação do DS quando as duas conflitam; registrar o conflito na resposta e aqui.
 
+## ⚠ Regra número 00.1 · Orçamento de contexto antes de executar
+
+Decisão do Jonathan (08/12/2026): **antes de iniciar qualquer comando ou atividade, olhar o consumo de tokens e de contexto da conversa.**
+- **Estimar o custo da execução** antes de começar: quantos `figma_execute`, screenshots (cada um pesa muito), leituras de documentação do DS e arquivos grandes ela vai pedir. Varredura de section, passe em várias telas ou leitura de vários quadros do DS é execução cara.
+- **Se o uso atual somado à execução for passar de 80% do contexto, ou chegar perto disso, não começar.** Parar antes do primeiro passo e:
+  1. registrar o estado em `docs/sessoes/AAAA-MM-DD-<tema>.md` (se houver trabalho desta conversa que ainda não está documentado) e commitar;
+  2. no Claude Code, pedir ao Jonathan, em uma linha, para rodar `/compact` (o comando é dele: o Claude não consegue disparar o `/compact` sozinho), dizendo o que será executado depois; ou, se a conversa já compactou uma vez, seguir a passagem de sessão da §7 item 6 (sessão filha com contexto limpo);
+  3. retomar a execução só depois do `/compact` ou na sessão filha.
+- **Sinais para checar**: aviso do sistema sobre contexto, conversa que já compactou, muitas screenshots e retornos longos de execute na conversa, ou o comando `/context` quando o Jonathan o rodar. Sem número exato à vista, estimar pelo tamanho da conversa e errar para o lado de compactar.
+- Durante a execução, preferir retornos curtos (`figma_execute` devolvendo só ids e contagens, screenshot em escala menor) para não estourar no meio do passe. Execução que cair no meio por falta de contexto deixa o Figma pela metade: por isso o orçamento vem antes.
+
 ## ⚠ Regra número 0 · Autocontexto: o que se sabe e o que falta confirmar
 
 Tudo marcado **[a confirmar]** NÃO é fato interno: não construir em cima disso sem perguntar ao Jonathan. Quando ele responder, propor atualização desta skill, do `references/cardapio-web-contexto.md` e do doc de contexto do Projeto, se houver.
