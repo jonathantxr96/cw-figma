@@ -21,6 +21,10 @@ Autorização permanente do Jonathan (04/12/2026): toda melhoria neste workspace
 - Screenshot depois de compor e de corrigir. Não confiar só no retorno do execute.
 - Passe grande (mais de 1 set, mais de 10 nós ou variables): `figma.saveVersionHistoryAsync` com versão nomeada antes e depois.
 
+## Passagem de sessão (antes de compactar)
+
+Conversa longa (perto de compactar ou já compactada) + pedido novo de trabalho: documentar a sessão em `docs/sessoes/AAAA-MM-DD-<tema>.md` (modelo em `docs/sessoes/_modelo.md`), commitar e abrir uma sessão filha com contexto limpo (`start_session`, context "fresh") cujo brief manda carregar a `pdcw`, ler esse doc e conferir os nós no Figma antes de escrever. Ao começar trabalho que continua outra sessão, procurar primeiro em `docs/sessoes/`.
+
 ## Limites (conteúdo, não permissão)
 
 - Sections `READY_FOR_DEV` e páginas `📬 DEV` estão congeladas.
