@@ -47,3 +47,5 @@ Fora do escopo, não mexido:
 ## Padrão de espaçamento do body dos dialogs (09/12, pedido do Jonathan)
 
 Referência: body da CX-02 (`I40008459:24044;3367:117817`): padding 16 em cima (`spacing/inset-md`), 24 nas laterais e embaixo (`spacing/inset-lg`), vão 16 (`spacing/gap-md`). Conferidos os 11 dialogs vivos da section (CX-02, 06, 06a, 06b, 06c, 09, 09a, 09b, 11, 11a, 14): todos já tinham o mesmo padding com as mesmas variables. Única divergência: CX-09a (`I40008489:44331;3367:117783`) com vão 24 ligado a `spacing/inset-lg`, trocado para `spacing/gap-md` (16) e o modal recentralizado. Sem versão nomeada (passe pequeno).
+
+**Atualização (09/12, Jonathan: "o inset do body dos modais tem que ser o inset-lg")**: o padrão passa a ser `spacing/inset-lg` (24) nos quatro lados do body, inclusive em cima (antes 16 com `spacing/inset-md`). Aplicado nos 11 dialogs vivos da section (CX-02, 06, 06a, 06b, 06c, 09, 09a, 09b, 11, 11a, 14) e cada modal recentralizado no frame. Vão entre campos continua `spacing/gap-md`. A CX-02 tinha edições à mão do Jonathan no modal (sem subtítulo, grupo com título e textos novos), mantidas.
