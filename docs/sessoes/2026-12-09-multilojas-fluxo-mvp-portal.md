@@ -1,0 +1,70 @@
+# Sessão · Multilojas · fluxo MVP do painel do franqueador no Portal (09/12/2026)
+
+Sessão filha aberta pela sessão do blueprint de Multilojas. Pedido: levar o blueprint da V1 (versão 1.1) para telas de produto no Portal.
+Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro e conferir no Figma se os nós abaixo ainda existem. O Figma é a verdade; este arquivo é o mapa.
+
+## 1 · Onde
+- Portal CW · FY2026.2 (`W81jTjB5rlvo9CmQ7H4Akz`), página `↳ 🚧 WIP - Múltiplas lojas` (`40008553:223744`). A página estava vazia (só o texto `label` e um `Text` vazio, intocados).
+- Section nova `🟡 01 · [TO BE] Fluxo MVP · painel do franqueador (blueprint V1.1, 09/12/2026)` · `40008553:239165` · x 0, y 120, 10960 × 1568.
+- Superfície Portal, modo `web` explícito na coleção `semantic` em todas as telas (herdado da casca clonada), 1280 de largura.
+- Fonte: board Discovery - Multilojas (`G7gikZKEyr9aEz1VRen5P1`), blueprint `26:622` versão 1.1 e Matriz `26:1066`. Lidos pelo MCP oficial, só leitura, porque o board não estava aberto no Bridge no começo.
+
+## 2 · Telas e notas (da esquerda para a direita, 1360 de passo, notas 40 abaixo)
+| Código | Tela | id | Notas | Blueprint |
+|---|---|---|---|---|
+| ML-01 | Estabelecimentos · lojas e licenças da rede | `40008553:239166` | `40008554:246711` | F1 · F2 · S1 |
+| ML-02 | Estabelecimentos · atribuir licença ao dono da franquia (modal) | `40008553:241689` | `40008554:246721` | S1 · I4 (lacuna 1) |
+| ML-03 | Estabelecimentos · plano e módulos da loja (modal) | `40008553:241992` | `40008554:246731` | F3 · B1 |
+| ML-04 | Pedidos da rede · tela única com alerta de novo pedido | `40008553:239900` | `40008554:246741` | F4 · F5 · S2 · L1 |
+| ML-05 | Desempenho da rede · relatório atual com as lojas somadas | `40008553:240233` | `40008554:246751` | F6 · S3 |
+| ML-06 | Faturas da rede · cobrança de cada franqueado | `40008554:244011` | `40008554:246761` | F7 · B2 · B3 |
+| ML-07 | Visão da loja · Sabor da Serra · Aldeota selecionada | `40008554:244695` | `40008554:246771` | F8 · L2 |
+| ML-08 | Portal do franqueado · cobrança da matriz recebida | `40008554:245133` | `40008554:246781` | B3 · S4 (lacuna 2) |
+
+As duas lacunas do blueprint entraram no fluxo: franqueador distribuindo licenças (ML-02) e franqueado recebendo a cobrança (ML-08). Precisam voltar ao board como passos novos se o Jonathan aprovar.
+
+## 3 · Regras aplicadas (decididas nas calls de 08/12 e 09/12)
+1. Painel do franqueador com 4 itens na sidebar: Estabelecimentos, Pedidos da rede, Desempenho, Faturas. Cartão da loja vira "Rede Sabor da Serra · Painel da rede · 8 lojas". Status da loja, Guia de configuração e Recebendo pedidos ocultos no modo rede (são da loja).
+2. Uma licença por loja, comprada pelo franqueador e atribuída ao dono da franquia (I4, R3).
+3. Franqueador muda plano e módulos sem parcerias (P1, B1).
+4. Alerta de novo pedido vale para todas as lojas na tela única (D1). Ação no pedido pelo perfil da loja (F5, P2): a seta da linha abre a loja.
+5. Desempenho reaproveita o relatório atual (I1).
+6. Financeiro da matriz cobra o franqueado; o pagamento aparece no sistema dele (B3, R2).
+7. V1 sem permissão por módulo; o franqueado vê tudo, menos faturamento (S4).
+
+## 4 · Padrões aplicados
+- Casca clonada da CX-05d (`40008490:199098`, Múltiplos caixas, intocada): `Topo · mestre`, `Corpo` > `Menu · mestre` + `Conteúdo`, `Cabeçalho` > `g` > PageHeader + subtítulo. Telas de loja (ML-07, ML-08) com a sidebar completa de produção.
+- Item ativo da sidebar: fill e texto do `Item · Caixa` (oculto no modo rede, usado como referência de estilo), ícone Weight=Fill.
+- DS Chef por instância: PageHeader, Card/Base + Card/Header (resumo), Table 2 (CardHeader, DataHeaderRow Fill=White, DataRow 44, Cell, HeaderCell, Status, Footer), InlineSelect, Checkbox, Select, Input, Modal 2 + Modal 2/Scrim, ícones Phosphor (Bell, Info, CaretRight). Breadcrumb é o local `Breadcrumb · proposta` já usado no arquivo (DS não tem).
+- Alerta: frame local da CX-05d recolorido de `feedback/warning-*` para `feedback/info-*` (variáveis importadas do DS), textos com os styles do CardHeader, contador vazio removido.
+- Notas: clone do `notas · CX-04` (anatomia da sessão de notas de Multicaixas): código, chip do blueprint, selo novo ou melhoria, fluxo e texto Quando aparece · O que faz · Regras · Aberto.
+- Auditoria da section: 0 texto sem style, 0 paint SOLID sem variável, 0 padding ou vão sem variável fora o `paddingLeft 244` do `Topo · mestre` (pendência já registrada da casca). 0 sobreposição entre filhos da section. Todas as telas com modo explícito.
+- Lojas, donos e números fictícios ("Rede Sabor da Serra", lojas por bairro de Fortaleza, Sobral e Eusébio).
+
+## 5 · Comparação com o blueprint
+- Bate: as 6 fases, os passos F1 a F8, L1, L2, S1 a S4, B1 a B3 e os conectores 2, 5, 7, 10, 12 e 14.
+- Não desenhado: login (é o atual do Portal; muda só o destino, nota da ML-01) e o seletor de loja aberto (é o atual; Painel da rede como primeira opção, nota da ML-07).
+- Valores: nenhum preço inventado. Valor de fatura e cobrança aparece como "A definir" (P4).
+
+## 6 · Pendências (a validar com Produto, registradas nas notas)
+1. P4 tamanho e preço dos pacotes; os números de licenças da ML-01 (7, 1, 2) são ilustrativos.
+2. Login com acesso de rede e de loja ao mesmo tempo: qual painel abre primeiro.
+3. Estabelecimentos substitui a Visão geral estabelecimentos que já existe (I2)?
+4. ML-02: quem cria a loja na rede antes da licença; sem licença livre (compra); trocar dono ou retirar licença; e-mail que já tem conta.
+5. ML-03: quando a mudança de plano ou módulo vale e entra na fatura; aviso ao franqueado; confirmação extra ao tirar módulo em uso.
+6. ML-04: som e repetição do alerta com várias lojas; alerta some sozinho; critério de atraso na rede.
+7. ML-05: quais blocos do relatório entram somados; cancelamento em número ou valor.
+8. ML-06: a tela mostra a fatura da CW para a matriz, a cobrança da matriz para o franqueado ou as duas; quem emite a nota fiscal; confirmação manual de pagamento.
+9. ML-07: aviso de visão da loja em todas as telas ou só na entrada; o franqueador vê o Financeiro da loja?
+10. ML-08: onde a tela mora (Administrativo é hipótese); se "menos faturamento" esconde esta tela; meio de pagamento (Pix, boleto) e quem confirma.
+11. Fora do escopo, para o DS (Mailton): breadcrumb segue local; alerta é frame local (não há instância do `Alert` do DS em uso no arquivo).
+
+## 7 · Erros desta sessão (não repetir)
+- O Bridge trocou o arquivo ativo para o board no meio da sessão: passar `fileKey` em todo `figma_execute`. O `figma_capture_screenshot` só fotografa o arquivo ativo; usei o `get_screenshot` do MCP oficial (só leitura) para conferir.
+- Prop de texto do `Table 2/Status` dentro da célula não pegou por `setProperties`: escrever direto no texto `label`.
+- Card de resumo "Diferença do dia" da CX-05d tem ícone e texto num frame: esvaziar o ⇄ Body e pôr o texto `valor` do primeiro card.
+- Tela com altura fixa: `Corpo` e `Conteúdo` precisam ficar FILL na vertical.
+
+## 8 · Commits e versões
+- Versões nomeadas: `Multilojas · fluxo MVP do painel do franqueador · antes · 09/12/2026` e `· depois ·`.
+- Commit: o desta sessão (sem push).

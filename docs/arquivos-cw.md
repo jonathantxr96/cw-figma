@@ -7,7 +7,7 @@ Inventário levantado pelo Desktop Bridge em 03/12/2026.
 | DS Chef · CW Design System | `9kpP0uFskxiEDYDX47I2wv` | Fonte da verdade de tokens e componentes. Só leitura (publish é do Mailton). |
 | Portal CW · FY2026.2 | `W81jTjB5rlvo9CmQ7H4Akz` | DesignOps (guidelines, templates responsivos, Matriz CSD), iniciativas do Portal e CW Store. |
 | Cardápio Digital · FY2026.2 | `QSWQtEeRH4uUNVayBMahWs` | Cardápio, App do Garçom, Tablet de mesa, alergênicos. Template de jornada: node `40008029:17957`. |
-| Discovery - Multilojas (FigJam) | `G7gikZKEyr9aEz1VRen5P1` | Board de discovery de Multilojas: sections 01 síntese da pesquisa, 02 Matriz CSD, 02b affinity map, 03 roteiro, 03c benchmarking, 04 AS IS, 05 síntese da call com Fernanda (`25:464`). |
+| Discovery - Multilojas (FigJam) | `G7gikZKEyr9aEz1VRen5P1` | Board de discovery de Multilojas: sections 01 síntese da pesquisa, 02 Matriz CSD, 02b affinity map, 03 roteiro, 03c benchmarking, 04 AS IS, 05 síntese da call com Fernanda (`25:464`), 06 blueprint da V1 (`26:620`, blueprint `26:622`). |
 
 Links:
 - https://www.figma.com/design/9kpP0uFskxiEDYDX47I2wv/DS-Chef---CW-Design-System
@@ -31,6 +31,7 @@ Links:
 | `40006940:16181` | ↳ [CW A.STORE] Pagamentos | 4 |
 | `40001003:158` | 📍 DESIGN (separador) | 0 |
 | `40007847:16` | ↳ 🚧 WIP - Múltiplos caixas | 2 |
+| `40008553:223744` | ↳ 🚧 WIP - Múltiplas lojas (fluxo MVP do franqueador, section `40008553:239165`, 09/12/2026) | 3 |
 | `40008209:63618` | ↳ 🚧 WIP - App do Garçom (Portal) 2 | 2 |
 | `40006893:29087` | ↳ 🚧 WIP 2.2 e 2.3 - CW STORE | 9 |
 | `40001003:155` | 🔬 DISCOVERY (separador) | 0 |
