@@ -68,3 +68,9 @@ As duas lacunas do blueprint entraram no fluxo: franqueador distribuindo licenç
 ## 8 · Commits e versões
 - Versões nomeadas: `Multilojas · fluxo MVP do painel do franqueador · antes · 09/12/2026` e `· depois ·`.
 - Commit: o desta sessão (sem push).
+
+## 9 · Próximo passo pedido pelo Jonathan (09/12/2026): ML-04 em kanban
+Feedback sobre a ML-04 (`40008553:239900`): "não curti. Essa visualização em lista é péssima visto que estamos EM UMA COZINHA E EXISTEM UMA PRODUÇÃO E/OU LOGÍSTICA ACONTECENDO. FAÇA UM BENCH NOS CONCORRENTES E OPTE PELO MODELO KANBAN".
+- Referência enviada: print do iFood Pedidos (gestor de pedidos). Cópia fora do repo, na pasta de notas da sessão: `side-session-notes/local_e56473e8-c676-428d-81a7-cb160e822063/print-ifood-pedidos-kanban.webp`. O que se vê: barra com Buscar e Filtros à esquerda; Configurações, tempo (25 min), modo Expedição, menu e tela cheia à direita. Coluna larga "Em preparo (0)" à esquerda e, à direita, empilhadas, "Pronto (0)", "Em rota (0)" e "Finalizados (0)", cada uma com contagem, recolher e estado vazio com ícone e frase.
+- A fazer: (1) bench do gestor de pedidos de concorrentes (iFood, Anota AI, Goomer, Saipos, Consumer, Delivery Much, Aiqfome; o que couber, só material público) focado em multilojas e kanban por status; (2) refazer a ML-04 como kanban por status, com a loja em cada card de pedido, o alerta que vale para todas as lojas e a ação pelo perfil da loja (F5); (3) a tabela atual sai: a versão em lista vira `❌ DEPRECATED - ...`, oculta, sem apagar; (4) atualizar a nota `40008554:246741` e este doc.
+- Colunas do Portal de hoje para alinhar: em produção, pronto, saiu para entrega, aguardando retirada, concluído, cancelado (configuráveis). Card de pedido segue o padrão de domínio da skill (§3: número, origem, tipo, cliente, itens, total, pagamento, tempo vs estimado com atraso, ação do próximo status), aqui somando a loja.
