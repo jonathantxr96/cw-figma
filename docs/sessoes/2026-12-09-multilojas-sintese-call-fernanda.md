@@ -11,24 +11,28 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro e conferir no 
 ## 2 · Lógica do arquivo
 Sections que já existiam (intocadas): `1:84` 01 Síntese da pesquisa · `1:544` 02 Matriz CSD · `2:973` 02b Affinity map · `1:678` 03 Roteiro da pesquisa · `4:1547` 03c Benchmarking · `1:889` 04 AS IS no Portal.
 
-Dentro de `25:464`, frame `sintese · refinamento com fernanda` (`25:465`, auto-layout vertical, padding 64, gap 40), na ordem:
+Dentro de `25:464`, frame `sintese · refinamento com fernanda` (`25:465`, auto-layout vertical, padding 64, gap 40), na ordem (versão enxuta, 09/12/2026):
 | Bloco | Nó | id |
 |---|---|---|
-| Cabeçalho | `sintese-header` | filho de `25:465` |
+| Cabeçalho | `sintese-header` | `25:466` |
 | Contexto e decisão (destaque lilás) | `card · contexto e decisao` | `25:470` |
-| Linha 1 | `linha · pesquisa e benchmark` | `25:474` |
-| Pesquisa com clientes (User Pilot): dores principais, peso médio, poucas menções | `card · pesquisa com clientes` | `25:475` |
-| Benchmark | `card · benchmark` | `25:515` |
-| Linha 2 | `linha · estoque e permissionamento` | `25:527` |
-| Estoque multilojas | `card · estoque multilojas` | `25:528` |
-| Permissionamento e billing (duas colunas) | `card · permissionamento e billing` | `25:539` |
-| Linha 3 | `linha · escopo e lacunas` | `25:565` |
+| Linha 1 | `linha · escopo e lacunas` | `25:565` |
 | Escopo da V1 (dentro / provavelmente fora) | `card · escopo da v1` | `25:566` |
 | Lacunas em aberto | `card · lacunas em aberto` | `25:595` |
-| Linha 4 | `linha · proximos passos` | `25:609` |
+| Linha 2 | `linha · permissionamento e estoque` | `25:527` |
+| Permissionamento e billing (duas colunas) | `card · permissionamento e billing` | `25:539` |
+| Estoque multilojas (só o modelo levantado na call) | `card · estoque multilojas` | `25:528` |
+| Linha 3 | `linha · proximos passos` | `25:609` |
 | Próximos passos (lilás, numerado) | `card · proximos passos` | `25:610` |
 
-153 nós no total dentro de `25:465`.
+101 nós dentro de `25:465`; section com 2048 × 1607.
+
+### Ajuste "só o que é novo" (pedido do Jonathan, 09/12/2026)
+"Muita coisa eu ja tinha documentado. Coloque só o que falta (que é o que defini na call com a Fernanda)."
+Saiu, porque já estava nas sections 01 a 04 (removido; a versão completa está no histórico como `Síntese call Fernanda · depois · 09/12/2026`):
+- `linha · pesquisa e benchmark` `25:474`, com `card · pesquisa com clientes` `25:475` (cardápio igual, juntar números e descoberta, planilha e IA, estoque por loja, campanhas, loja certa, domínio preso, preço por marca, suporte para redes: tudo em 01, 02 e 02b) e `card · benchmark` `25:515` (plataformas e conclusão "tela única é paridade" já em 03c).
+
+Ficou: decisão da V1, escopo dentro e fora, permissionamento e billing, lacunas, próximos passos e o card de estoque, só com o modelo levantado na call (a matriz controla o CD e a saída vira entrada no estoque do franqueado), que não estava no board. O subtítulo do estoque e a linha `meta` do cabeçalho dizem isso.
 
 ## 3 · Regras de negócio decididas (da call de 08/12/2026)
 1. V1 do franqueador: estabelecimentos, faturas, performance e gestão de pedidos de todas as lojas; um seletor leva à visão atual de cada loja.
@@ -52,4 +56,5 @@ Nenhuma. Próximo passo é do Jonathan: fluxo da V1 em 09/12.
 
 ## 8 · Commits e versões
 - Versões nomeadas no board: `Síntese call Fernanda · antes · 09/12/2026` e `Síntese call Fernanda · depois · 09/12/2026`.
-- Commit: este arquivo.
+- Versões do ajuste enxuto: `Síntese call Fernanda · enxuta · antes · 09/12/2026` e `· enxuta · depois ·`.
+- Commits: af52ced (criação) e o do ajuste enxuto.
