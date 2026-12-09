@@ -15,7 +15,7 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro e conferir no 
 | ML-01 | Estabelecimentos · lojas e licenças da rede | `40008553:239166` | `40008554:246711` | F1 · F2 · S1 |
 | ML-02 | Estabelecimentos · atribuir licença ao dono da franquia (modal) | `40008553:241689` | `40008554:246721` | S1 · I4 (lacuna 1) |
 | ML-03 | Estabelecimentos · plano e módulos da loja (modal) | `40008553:241992` | `40008554:246731` | F3 · B1 |
-| ML-04 | Pedidos da rede · tela única com alerta de novo pedido | `40008553:239900` | `40008554:246741` | F4 · F5 · S2 · L1 |
+| ML-04 | Pedidos da rede · kanban por status com alerta de novo pedido (a tabela `40008553:239900` virou DEPRECATED oculta) | `40008554:246791` | `40008554:246741` | F4 · F5 · S2 · L1 |
 | ML-05 | Desempenho da rede · relatório atual com as lojas somadas | `40008553:240233` | `40008554:246751` | F6 · S3 |
 | ML-06 | Faturas da rede · cobrança de cada franqueado | `40008554:244011` | `40008554:246761` | F7 · B2 · B3 |
 | ML-07 | Visão da loja · Sabor da Serra · Aldeota selecionada | `40008554:244695` | `40008554:246771` | F8 · L2 |
@@ -74,3 +74,39 @@ Feedback sobre a ML-04 (`40008553:239900`): "não curti. Essa visualização em 
 - Referência enviada: print do iFood Pedidos (gestor de pedidos). Cópia fora do repo, na pasta de notas da sessão: `side-session-notes/local_e56473e8-c676-428d-81a7-cb160e822063/print-ifood-pedidos-kanban.webp`. O que se vê: barra com Buscar e Filtros à esquerda; Configurações, tempo (25 min), modo Expedição, menu e tela cheia à direita. Coluna larga "Em preparo (0)" à esquerda e, à direita, empilhadas, "Pronto (0)", "Em rota (0)" e "Finalizados (0)", cada uma com contagem, recolher e estado vazio com ícone e frase.
 - A fazer: (1) bench do gestor de pedidos de concorrentes (iFood, Anota AI, Goomer, Saipos, Consumer, Delivery Much, Aiqfome; o que couber, só material público) focado em multilojas e kanban por status; (2) refazer a ML-04 como kanban por status, com a loja em cada card de pedido, o alerta que vale para todas as lojas e a ação pelo perfil da loja (F5); (3) a tabela atual sai: a versão em lista vira `❌ DEPRECATED - ...`, oculta, sem apagar; (4) atualizar a nota `40008554:246741` e este doc.
 - Colunas do Portal de hoje para alinhar: em produção, pronto, saiu para entrega, aguardando retirada, concluído, cancelado (configuráveis). Card de pedido segue o padrão de domínio da skill (§3: número, origem, tipo, cliente, itens, total, pagamento, tempo vs estimado com atraso, ação do próximo status), aqui somando a loja.
+
+## 10 · ML-04 refeita em kanban (09/12/2026, sessão filha)
+
+### Bench (só material público; nota completa com fontes em `side-session-notes/local_bd0fe9e5-9843-4e54-8f2d-278fd7295396/bench-gestor-pedidos-kanban.md`)
+| Concorrente | Layout | Card | Pedido novo | Atraso | Várias lojas |
+|---|---|---|---|---|---|
+| iFood Gestor de Pedidos | Quadros: Novos, Em preparo, Prontos, Entregando; modo Expedição | Itens, endereço, pagamento, tempo estimado; aceitar, despachar, cancelar | Som próprio (novo, atrasado, entregador); 5 min para aceitar; aceite automático opcional | Sinaliza contra o tempo estimado | Várias lojas num login (via suporte); aceite automático por loja |
+| Saipos | Kanban por status, colunas personalizáveis | Entrada, tempo em cada etapa, previsão; filtro por tipo | não encontrado | Prazos visíveis | Central de Pedidos com todas as unidades numa tela |
+| Goomer | Pendente, Aceito, Em preparo, Em entrega, Concluído (configuráveis) | Status trocado no próprio status | Som configurável para Pendente | não encontrado | não encontrado |
+| Toast Orders Hub | Abas com contagem: aprovação, agendados, ativos, prontos, concluídos | Nº, cliente, hora, modalidade, previsão, pagamento; total só no detalhe | Som, contador azul, sino | Cinza, verde, vermelho por horário | não encontrado |
+| Square Order Manager / KDS | Abas New, In Progress, Ready, Completed; KDS em colunas | Canal, tipo, pagamento; ações em massa | Alerta em tela cheia, som até dispensar | Timer amarelo e vermelho | não encontrado |
+| Anota AI, Consumer, Aiqfome, Delivery Much | Sem documentação pública de tela | | | | Anota AI: "todas as unidades num gestor" (fonte de terceiro) |
+
+Padrões que entraram: 4 a 5 colunas curtas com contagem visível; Concluído fora do foco (recolhido); tempo contra o previsto em 3 tons (neutro, perto do limite, atrasado); card enxuto com uma ação; filtros por loja e tipo; a loja em todo card (nenhum concorrente documenta isso em público: diferencial).
+
+### O que foi feito
+- Nova ML-04 `40008554:246791` (clone da casca da tabela, mesmo x/y, modo `web` explícito): cabeçalho com subtítulo novo, alerta D1 mantido, `barra · busca e filtros` (SearchField + InlineSelect Loja e Tipo) e `quadro · pedidos por status`.
+- Colunas = `Card/Base` Flush com cabeçalho local no ⇄ Header (título heading/item + `CountBadge` MD Brand + `IconButton` Ghost XS CaretUp/CaretDown) e `lista · <status>` (surface/background, inset-sm, gap-sm) no ⇄ Body. Em produção à esquerda (FILL, grade de 2 cards com wrap); à direita (440) Pronto, Saiu para entrega, Aguardando retirada (vazio com `Card/State/Empty` MD) e Concluído (38, recolhido).
+- Card de pedido = `Card/Base` Padded sem header, conteúdo no ⇄ Body (número, `Table 2/Status` Brand/Error/Warning/Neutral com o tempo, loja com Storefront Bold, tipo · itens · cliente, total · pagamento) e `Button` Secondary XS "Abrir na loja" (ArrowSquareOut) no ⇄ Footer (F5).
+- Tabela antiga `40008553:239900` renomeada `❌ DEPRECATED - ML-04 · Pedidos da rede · tabela (substituída por 40008554:246791, 09/12/2026)` e oculta. Nota `40008554:246741` reescrita e movida para y 1608; section com altura 1936.
+- Auditoria da tela: 0 texto sem style; 0 padding ou vão sem variável fora o `paddingLeft 244` do `Topo · mestre` (pendência da casca); 10 vetores sem token, todos da arte do `Logo da loja` herdada da casca (iguais à tela antiga).
+- Versões: `Multilojas · ML-04 Pedidos da rede em kanban · antes · 09/12/2026` e `· depois ·`.
+
+### Pendências (a validar com Produto, na nota)
+1. Pedido novo entra direto em produção ou a rede precisa de coluna Novo (aguardando aceite)?
+2. Critério do tempo (limite de alerta e de atraso, também em "Pronto há") por loja ou da rede.
+3. Onde ficam os cancelados (coluna, filtro ou aba).
+4. Concluído mostra só hoje e começa recolhido?
+5. Som e repetição do alerta com várias lojas ao mesmo tempo; se o alerta some sozinho.
+6. Para o DS (Mailton): `Card/State/Empty` MD não esconde o botão pela prop `❖ Show Action` (botão ocultado por override); não há peça de coluna de kanban no DS (cabeçalho da coluna é composição local com átomos do DS); o `Card/Base` recolhido (Concluído) mantém altura mínima com o body oculto.
+
+### Erros desta etapa (não repetir)
+- Componente importado e não usado no mesmo execute some (ArrowSquareOut): importar e instanciar juntos.
+- `CountBadge` Tone=Inverse fica sem fundo sobre card branco; usar Brand.
+- `Card/State/Empty` SM é o vazio de KPI ("—"); para lista, MD.
+- Script de "vetor sem token" pegou a arte do logo da loja: filtrar por ancestral antes de religar cor (corrigido copiando os fills da tela antiga).

@@ -69,3 +69,8 @@ Registrar aqui cada chave de set/variante descoberta (nome · key · onde foi us
 | Button | `4534b81b50c4f20997de973b097aec990b3f672c` | |
 | IconButton | `61dfbf66e24ef19752a6da3b5dd50a5b3c37c0a7` | |
 | Switch | `7ee0fece2086e7607c31d9aee2ec3388be78c2ff` | |
+| CountBadge | `c6aaadc336828e53e216f077897a83df2dd3e331` | MD Brand `2f15b4da13f49725e22769ef2ee1d5c1c6a27e7c`; Inverse some sobre branco |
+| Card/State/Empty | `913c10ab1dfdfc37583454f6c2327cb61fb82c3a` | MD `691449dff2237698de7c44305d746306c628d8b3` para lista; SM é vazio de KPI; Show Action não esconde o botão no MD |
+| SearchField | `c48e236b026b6c347fbc7fcf232811c758cedee2` | MD Rest `360e02c3aac92b203559b81f9646bc1bbac8378c` |
+| InlineSelect | `78e4e1ba408c20948deaf2d6dddf43e7c4d140ea` | MD Rest `731b2d500adead5f72f2d6abd4d5f71a43cb009d` |
+| Ícones Phosphor (Outline Bold) | | CaretUp `29cee12d1602467adfbed0ef5a586df13c298240` · Clock `b4e12195239599d7209a06e57345bab50ed33811` · ArrowSquareOut `1da0c7e513f1ef0cb46639201dff40c015fa661d` · Storefront `7c6b79c48856695d24a89a6b84e1cbd553ea7872` · Checks `a85e87bd61544e36405091569ccde4cf84512f21` · Warning `410cc8228a0332bbc7808a7316eec5a62bcde2ca` |
