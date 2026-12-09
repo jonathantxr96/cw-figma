@@ -51,3 +51,16 @@ Referência: body da CX-02 (`I40008459:24044;3367:117817`): padding 16 em cima (
 **Atualização (09/12, Jonathan: "o inset do body dos modais tem que ser o inset-lg")**: o padrão passa a ser `spacing/inset-lg` (24) nos quatro lados do body, inclusive em cima (antes 16 com `spacing/inset-md`). Aplicado nos 11 dialogs vivos da section (CX-02, 06, 06a, 06b, 06c, 09, 09a, 09b, 11, 11a, 14) e cada modal recentralizado no frame. Vão entre campos continua `spacing/gap-md`. A CX-02 tinha edições à mão do Jonathan no modal (sem subtítulo, grupo com título e textos novos), mantidas.
 
 **Atualização 2 (09/12, Jonathan: "inset-md só no body de todos os modais")**: body dos 11 dialogs com `spacing/inset-md` (16) nos quatro lados, modais recentralizados. Substitui as duas versões acima. Header e footer do Modal não mudaram (continuam com o recuo lateral do componente), então o conteúdo do body fica mais à esquerda que o título e os botões.
+
+## Atualização 3 · limpeza dos DEPRECATED (09/12/2026)
+
+A pedido do Jonathan, os nós ocultos `❌ DEPRECATED` da section `40008459:23372` foram apagados, deixando o arquivo mais leve. Isso abre uma exceção pontual à regra de "não apagar".
+
+- **Removidos (56)**:
+  - `App · Header` e `Sidebar` antigos das 25 telas (casca trocada pela do DS `3398:126571` em 08/12);
+  - as telas CX-01b (`40008490:198732`), CX-03 (`40008459:24687`) e CX-03a (`40008460:93865`), com os títulos delas.
+- **Ficaram**:
+  - as camadas `❌ DEPRECATED · Chip` e `❌ DEPRECATED (substituída por 1060:14891)` que são internas de instâncias do DS, portanto não removíveis na tela;
+  - 7 nós DEPRECATED ocultos do blueprint da jornada, fora desta section (steps G3, P4, X1, G6, conector 9 P→X, gaps P1 e P3).
+- **Versões nomeadas**: "Multicaixas · limpeza dos DEPRECATED da section 40008459:23372 · antes/depois · 09/12/2026". O rollback é a versão "antes".
+- **Vão na coluna da CX-03**: o lugar ficou vazio entre CX-01/CX-01a e CX-04. As telas não foram movidas.
