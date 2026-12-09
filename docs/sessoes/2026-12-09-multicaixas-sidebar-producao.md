@@ -27,7 +27,7 @@ Ids da tela montada primeiro (CX-04 `40008459:25294`): menu `40008503:157295`, s
 5. Segundo print do Jonathan ("tudo que a navbar pode conter"), repassado pela sessão mãe: confirmou os 21 itens e acrescentou o selo Novo no Gerenciar WhatsApp. Aplicado nas 25 telas.
 
 ## 4 · Padrões aplicados
-- Item: clone do item da casca (HORIZONTAL, 216×32, gap `spacing/gap-sm`, padding `spacing/inset-sm-plus` / `spacing/inset-sm`, texto `control/sm` em `text/secondary`). Ativo: fill `surface/brand-subtle`, `radius/control`, texto `action/link`, ícone Weight=Fill.
+- Item: clone do item da casca (HORIZONTAL, 216×32, gap `spacing/gap-sm`, padding `spacing/inset-sm-plus` / `spacing/inset-sm`, texto `control/sm` em `text/secondary`). Ativo: fill `surface/brand-subtle`, `radius/control`, texto `action/link`, ícone Weight=Fill em `icon/brand` (ajuste pedido pelo Jonathan em 09/12, a partir da CX-05c; antes o ícone ativo ficava em `icon/default`).
 - Ícones Phosphor Outline Bold do DS Chef (sets importados por chave): ForkKnife `9867c910…`, ChefHat (KDS) `b251d4bf…`, CurrencyCircleDollar `110e193f…`, ClockCounterClockwise `10fca229…`, Motorcycle `4f0f45a0…`, Ticket `aea6b430…`, Medal `49ba3c4c…`, Users `6735f5b3…`, Star `341fa005…`, Megaphone `9dfc9e5d…`, WhatsappLogo `f89953b9…`, Notebook (Fiado) `8940cb46…`, Briefcase (Administrativo) `5c2db4bf…`, Question `3cf34086…`, ChatText `5518b387…`, Link `d1c56fa4…`, X `2e649a82…`. Reaproveitados: Receipt, Storefront, BookOpen, SquaresFour, ChartLine, Wallet (agora Bold), Package, Gear. Mapa nome → id dos mains em `figma.root.getPluginData('sidebarIcons')`.
 - Auditoria nos 1975 nós novos: 0 texto sem style, 0 paint SOLID sem variable, 0 padding/gap sem variable.
 
@@ -47,4 +47,4 @@ Ids da tela montada primeiro (CX-04 `40008459:25294`): menu `40008503:157295`, s
 - Lembrete: DS Chef não estava aberto no Bridge; as chaves dos ícones saíram do MCP oficial (`search_design_system`, só leitura).
 
 ## 8 · Commits e versões
-- Versões nomeadas: "Multicaixas · sidebar no padrão do Portal de produção · antes · 09/12/2026" e "· depois ·"; depois "Multicaixas · sidebar · selo Novo no Gerenciar WhatsApp · 09/12/2026".
+- Versões nomeadas: "Multicaixas · sidebar no padrão do Portal de produção · antes · 09/12/2026" e "· depois ·"; depois "Multicaixas · sidebar · selo Novo no Gerenciar WhatsApp · 09/12/2026" e "Multicaixas · sidebar · ícone do item ativo em icon/brand · 09/12/2026".
