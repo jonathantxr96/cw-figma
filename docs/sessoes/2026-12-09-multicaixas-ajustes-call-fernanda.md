@@ -61,6 +61,6 @@ A pedido do Jonathan, os nós ocultos `❌ DEPRECATED` da section `40008459:2337
   - as telas CX-01b (`40008490:198732`), CX-03 (`40008459:24687`) e CX-03a (`40008460:93865`), com os títulos delas.
 - **Ficaram**:
   - as camadas `❌ DEPRECATED · Chip` e `❌ DEPRECATED (substituída por 1060:14891)` que são internas de instâncias do DS, portanto não removíveis na tela;
-  - 7 nós DEPRECATED ocultos do blueprint da jornada, fora desta section (steps G3, P4, X1, G6, conector 9 P→X, gaps P1 e P3).
+- **Blueprint da jornada**: os 7 DEPRECATED ocultos (steps G3, P4, X1, G6, conector 9 P→X, gaps P1 e P3) também foram removidos depois, a pedido do Jonathan. A página não tem mais nenhum nó DEPRECATED próprio.
 - **Versões nomeadas**: "Multicaixas · limpeza dos DEPRECATED da section 40008459:23372 · antes/depois · 09/12/2026". O rollback é a versão "antes".
 - **Vão na coluna da CX-03**: o lugar ficou vazio entre CX-01/CX-01a e CX-04. As telas não foram movidas.
