@@ -72,3 +72,28 @@ Section `🟡 06 · Jornada · Blueprint da V1 de Multilojas (09/12/2026)` · id
 - `Matriz · lacunas, regras e perguntas` `26:1066`: Regra que falta R1 a R3 (permissionamento real, valor exibido no billing, licença por loja), Pergunta P1 a P3 (plano ou módulo alterado, ações na tela única, prioridade do permissionamento), Dúvida D1 (alerta de loja fora da tela, Engenharia), Insight I1 a I3 (performance sem relatório novo, Visão geral estabelecimentos já existe, visibilidade por marca fora da V1).
 - "Existe" só com fonte no board (section 04): L1, L2, B2. Tudo o que não foi definido na call está marcado "a validar com Produto".
 - Versões: `Blueprint V1 Multilojas · antes · 09/12/2026` e `· depois ·`.
+
+## 10 · Blueprint 1.1 · dúvidas respondidas na call com Fernanda (09/12/2026)
+Pedido do Jonathan: "fiz uma call com a fernanda agora sobre os pontos em abertos da section 6 do figjam. tá no winspr flor. atualiza as duvidas e o fluxo que tinham. ja foram tiradas".
+Fonte: Wispr Flow, "Licenças e Acessos por Franquia", 09/12/2026, 14h05 a 14h18 (única call do dia).
+
+Respostas (vão para o `Arquivo · pendências respondidas` `30:485`, abaixo da Matriz, dentro de `coluna · matriz e arquivo` `30:484`; cada card ganhou o texto `resposta` e o selo cinza):
+- R1 permissionamento real: V1 sem permissão por módulo; o franqueado vê tudo no Portal, menos faturamento.
+- R2 valor exibido no billing: o franqueador tem um financeiro que gera e recebe pagamentos do franqueado, e o pagamento aparece no sistema do franqueado. No back-end, o franqueado é marcado como filho (proposta). O valor importa por causa da nota fiscal.
+- R3 licença por loja: a licença é da unidade da franquia, não do funcionário; um registro por loja na lista de planos. Restringir funcionário a uma loja só com permissionamento.
+- P1 plano ou módulo alterado: o franqueador escolhe o que mudar, sem o time de parcerias.
+- P2 ações na tela única: age no pedido entrando no perfil da loja; não muda agora.
+- P3 prioridade do permissionamento: precisa ser vista antes (combinado em 08/12).
+- D1 alerta de loja fora da tela: vale para todas as lojas na tela única.
+
+Entraram na Matriz (versão 1.1): P4 `30:499` preço e tamanho dos pacotes (20 ou 50 lojas, todas carregadas; valores citados 480 e 550; Comercial/Billing e Produto) e I4 `30:511` cenário de contratação adotado (franqueador compra uma licença por loja e atribui ao dono da franquia; o cenário só com contrato do franqueado fica de fora por ora). Contagens: Regra que falta 0 · Pergunta 1 · Dúvida 0 · Insight 4.
+
+Blueprint (`26:622`, versão 1.1): os 5 cards DECISÃO viraram passos definidos, sem tracejado:
+- S1 `26:861` Libera acesso pela licença.
+- S4 `26:918` Franqueado vê tudo, menos faturamento.
+- B1 `26:947` Aplica plano e módulos na loja (melhoria).
+- B3 `26:983` Financeiro da matriz cobra o franqueado.
+- F5 `26:735` Age no pedido pelo perfil da loja (existe).
+Latência dos conectores 2 `26:1010`, 5 `26:1018`, 7 `26:1034` e 12 `26:1050` atualizada. Subtítulo e `nota-1` do cabeçalho dizem versão 1.1.
+Pendência fora do board: na call, Jonathan ficou de mandar depois o item restante (o terceiro ponto) e um print para a Fernanda.
+Versões: `Blueprint V1 Multilojas · call 09/12 · antes · 09/12/2026` e `· depois ·`.
