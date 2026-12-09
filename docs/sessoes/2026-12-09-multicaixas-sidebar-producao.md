@@ -12,7 +12,7 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro e conferir no 
 Cada `Menu · mestre` (frame solto, não componente) ficou, de cima para baixo:
 1. `Cartão da loja` (intocado: "Cantina da Vila", "Meireles · Fortaleza", fictício).
 2. `Status da loja` (novo): ícone X + "Abre às 17h00", fill `surface/background`, radius `radius/control`, padding `spacing/inset-sm` em cima e embaixo.
-3. `Navegação` (nova, FILL na altura, `clipsContent`, imita a rolagem do Portal): Gestão de pedidos, Mesas/Comandas, KDS, **Caixa (ativo nas 25 telas)**, Desempenho, Histórico de pedidos, Minha empresa, Catálogo, CW App Store (selo Novo), Financeiro, Estoque, Delivery, Cupons e descontos, Fidelidade, Clientes, Avaliações, Food marketing, Gerenciar WhatsApp, Fiado, Administrativo, Configurações. Lista plana, sem grupos nem CaretRight.
+3. `Navegação` (nova, FILL na altura, `clipsContent`, imita a rolagem do Portal): Gestão de pedidos, Mesas/Comandas, KDS, **Caixa (ativo nas 25 telas)**, Desempenho, Histórico de pedidos, Minha empresa, Catálogo, CW App Store (selo Novo), Financeiro, Estoque, Delivery, Cupons e descontos, Fidelidade, Clientes, Avaliações, Food marketing, Gerenciar WhatsApp (selo Novo, 1 linha com reticências como no print: "Gerenciar What..."), Fiado, Administrativo, Configurações. Lista plana, sem grupos nem CaretRight.
 4. `Rodapé` (novo, fixo embaixo): divisória `border/default` + `stroke/width-default` no topo, Dúvidas? (texto e ícone em `action/link`), Falar com o suporte, Ver meus links.
 5. `❌ DEPRECATED - Navegação antiga (...)` oculto, com a navegação agrupada, o espaçador e o item Configurações antigos.
 
@@ -23,6 +23,8 @@ Ids da tela montada primeiro (CX-04 `40008459:25294`): menu `40008503:157295`, s
 2. Itens depois de Financeiro (o print cortava): Estoque, Delivery, Cupons e descontos, Fidelidade, Clientes, Avaliações, Food marketing, Gerenciar WhatsApp, Fiado, Administrativo, Configurações; rodapé Dúvidas?, Falar com o suporte, Ver meus links.
 3. O `NavItem` do DS Chef é o item do trilho de categorias do Tablet de Mesa (96 px, seleção por borda inferior) e não serve para a sidebar web. Jonathan escolheu manter os frames da casca atual (ícone + texto com tokens). Pendência para o Mailton: peça de navegação lateral web no DS.
 4. Montar uma vez e clonar (sem componente local).
+
+5. Segundo print do Jonathan ("tudo que a navbar pode conter"), repassado pela sessão mãe: confirmou os 21 itens e acrescentou o selo Novo no Gerenciar WhatsApp. Aplicado nas 25 telas.
 
 ## 4 · Padrões aplicados
 - Item: clone do item da casca (HORIZONTAL, 216×32, gap `spacing/gap-sm`, padding `spacing/inset-sm-plus` / `spacing/inset-sm`, texto `control/sm` em `text/secondary`). Ativo: fill `surface/brand-subtle`, `radius/control`, texto `action/link`, ícone Weight=Fill.
@@ -41,7 +43,8 @@ Ids da tela montada primeiro (CX-04 `40008459:25294`): menu `40008503:157295`, s
 - Nas telas baixas (965 de altura) a lista corta em Avaliações, como a rolagem do Portal.
 
 ## 7 · Erros desta sessão (não repetir)
-- Nenhum. Lembrete: DS Chef não estava aberto no Bridge; as chaves dos ícones saíram do MCP oficial (`search_design_system`, só leitura).
+- Texto com reticências: definir `textAutoResize` antes de `textTruncation`/`maxLines`, senão o truncamento é desfeito.
+- Lembrete: DS Chef não estava aberto no Bridge; as chaves dos ícones saíram do MCP oficial (`search_design_system`, só leitura).
 
 ## 8 · Commits e versões
-- Versões nomeadas: "Multicaixas · sidebar no padrão do Portal de produção · antes · 09/12/2026" e "· depois ·".
+- Versões nomeadas: "Multicaixas · sidebar no padrão do Portal de produção · antes · 09/12/2026" e "· depois ·"; depois "Multicaixas · sidebar · selo Novo no Gerenciar WhatsApp · 09/12/2026".
