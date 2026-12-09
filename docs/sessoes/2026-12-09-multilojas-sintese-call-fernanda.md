@@ -5,7 +5,7 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro e conferir no 
 
 ## 1 · Onde
 - Board FigJam **Discovery - Multilojas** · fileKey `G7gikZKEyr9aEz1VRen5P1` · página `Page 1`.
-- Nova section `🟡 05 · Síntese · Refinamento com Fernanda (08/12/2026)` · id `25:464` · x 12336, y 0, 2048 × 2252 (à direita da section 04 `1:889`).
+- Nova section `🟡 05 · Síntese · Refinamento com Fernanda (08/12/2026)` · id `25:464` · x 12336, y 0, 2048 × 1607 (era 2252 antes do ajuste enxuto) (à direita da section 04 `1:889`).
 - Artefato de discovery: não segue as Regras 1, 3 e 5 de tela (board sem tokens, igual à section 01 `1:84`).
 
 ## 2 · Lógica do arquivo
