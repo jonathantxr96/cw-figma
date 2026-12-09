@@ -58,3 +58,17 @@ Nenhuma. Próximo passo é do Jonathan: fluxo da V1 em 09/12.
 - Versões nomeadas no board: `Síntese call Fernanda · antes · 09/12/2026` e `Síntese call Fernanda · depois · 09/12/2026`.
 - Versões do ajuste enxuto: `Síntese call Fernanda · enxuta · antes · 09/12/2026` e `· enxuta · depois ·`.
 - Commits: af52ced (criação) e o do ajuste enxuto.
+
+## 9 · Section 06 · Blueprint da V1 (pedido do Jonathan, 09/12/2026)
+Pedido: "crie a section 6 com a jornada blueprint como que foi selecionado p/ v1".
+Padrão: template oficial de jornada da skill `pdcw` (§5b, App do Garçom, `QSWQtEeRH4uUNVayBMahWs` node `40008029:17957`), lido pelo MCP oficial só para leitura porque o arquivo não estava aberto no Bridge. Anatomia, nomes de camada, cores de card, chips e conectores reproduzidos. Diferença: o board não tem Phosphor, então os ícones são glifos de texto (⌂ ▣ ⚙ $ ⚡ ☝).
+
+Section `🟡 06 · Jornada · Blueprint da V1 de Multilojas (09/12/2026)` · id `26:620` · x 14624, y 0, 4478 × 1174 · frame `jornada · v1 multilojas` `26:621` (560 nós).
+- `Blueprint · Painel do franqueador V1` `26:622`: `diagram-header` `26:623` (título, legenda Status e Parte, automático e ação humana, notas), `macro-stages` `26:648`, `flowchart-swimlanes` `26:668`.
+- Raias: `swimlane · F · Franqueador` `26:669`, `swimlane · L · Loja (franqueado)` `26:793`, `swimlane · S · Sistema CW` `26:851`, `swimlane · B · Billing` `26:931`. 14 slots de 180.
+- Fases: Entrada no painel (1-2) · Estabelecimentos (3-5) · Pedidos unificados (6-8) · Performance (9-10) · Faturas (11-12) · Visão da loja (13-14); `macro-divider` após os slots 2, 5, 8, 10 e 12.
+- Passos: F1 `26:677`, F2 `26:692`, F3 `26:705`, F4 `26:722`, F5 `26:735` (DECISÃO), F6 `26:750`, F7 `26:765`, F8 `26:778`, L1 `26:811`, L2 `26:838`, S1 `26:861` (DECISÃO), S2 `26:880`, S3 `26:897`, S4 `26:918` (DECISÃO), B1 `26:947` (DECISÃO), B2 `26:970`, B3 `26:983` (DECISÃO).
+- Conectores: `26:1010` 2 F→S ENTRADA NO PAINEL · `26:1018` 5 F→B PLANO OU MÓDULO ALTERADO · `26:1026` 6 L→S NOVO PEDIDO · `26:1034` 7 S→F PEDIDO NA TELA ÚNICA · `26:1042` 10 S→F RELATÓRIO DA REDE · `26:1050` 12 B→F FATURAS DA REDE · `26:1058` 14 F→L LOJA SELECIONADA.
+- `Matriz · lacunas, regras e perguntas` `26:1066`: Regra que falta R1 a R3 (permissionamento real, valor exibido no billing, licença por loja), Pergunta P1 a P3 (plano ou módulo alterado, ações na tela única, prioridade do permissionamento), Dúvida D1 (alerta de loja fora da tela, Engenharia), Insight I1 a I3 (performance sem relatório novo, Visão geral estabelecimentos já existe, visibilidade por marca fora da V1).
+- "Existe" só com fonte no board (section 04): L1, L2, B2. Tudo o que não foi definido na call está marcado "a validar com Produto".
+- Versões: `Blueprint V1 Multilojas · antes · 09/12/2026` e `· depois ·`.
