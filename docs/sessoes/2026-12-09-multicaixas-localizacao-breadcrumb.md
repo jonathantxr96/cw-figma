@@ -34,3 +34,12 @@ Sidebar, cards, alerts, modais e subtítulos intocados. Screenshots conferidos: 
 
 ## 6 · Versões
 "Multicaixas · localização (título e breadcrumb) · antes · 09/12/2026" e "... · depois · 09/12/2026".
+
+## 7 · Padrão do header do container (2º passe, 09/12)
+Pedido do Jonathan: seguir em todos os frames o header da CX-05b, `g` `40008459:28242`. Estrutura: `Cabeçalho` (vertical, `spacing/gap-sm-plus` 12) > Breadcrumb (só filhas) > `g` (vertical, `spacing/gap-2xs` 2) > `PageHeader` + `sessão e status` (vertical, gap 8) > `subtitulo` + `datas e status` (horizontal, `spacing/gap-sm` 8, centralizado) > `datas` + `tags`.
+- 13 filhas (CX-05c, 07, 09, 09a, 09b, 10, 11, 11a, 12, 12a, 13, 14, 14a): datas e selo passaram para a mesma linha no frame novo `datas e status` (`40008548:196688` a `:196700`). Na CX-12a o "Frame 14" virou `tags`. O "Frame 15" da CX-05b virou `datas e status`.
+- CX-10, CX-13, CX-14a: `g` saiu do wrapper `título`, que ficou oculto como `❌ DEPRECATED - wrapper título (vazio...)`; "cabeçalho da página" virou `Cabeçalho`.
+- CX-00, CX-01, CX-01a, CX-02: PageHeader embrulhado em `Cabeçalho > g` (`40008548:196701`/`702`, `703`/`704`, `705`/`706`, `707`/`708`). Sem subtítulo (não inventei texto).
+- Mães da lista Caixas já estavam no padrão (sem datas e selo).
+- Incidente: o 1º aplique deste passe sumiu do arquivo logo depois (nenhuma das outras sessões restaurou; o Jonathan pediu para refazer). Refeito e conferido após 8 s.
+- Versões: "Multicaixas · header do container no padrão CX-05b · antes / depois · 09/12/2026".
