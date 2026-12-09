@@ -108,5 +108,5 @@ Padrões que entraram: 4 a 5 colunas curtas com contagem visível; Concluído fo
 ### Erros desta etapa (não repetir)
 - Componente importado e não usado no mesmo execute some (ArrowSquareOut): importar e instanciar juntos.
 - `CountBadge` Tone=Inverse fica sem fundo sobre card branco; usar Brand.
-- `Card/State/Empty` SM é o vazio de KPI ("—"); para lista, MD.
+- `Card/State/Empty` SM é o vazio de KPI (mostra um traço); para lista, MD.
 - Script de "vetor sem token" pegou a arte do logo da loja: filtrar por ancestral antes de religar cor (corrigido copiando os fills da tela antiga).
