@@ -1,0 +1,45 @@
+# Sessão · Multicaixas, ajustes da call de refinamento com a Fernanda (09/12/2026)
+
+Continua `2026-12-08-multicaixas-07-12.md`. Arquivo `W81jTjB5rlvo9CmQ7H4Akz`, página "↳ 🚧 WIP - Múltiplos caixas" (`40007847:16`), section de telas `40008459:23372`. Conexão pelo Desktop Bridge.
+
+## Fonte
+
+Wispr Flow, reunião "Multicaixas" de 08/12/2026, 16:58 às 17:09 (id `1dbac836-400d-4b37-83c2-b112513188b8`), resumo e transcrição lidos. Print da "Nova Sangria" do Portal enviado pelo Jonathan (09/12).
+
+## Decisões da call
+
+1. CX-09a: categoria financeira com a copy do Portal.
+2. "Tela 05B": separar data de abertura e de fechamento. Jonathan (09/12): é o cabeçalho das telas de sessão, "Aberto em" e "Fechado em" em blocos, como no card de produção.
+3. Caixa padrão serve só para pagamento online. Todo caixa recebe pedido de qualquer tipo; o pagamento vai para o caixa aberto de quem marcou o pedido como pago; fora do online, quem tem caixa aberto lança no próprio caixa.
+4. Sem aba separada de tipos de pedido: o caixa padrão de pagamentos online é definido no cadastro do caixa, todos os tipos marcados por padrão, o gestor desmarca para restringir.
+5. Configuração em Configurações › Caixa (ao lado de Impressão e Integrações). Permissão macro de quem abre e fecha fica em Usuários. Jonathan (09/12) indicou o exemplo `40008306:7840` (G-04b, página DEPRECATED) como ideia a adaptar.
+
+## O que mudou no Figma
+
+Versões nomeadas "Multicaixas · ajustes da call com a Fernanda (08/12) · antes/depois · 09/12/2026".
+
+- **Navegação**: CX-00 `40008490:197807`, CX-01 `40008459:23376`, CX-01a `40008490:198367` e CX-02 `40008459:23983` com `Item · Configurações` ativo (fill e radius do ativo trocados com `Item · Operação`).
+- **Subtítulo da tabela de caixas** (CX-00, 01, 01a, 02): "Defina quem pode abrir cada caixa e de quais tipos de pedido ele recebe os pagamentos online. Quem abre também opera e fecha." (antes citava "Tipos de pedido").
+- **Alerta da CX-00** (`40008490:198158`): "Ele recebe os pagamentos online de todos os tipos de pedido. ... cadastre outro caixa e desmarque os tipos no cadastro de cada um."
+- **CX-02, modal `40008459:24044`**: subtítulo "Todo caixa recebe pedidos de qualquer tipo: o pagamento vai para o caixa aberto de quem marcou o pedido como pago."; grupo novo `grupo · caixa padrão de pagamentos online` `40008531:89581` no fim da coluna do body: rótulo, helper "Pagamentos online destes tipos de pedido caem neste caixa. Todos vêm marcados: desmarque para restringir." e 4 linhas (clone do padrão `checkbox · Só com diferença` da CX-05, Checkbox do DS MD Checked): Delivery, Retirada, Consumo no local, Mesas e comandas. Modal recentralizado.
+- **CX-03** `40008459:24687` e título `40008459:24684` ocultos no lugar como `❌ DEPRECATED - ...` (09/12/2026).
+- **Cabeçalho das telas de sessão** (14 telas: CX-05b, 05c, 07, 09, 09a, 09b, 10, 11, 11a, 12, 12a, 13, 14, 14a): a linha virou "Sessão 0009 · Marina Costa" (CX-10: "Sessão 0041 · Ana Souza") e, embaixo, frame `datas` (HORIZONTAL, gap do PageHeader) com `bloco · Aberto em` e `bloco · Fechado em` (rótulo `text/caption`, valor `body/default` em `text/primary`, gap 2). Aberta: só Aberto em. CX-14a ganhou também o Aberto em. `sessão e status` passou a gap `spacing/gap-sm`; os frames `g` (e o `Cabeçalho` da CX-12, que estava FIXED) viraram HUG.
+- **CX-09a**: Select "Categoria financeira" com "Embalagens" e helper "Grupo 4.02 Custos com produtos e serviços. A despesa vai para Contas a pagar com esta categoria." (lista do Portal: subcategorias agrupadas por grupo numerado).
+- **Section**: títulos das colunas reposicionados com 92 abaixo do frame anterior (CX-05c +9, CX-05d +163 com o frame, CX-09b +9); section `40008459:23372` foi para 8152 de altura e a section mãe `40008459:18874` para 10128.
+
+Auditoria dos nós novos: 54 textos, 0 sem style, 0 paint sem variable; 1 vão sem variable (o `Frame 14` da CX-12a, já conhecido, não mexido).
+
+## Pendências
+
+Com Produto (Rayra ou Fernanda):
+1. Dois caixas marcados como padrão online do mesmo tipo: qual vence (ou o sistema impede)? Hoje todos vêm marcados por padrão, então com 2 caixas o conflito é o estado inicial.
+2. Pagamento online com o caixa padrão fechado: vai para o pendente do dia seguinte (fala da call) ou para a fila de pendências da loja (RF05)?
+3. Motivos da CX-07 ("Sem caixa padrão para Delivery", "Caixa padrão fechado") agora só valem para pagamento online; "Sem caixa aberto" cobre o resto. Confirmar textos.
+4. Configurações gerais: a call começou com as abas "Caixas" e "Configurações gerais" e terminou em "só precisa de uma aba". As telas ficaram sem abas.
+
+Fora do escopo, não mexido:
+- CX-01 sem coluna que mostre de quais tipos cada caixa é padrão online.
+- Blueprint "Entrada do pedido" (`40008459:18876`) e "Ciclo do caixa" ainda falam em caixa padrão por tipo para conclusões em geral, não só online; não atualizados.
+- Helper do Select "Categoria" da CX-09a ainda diz "transferência para o cofre" (a CX-09b já diz conta do tipo Dinheiro).
+- Título da CX-05b (`40008459:28232`, y 1518) encosta 7 px na CX-05 (já era assim).
+- A transcrição diz que o Jonathan criou uma tela nova durante a call; ela não está na página (não procurada em outros arquivos).
