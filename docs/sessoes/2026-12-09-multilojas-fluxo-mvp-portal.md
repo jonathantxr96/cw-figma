@@ -15,7 +15,7 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro e conferir no 
 | ML-01 | Estabelecimentos · lojas e licenças da rede | `40008553:239166` | `40008554:246711` | F1 · F2 · S1 |
 | ML-02 | Estabelecimentos · atribuir licença ao dono da franquia (modal) | `40008553:241689` | `40008554:246721` | S1 · I4 (lacuna 1) |
 | ML-03 | Estabelecimentos · plano e módulos da loja (modal) | `40008553:241992` | `40008554:246731` | F3 · B1 |
-| ML-04 | Pedidos da rede · kanban por status com alerta de novo pedido (a tabela `40008553:239900` virou DEPRECATED oculta) | `40008554:246791` | `40008554:246741` | F4 · F5 · S2 · L1 |
+| ML-04 | Pedidos da rede · gestor atual com lojas da rede e drawer do pedido (tabela `40008553:239900` e kanban `40008554:246791` DEPRECATED ocultos) | `40008573:122328` | `40008554:246741` | F4 · F5 · S2 · L1 |
 | ML-05 | Desempenho da rede · relatório atual com as lojas somadas | `40008553:240233` | `40008554:246751` | F6 · S3 |
 | ML-06 | Faturas da rede · cobrança de cada franqueado | `40008554:244011` | `40008554:246761` | F7 · B2 · B3 |
 | ML-07 | Visão da loja · Sabor da Serra · Aldeota selecionada | `40008554:244695` | `40008554:246771` | F8 · L2 |
@@ -110,3 +110,22 @@ Padrões que entraram: 4 a 5 colunas curtas com contagem visível; Concluído fo
 - `CountBadge` Tone=Inverse fica sem fundo sobre card branco; usar Brand.
 - `Card/State/Empty` SM é o vazio de KPI (mostra um traço); para lista, MD.
 - Script de "vetor sem token" pegou a arte do logo da loja: filtrar por ancestral antes de religar cor (corrigido copiando os fills da tela antiga).
+
+## 11 · ML-04 de volta ao modelo do Gestor de Pedidos atual (10/12/2026)
+Feedback do Jonathan sobre o kanban: "ficou bem ruim". O Gestor de Pedidos de hoje (prints dele: vazio, Em preparação, Esperando retirada, Concluído) são colunas de lista configuráveis em Ajustar layout e um drawer do pedido à direita; o status só muda pelo CTA do drawer (Pedido pronto e Finalizar, depois Concluído, depois Reabrir pedido). "Sempre temos que trabalhar levando em conta o que temos hoje e pensando no que podemos melhorar." Regra registrada na skill (regras de ouro) e na memória.
+
+### O que foi feito
+- Nova ML-04 `40008573:122328` (clone da casca, mesmo x/y, modo `web`). Kanban `40008554:246791` renomeado `❌ DEPRECATED - ML-04 · Pedidos da rede · kanban (substituída por 40008573:122328, 10/12/2026)` e oculto. A tabela segue DEPRECATED oculta.
+- Estrutura igual à de hoje, em DS Chef: `barra · busca, filtros e resumo` (`Card/Base` Padded com SearchField, InlineSelect Loja, Button Secondary "Ajustar layout" com Columns e resumo de status em `Table 2/Status`: Warning em preparação, Info esperando retirada, Brand saiu para entrega, Success concluído); `área · pedidos e detalhe` com `lista · pedidos em colunas` (`Card/Base` Flush, 2 colunas com divisória `border/subtle`) e `drawer · pedido #4821 · Aldeota` (`Card/Base` Flush 380).
+- Pedido na lista = `Card/Base` Padded (selecionado = State Selected): ícone do tipo (Motorcycle, PersonSimpleWalk), "cliente · #número", tempo, valor, loja com Storefront e status. Atraso: ícone Warning e tempo em `feedback/error-text`.
+- Drawer: cabeçalho com número, hora, código e loja + IconButtons compartilhar e imprimir; faixa de status `feedback/warning-bg`; tipo e canal; seções Cliente e Entrega (com editar), Itens com subtotal, taxa e total, Pagamento; rodapé com IconButton Secondary CaretUp, Button Secondary "Finalizar" e Primary "Pedido pronto".
+- Alerta D1 mantido. Nota `40008554:246741` reescrita, em y 1252; section com 1580.
+- Auditoria: 0 texto sem style, 0 cor sem token fora os 10 vetores da arte do `Logo da loja` (casca), 0 espaçamento solto fora o `paddingLeft 244` do `Topo · mestre`.
+- Versões: `Multilojas · ML-04 Pedidos da rede no modelo do gestor atual · antes · 10/12/2026` e `· depois ·`.
+
+### Pendências (na nota, a validar com Produto)
+1. Com o CTA no drawer, o franqueador muda o status do pedido da loja nesta tela: isso substitui o F5 (ação só pelo perfil da loja)?
+2. Novo pedido, Gestão de entregas e os tempos de preparo e entrega são de cada loja: entram na visão da rede?
+3. Critério de atraso na rede.
+4. Som e repetição do alerta com várias lojas ao mesmo tempo.
+5. Colunas sem título, como hoje; as cores dos status seguem os tons de `Table 2/Status` do DS (a validar com o Mailton se Esperando retirada é Info).

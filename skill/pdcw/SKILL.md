@@ -273,6 +273,7 @@ Fonte: DS Chef, section `🚧 WIP · 06 · Table — documentação (01/12/2026)
 
 ## 1 · Regras de ouro (O QUE NÃO FAZER)
 
+- **Feature que já existe parte do as-is** (decisão do Jonathan, 10/12/2026): manter jornada, layout e onde fica a ação, e melhorar em cima; nada de trocar o modelo da tela por referência de concorrente. Ex.: o Gestor de Pedidos são colunas de lista configuráveis (Ajustar layout) + drawer do pedido à direita, e o status só muda pelo CTA do drawer. Pedir o print do as-is antes de desenhar.
 - **Sempre instanciar o DS Chef; nunca recriar componente existente** (Regra 1). **Tudo com token e modo** (Regra 5). **Tudo em auto-layout** (Regra 2). **Cobrir a operação real** (Regra 4). **Tabela segue a Regra 6.**
 - **Nunca editar a biblioteca do DS Chef**, nunca publicar, nunca apagar componente; mudança no DS segue a governança (Regra 1). No arquivo do DS, só scripts de leitura.
 - **Passe grande no Figma = versão nomeada antes e depois** (governança do DS, vale para arquivos de trabalho também). Passe grande é mais de 1 set, mais de 10 nós ou qualquer variable. `figma.saveVersionHistoryAsync('<o que muda> · antes · dd/mm/aaaa', '<ids, o que fica intocado, onde mora o rollback>')` no começo e o mesmo com ` · depois · ` no fim. Timeout não é rollback.
