@@ -157,3 +157,10 @@ Pergunta do Jonathan: com o drawer no lugar da segunda coluna, o que acontece ao
 - ML-04d `40008578:160244` · opção 3: layout da ML-04a com o drawer ABSOLUTE por cima de Esperando retirada (sombra `effect/elevation/level-3`); o card selecionado fica escondido embaixo do drawer.
 - Auditoria nas 3: 0 texto sem style fora de instância do DS (os 9 que aparecem são internos de PageHeader e campos), 0 cor sem token fora o logo da casca, 0 espaçamento solto fora o `paddingLeft 244` do topo. Versões `Multilojas · ML-04 opções de drawer para card de Esperando retirada · antes · 10/12/2026` e `· depois ·`.
 - Decisão pendente com o Jonathan: qual opção segue (recomendação: 1 ou 2).
+
+## 16 · Escolha da opção 1 e filtros que batem com as listas (10/12/2026)
+- Estado encontrado: o Jonathan removeu a ML-04a, a ML-04c e a ML-04d e deixou a ML-04b (opção 1, as duas colunas em lista com o drawer) em x 5520, y 80, agora com o id `40008580:162325`. A opção 1 é a escolhida.
+- Pedido: "colocar os filtros que condizam com as listas". Os cards e o drawer mostram tipo (Delivery, Retirada), loja e canal, então a barra ganhou `filtro · tipo` (Tipo · Todos) e `filtro · canal` (Canal · Todos), clones do InlineSelect `filtro · loja`, na ML-04 e na ML-04b.
+- Barra reorganizada em duas linhas: `busca` (SearchField em FILL) com "Ajustar layout" à direita, vão `spacing/gap-sm`; abaixo, `filtros e resumo` com `filtros` (Loja, Tipo, Canal, vão `spacing/gap-sm`) à esquerda e o resumo por status à direita.
+- Nota da ML-04 em y 1160 (40 abaixo da tela). Versões `Multilojas · filtros Tipo e Canal na ML-04 e ML-04b · antes · 10/12/2026` e `· depois ·`.
+- A validar com Produto: quais opções entram em Tipo (Delivery, Retirada, Consumo no local) e em Canal (Cardápio digital, WhatsApp, marketplaces, App do Garçom, Totem).
