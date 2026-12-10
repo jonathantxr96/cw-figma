@@ -141,3 +141,9 @@ Pedido do Jonathan: "separe em duas colunas: em preparação e esperando retirad
 
 ## 13 · ML-04a ao lado da ML-04 (10/12/2026)
 Jonathan aprovou a ML-04 em duas colunas ("gosto assim") e pediu a ML-04a ao lado. ML-04a `40008573:123917` foi para x 5520, y 80; ML-05 a ML-08 e as notas delas andaram 1360 para a direita (só posição, nada mais mudou); nota da ML-04 em y 1112, embaixo da ML-04. Section com 12320 × 1568, 0 sobreposição entre filhos visíveis. Versão `Multilojas · ML-04a ao lado da ML-04 · 10/12/2026`.
+
+## 14 · Em preparação e Esperando retirada em dois blocos (10/12/2026)
+Pedido: separar os dois status em dois blocos de cards, com mais espaço entre eles, porque a linha divisória não ficava clara.
+- ML-04: `bloco · em preparação` (`40008573:123171`, o `Card/Base` Flush que já existia, agora fixo em 588) e `bloco · esperando retirada` (`40008575:125474`, `Card/Base` Flush novo com a coluna 2 dentro, FILL). Divisória removida; vão entre os blocos e o drawer em `spacing/gap-lg` nas duas telas (ML-04 e ML-04a).
+- O Jonathan editou a ML-04 à mão antes deste passe: Em preparação virou grade de 2 cards por linha (3 linhas, 6 cards, todos ainda com o #4821) e o resumo foi para "6 em preparação". A edição dele foi mantida; só renomeei as linhas (`linha de pedidos 1` a `3`) e liguei o vão delas a `spacing/gap-sm`. Os 6 cards repetidos ficam como ele deixou.
+- Auditoria das duas telas: 0 texto sem style, 0 cor sem token (fora o logo da casca), 0 espaçamento solto fora o `paddingLeft 244` do topo. Um sublayer órfão numa instância duplicada à mão é ignorado pelo `findAll` (pegadinha conhecida). Versões `Multilojas · ML-04 colunas em dois blocos · antes · 10/12/2026` e `· depois ·`.
