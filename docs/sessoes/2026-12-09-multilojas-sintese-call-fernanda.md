@@ -97,3 +97,13 @@ Blueprint (`26:622`, versão 1.1): os 5 cards DECISÃO viraram passos definidos,
 Latência dos conectores 2 `26:1010`, 5 `26:1018`, 7 `26:1034` e 12 `26:1050` atualizada. Subtítulo e `nota-1` do cabeçalho dizem versão 1.1.
 Pendência fora do board: na call, Jonathan ficou de mandar depois o item restante (o terceiro ponto) e um print para a Fernanda.
 Versões: `Blueprint V1 Multilojas · call 09/12 · antes · 09/12/2026` e `· depois ·`.
+
+## 11 · Variante dark kitchen (pedido do Jonathan, 10/12/2026)
+Pedido: "cria a variante do blueprint para dark kitchen. ela mesmo me lembrou pra ver essa jornada também pra v1" (ela = Fernanda). Dark kitchen entra na V1, junto com franquia. Nada sobre dark kitchen nos docs nem nas calls de 08 e 09/12: tudo o que a variante afirmar além do blueprint 1.1 é hipótese e vai como "a validar com Produto".
+
+Diferença de modelo: franquia = uma matriz e vários donos (franqueados). Dark kitchen = um operador, várias marcas (lojas) na mesma cozinha física, mesma equipe, mesmo estoque.
+
+Análise (feita nesta sessão, a validar):
+- Continua: pedidos unificados (F4, S2, L1), mais central ainda; performance (F6, S3) comparando marcas; estabelecimentos e plano e módulos (F1 a F3, B1) como gestão das marcas; visão da loja (F8, L2) para cardápio e horário de cada marca.
+- Sai ou muda: S1 atribuir licença ao dono (não há franqueado; licença por loja pode seguir só como cobrança); B3 matriz cobra o franqueado (some); raia Loja deixa de ser outro ator (marca não é pessoa); S4 "vê tudo menos faturamento" vira permissão por função na mesma equipe (cozinha, atendimento, gerente); F5 agir pelo perfil da loja vira atrito (cozinha precisa aceitar e despachar direto na tela única).
+- Falta: fila de produção por cozinha (itens iguais de marcas diferentes, KDS); estoque físico compartilhado (pausa por falta vale em todas as marcas); abrir, fechar e pausar marcas em lote; cardápio com itens compartilhados entre marcas (opcional).
