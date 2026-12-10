@@ -15,7 +15,8 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro e conferir no 
 | ML-01 | Estabelecimentos · lojas e licenças da rede | `40008553:239166` | `40008554:246711` | F1 · F2 · S1 |
 | ML-02 | Estabelecimentos · atribuir licença ao dono da franquia (modal) | `40008553:241689` | `40008554:246721` | S1 · I4 (lacuna 1) |
 | ML-03 | Estabelecimentos · plano e módulos da loja (modal) | `40008553:241992` | `40008554:246731` | F3 · B1 |
-| ML-04 | Pedidos da rede · gestor atual com lojas da rede e drawer do pedido (tabela `40008553:239900` e kanban `40008554:246791` DEPRECATED ocultos) | `40008573:122328` | `40008554:246741` | F4 · F5 · S2 · L1 |
+| ML-04 | Pedidos da rede · Em preparação e Esperando retirada, sem pedido aberto (tabela `40008553:239900` e kanban `40008554:246791` DEPRECATED ocultos) | `40008573:122328` |
+| ML-04a | Pedidos da rede · pedido aberto: o drawer toma o lugar de Esperando retirada (logo abaixo da ML-04; a nota da ML-04 vale para as duas) | `40008573:123917` | `40008554:246741` | F4 · F5 · S2 · L1 |
 | ML-05 | Desempenho da rede · relatório atual com as lojas somadas | `40008553:240233` | `40008554:246751` | F6 · S3 |
 | ML-06 | Faturas da rede · cobrança de cada franqueado | `40008554:244011` | `40008554:246761` | F7 · B2 · B3 |
 | ML-07 | Visão da loja · Sabor da Serra · Aldeota selecionada | `40008554:244695` | `40008554:246771` | F8 · L2 |
@@ -129,3 +130,11 @@ Feedback do Jonathan sobre o kanban: "ficou bem ruim". O Gestor de Pedidos de ho
 3. Critério de atraso na rede.
 4. Som e repetição do alerta com várias lojas ao mesmo tempo.
 5. Colunas sem título, como hoje; as cores dos status seguem os tons de `Table 2/Status` do DS (a validar com o Mailton se Esperando retirada é Info).
+
+## 12 · ML-04 em dois estados (10/12/2026)
+Pedido do Jonathan: "separe em duas colunas: em preparação e esperando retirada. Sem drawer aberto. Quando clicar em um card, o drawer do pedido aparece e a segunda coluna dá lugar ao drawer".
+- ML-04 `40008573:122328`: sem drawer e sem pedido selecionado; colunas com cabeçalho (título heading/item + `CountBadge` MD Brand, padding inset-sm) Em preparação (4) e Esperando retirada (4, pedidos de retirada com PersonSimpleWalk e `Table 2/Status` Info). Resumo de status com só os dois status.
+- ML-04a `40008573:123917`: clone abaixo (y 1152) com o #4821 selecionado e o drawer `40008573:124091` no lugar da coluna 2 (coluna removida, sem divisória).
+- Nota `40008554:246741` abaixo das duas, reescrita. Section voltou a crescer (altura ajustada aos filhos visíveis).
+- Auditoria nas duas: 0 texto sem style, 0 cor sem token fora os 10 vetores do `Logo da loja`, 0 espaçamento solto fora o `paddingLeft 244` do `Topo · mestre`. Versões `Multilojas · ML-04 duas colunas e drawer só ao abrir pedido · antes · 10/12/2026` e `· depois ·`.
+- Pendência nova: com só duas colunas, onde ficam Saiu para entrega e Concluído (Ajustar layout)?
