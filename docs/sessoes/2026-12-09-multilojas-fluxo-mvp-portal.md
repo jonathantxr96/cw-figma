@@ -138,3 +138,6 @@ Pedido do Jonathan: "separe em duas colunas: em preparação e esperando retirad
 - Nota `40008554:246741` abaixo das duas, reescrita. Section voltou a crescer (altura ajustada aos filhos visíveis).
 - Auditoria nas duas: 0 texto sem style, 0 cor sem token fora os 10 vetores do `Logo da loja`, 0 espaçamento solto fora o `paddingLeft 244` do `Topo · mestre`. Versões `Multilojas · ML-04 duas colunas e drawer só ao abrir pedido · antes · 10/12/2026` e `· depois ·`.
 - Pendência nova: com só duas colunas, onde ficam Saiu para entrega e Concluído (Ajustar layout)?
+
+## 13 · ML-04a ao lado da ML-04 (10/12/2026)
+Jonathan aprovou a ML-04 em duas colunas ("gosto assim") e pediu a ML-04a ao lado. ML-04a `40008573:123917` foi para x 5520, y 80; ML-05 a ML-08 e as notas delas andaram 1360 para a direita (só posição, nada mais mudou); nota da ML-04 em y 1112, embaixo da ML-04. Section com 12320 × 1568, 0 sobreposição entre filhos visíveis. Versão `Multilojas · ML-04a ao lado da ML-04 · 10/12/2026`.
