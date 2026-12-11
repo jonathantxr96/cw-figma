@@ -180,3 +180,14 @@ Se aprovado, falta levar o mesmo cabeçalho às outras 12 telas de sessão (CX-0
 - CX-10, CX-13 e CX-14a tinham o frame `g` do cabeçalho em FILL dentro de um pai HUG, o que deixava 32 de sobra. O `g` passou para HUG, e agora as três têm o cabeçalho com 112, como as outras.
 - Todas as colunas foram reempilhadas: card 40 abaixo da tela e 160 até a tela seguinte. Section de telas com 7861 de altura e mãe com 9837. Checagem: 0 sobreposição.
 - **A CX-01a (`40008490:198367`) e o card dela não estão mais no arquivo**: a busca na página não acha nenhum nó com "CX-01a". Não foi esta sessão que apagou. A coluna x 4540 ficou vazia, entre a CX-01 e a CX-04, e não foi mexida.
+
+## 13 · Selo de status ao lado do título (11/12, 14 telas de sessão)
+
+Pedido do Jonathan: o selo (Aberto, Fechado, Modificada após fechamento) fica ao lado do nome do caixa, 8 de vão. Com muito selo, a linha de baixo ficava feia. Versões "Multicaixas · selo de status ao lado do título · antes/depois · 11/12/2026".
+- O `PageHeader` do DS (WIP) não tem encaixe ao lado do título. Por isso o `g` de cada tela ganhou o frame `linha · título e ações` (HORIZONTAL, SPACE_BETWEEN), com:
+  - `título e status` (HORIZONTAL, vão `spacing/gap-sm`): o título é clone do texto do PageHeader, com as mesmas variables, seguido do frame `tags`;
+  - o `PageHeader`, com o `Título` interno oculto e a largura das ações (307 ou 360).
+- CX-10, CX-13 e CX-14a não têm ações no PageHeader. Nelas o PageHeader ficou oculto.
+- Para o DS (Mailton): o `PageHeader` precisa de um encaixe para selo ao lado do título.
+- O selo "Modificada após fechamento" ainda corta o texto: o `Badge` do DS tem max-width 200, e esse limite não dá para mudar na instância. É pendência para o DS, ou um texto mais curto (UX writing).
+- Checagem: 0 sobreposição. Section de telas com 7845 de altura e mãe com 9821.
