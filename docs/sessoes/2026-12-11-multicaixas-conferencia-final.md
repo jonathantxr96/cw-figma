@@ -175,3 +175,8 @@ Os cards e as telas abaixo da CX-08 e da CX-12 subiram 32 para manter os 40 entr
 O selo ao lado do título ficou de fora: o título está dentro do `PageHeader` do DS, que não tem encaixe para isso.
 
 Se aprovado, falta levar o mesmo cabeçalho às outras 12 telas de sessão (CX-08a, 08b, 09, 09a, 09b, 10, 11, 11a, 12a, 13, 14, 14a).
+
+**Aprovado e levado às outras telas (11/12)**: o mesmo cabeçalho foi aplicado em CX-08a, 08b, 09, 09a, 09b, 10, 11, 11a, 12a, 13, 14 e 14a, com Sessão 0009 e Operador Marina Costa em todas. Versões "Multicaixas · cabeçalho da sessão em faixa de dados nas telas de sessão · antes/depois · 11/12/2026".
+- CX-10, CX-13 e CX-14a tinham o frame `g` do cabeçalho em FILL dentro de um pai HUG, o que deixava 32 de sobra. O `g` passou para HUG, e agora as três têm o cabeçalho com 112, como as outras.
+- Todas as colunas foram reempilhadas: card 40 abaixo da tela e 160 até a tela seguinte. Section de telas com 7861 de altura e mãe com 9837. Checagem: 0 sobreposição.
+- **A CX-01a (`40008490:198367`) e o card dela não estão mais no arquivo**: a busca na página não acha nenhum nó com "CX-01a". Não foi esta sessão que apagou. A coluna x 4540 ficou vazia, entre a CX-01 e a CX-04, e não foi mexida.
