@@ -155,3 +155,13 @@ Outros pontos da daily, sem mudança no Figma:
 Esperando a Fernanda:
 1. O Lessa descreveu o fluxo do PRD: quem marca como pago sem caixa aberto cai no caixa padrão do tipo. Isso conflita com o "padrão só para online" da call de 08/12, que está no I4, no D1, no P1, na CX-02 e nos alertas da CX-00 e da CX-01.
 2. A ativação parece ser por loja, do nosso lado (planejamento do Caio e feature flag). Se for, a CX-01a vira DEPRECATED e o G5 passa a ser passo do sistema.
+
+## 11 · Peças fora do DS Chef nas telas (11/12)
+
+Conferência por script nas 24 telas da section: as instâncias de topo vêm de 47 componentes do DS Chef. Fora o Alert, ficam fora do DS:
+1. `Breadcrumb · proposta` (componente local, 14 telas): o DS não tem breadcrumb. É candidato ao DS.
+2. Casca do Portal (topo e sidebar em frames com peças do DS dentro): o DS não publica a casca como componente, e o `NavItem` do DS é do tablet. A navegação lateral web é pendência do Mailton.
+3. `Selo Novo` (72 frames, 3 por tela): réplica do `Badge-default`.
+4. `estado · sem caixa aberto` (CX-04, CX-06, CX-06a, CX-06b, CX-06c): réplica do `Card/State/Empty`.
+
+Decisão do Jonathan (11/12): deixar como está. A lista serve de referência para o Patrick, já que na daily ficou que vale o DS em código quando o Figma divergir.
