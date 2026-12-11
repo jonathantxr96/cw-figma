@@ -164,3 +164,10 @@ Pergunta do Jonathan: com o drawer no lugar da segunda coluna, o que acontece ao
 - Barra reorganizada em duas linhas: `busca` (SearchField em FILL) com "Ajustar layout" à direita, vão `spacing/gap-sm`; abaixo, `filtros e resumo` com `filtros` (Loja, Tipo, Canal, vão `spacing/gap-sm`) à esquerda e o resumo por status à direita.
 - Nota da ML-04 em y 1160 (40 abaixo da tela). Versões `Multilojas · filtros Tipo e Canal na ML-04 e ML-04b · antes · 10/12/2026` e `· depois ·`.
 - A validar com Produto: quais opções entram em Tipo (Delivery, Retirada, Consumo no local) e em Canal (Cardápio digital, WhatsApp, marketplaces, App do Garçom, Totem).
+
+## 17 · Filtros e colunas num card só (11/12/2026)
+Pedido do Jonathan: "esses blocos poderiam ser unificados: os de filtros c/ os cards do kanban. E aí só os kanbans serem separados, não?". Feito em sessão irmã (a da variante dark kitchen), pelo Desktop Bridge.
+- Prática da página seguida: clone no mesmo lugar, a original oculta como `❌ DEPRECATED - ... (substituída por <id>, 11/12/2026)`.
+- ML-04 nova `40008584:13242` (substitui `40008573:122328`): a barra e os dois blocos viraram um `Card/Base` Flush só, `painel · busca, filtros e pedidos` `40008584:13986`. No ⇄ Body: `filtros · busca, filtros e resumo` (padding `spacing/inset-md-plus`, borda de baixo `border/default` em `stroke/width-default`) e `kanban · colunas` (Em preparação FILL, Esperando retirada 358, separadas por borda esquerda `border/default` em `stroke/width-default`, mesma altura). A tela foi de 1048 para 980.
+- ML-04b nova `40008584:14738` (substitui `40008580:162325`): o mesmo card (`40008584:15568`, 590) com as duas colunas em FILL, e o drawer de 380 continua fora, à direita, agora com a altura do card (`área · painel e detalhe`). Na largura de 550, a linha de filtros quebra: Loja e Tipo, depois Canal, e o resumo por status embaixo (`layoutWrap`, vãos em `spacing/gap-sm`).
+- Vãos 0 dos frames novos (`conteúdo`, `kanban · colunas`) ficaram sem variable (valor zero). Versões `ML-04 · filtros e kanban num card só · antes · 11/12/2026` e `· depois ·`.
