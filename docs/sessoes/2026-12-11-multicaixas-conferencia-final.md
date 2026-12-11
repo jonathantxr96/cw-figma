@@ -34,7 +34,7 @@ Nada foi apagado.
   - Os cards foram renomeados (`notas · CX-08`, `08a`, `08b`). As 13 citações nos outros cards foram trocadas (CX-05, 06, 06b, 06c, 09, 11a).
   - A CX-08 é o código antigo dessa tela (antes de virar CX-05b em 08/12).
 - **Coluna da CX-06** reordenada: CX-06a, CX-06c, CX-06b. A CX-06b é o erro do caso de caixa único, então o chip dela passou a "Variação de CX-06c".
-- **Happy path** de agora: CX-00 → CX-02 → CX-01 → CX-04 → CX-06 → CX-05 → **CX-08** → CX-09 → CX-10 → CX-12. As colunas ficam a cada 1480, de x 100 a x 13420.
+- **Happy path** de agora: CX-00 → CX-02 → CX-01 → CX-01a (desde o 3º passe) → CX-04 → CX-06 → CX-05 → **CX-08** → CX-09 → CX-10 → CX-12. As colunas ficam a cada 1480, de x 100 a x 13420.
 - **Camadas**: telas e cards reordenados para o painel ler CX-00 primeiro, cada tela seguida do card dela.
 - **Medidas**:
   - card 40 abaixo da tela e 160 entre o card e a tela seguinte da coluna;
@@ -90,10 +90,11 @@ Os blueprints foram alinhados às telas. Versões nomeadas: "Multicaixas · blue
 
 Visão do operador: é a CX-04 (Jonathan, 11/12). Não falta tela para ela.
 
-**Sobra uma divergência, que depende do Jonathan ou de Produto**:
-- G5 ("Define as permissões e ativa") é passo V1 no blueprint, mas na tela é a CX-01a, uma variação.
-- A CX-00 (loja nova) não mostra o aviso "controle ainda não está ativo".
-- Saídas possíveis: a CX-01a passa para a horizontal, ou o G5 vira passo condicional, conforme a resposta sobre "ativação por botão ou em lote".
+**G5 × CX-01a, resolvido (Jonathan, 11/12: "CX-01a na horizontal")**:
+- G5 ("Define as permissões e ativa") é passo V1 no blueprint; a CX-01a (`40008490:198367`) era variação da CX-01. Agora ela tem coluna própria no caminho feliz, em x 4540, com o card logo abaixo.
+- As colunas da CX-04 em diante andaram 1480 para a direita (42 nós). Section de telas 16280 × 7989; section mãe 16440 × 9965. Checagem: 50 nós visíveis, 0 sobreposição, 0 fora da section.
+- Versões: "Multicaixas · CX-01a no caminho feliz · antes/depois · 11/12/2026".
+- Continua aberto: a CX-00 (loja nova) não mostra o aviso "controle ainda não está ativo", e a ativação por botão ou em lote segue a validar com Produto.
 
 Nomenclatura exata não é prioridade (Jonathan, 11/12): nomes de caixa e rótulos ficam como estão.
 
