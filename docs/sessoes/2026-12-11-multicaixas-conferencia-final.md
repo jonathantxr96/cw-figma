@@ -109,7 +109,7 @@ Nomenclatura exata não é prioridade (Jonathan, 11/12): nomes de caixa e rótul
 Os itens "Aberto" dos cards continuam:
 - padrão online duplicado;
 - ativação por botão ou em lote;
-- onde se habilita o aviso de 24 h;
+- aviso de 24 h quando quem abriu saiu da lista do caixa: vai para quem pode fechar?;
 - textos dos motivos;
 - pendente online com o padrão fechado;
 - lista aberta ou colapsada;
@@ -123,3 +123,14 @@ Novo: se "qualquer atendente" conta como "atrelado" para o seletor da CX-06 e pa
 - Componentes do DS.
 - Sections READY_FOR_DEV (não há nesta página).
 - Os cards de comportamento, a não ser pelos códigos, chips e citações da §3.
+
+## 9 · Dúvidas do dev (11/12) e correções
+
+O doc de "Regras" (09/12, com a RN30) citado pelo dev não está no Drive nem no workspace. As respostas se apoiam no PRD, na call de 08/12 e nas respostas escritas da Fernanda (08/12).
+
+1. **Caixa padrão**: vale a Matriz (I4) e as telas. O padrão vale só para o online e é marcado no cadastro de cada caixa. Sem caixa aberto, o pagamento vai para a fila de pendências, não para o padrão (Fernanda, 08/12, resposta 9). Se as Regras dizem outra coisa, estão desatualizadas. Ainda em aberto: dois caixas no mesmo tipo. Como a CX-02 vem com os 4 tipos marcados, o 2º caixa já nasce em conflito com o Caixa Principal. Proposta a validar: um padrão por tipo (PRD RF01), o caixa novo vem sem os tipos já tomados e marcar um deles passa a marcação para ele, com aviso.
+2. **CX-11, "transfira a conta"**: erro do protótipo, corrigido. O dialog agora diz "Finalize a conta da mesa para liberar o fechamento do caixa." e o card diz "para finalizar a conta".
+3. **"Salvar e ativar" (fica na CX-01a, não na CX-00)**: com a ativação em lote do PRD e sem reativação depois de 7 dias, o botão não serve. Depende da Fernanda. Se o lote for confirmado, a CX-01a vira DEPRECATED e sai do caminho feliz, e o G5 vira passo do sistema (ativação em lote na migração).
+4. **CX-05d, "se habilitado"**: veio do texto do PRD (RF06) e ninguém desenhou essa configuração. Corrigido para a RN30: o card diz "Avisa sempre quem abriu, sem opção de ligar ou desligar (RN30)", e o P7 do blueprint do ciclo (`40008490:198191`) diz "avisa sempre quem abriu, também por notificação". Novo ponto aberto no card: se quem abriu saiu da lista do caixa, o aviso vai para quem pode fechar?
+
+Textos corrigidos com o estilo preservado: `I40008475:199043;3367:117783;40008475:199045`, o texto do card `40008551:223674`, `40008551:223593` e `40008490:198191`. Conferidos por screenshot; 0 sobreposição na section. Sem versão nomeada, porque o passe é pequeno (4 nós).
