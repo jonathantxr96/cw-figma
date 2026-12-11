@@ -165,3 +165,13 @@ Conferência por script nas 24 telas da section: as instâncias de topo vêm de 
 4. `estado · sem caixa aberto` (CX-04, CX-06, CX-06a, CX-06b, CX-06c): réplica do `Card/State/Empty`.
 
 Decisão do Jonathan (11/12): deixar como está. A lista serve de referência para o Patrick, já que na daily ficou que vale o DS em código quando o Figma divergir.
+
+## 12 · Cabeçalho da sessão em faixa de dados (11/12, só CX-08 e CX-12, para avaliação)
+
+Pedido do Jonathan: reduzir o vazio entre o título e os botões. A linha "Sessão 0009 · Marina Costa" ficou oculta como `❌ DEPRECATED - subtitulo (...)` e virou dois blocos no frame `datas`: `bloco · Sessão` (0009) e `bloco · Operador` (Marina Costa). Eles foram clonados do `bloco · Aberto em`, com os mesmos estilos e tokens. A faixa agora fica numa linha só: Sessão, Operador, Aberto em, Fechado em (na CX-12) e o selo. O cabeçalho perdeu uma linha.
+
+Os cards e as telas abaixo da CX-08 e da CX-12 subiram 32 para manter os 40 entre a tela e o card. Checagem: 0 sobreposição.
+
+O selo ao lado do título ficou de fora: o título está dentro do `PageHeader` do DS, que não tem encaixe para isso.
+
+Se aprovado, falta levar o mesmo cabeçalho às outras 12 telas de sessão (CX-08a, 08b, 09, 09a, 09b, 10, 11, 11a, 12a, 13, 14, 14a).
