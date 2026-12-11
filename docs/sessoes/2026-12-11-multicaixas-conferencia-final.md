@@ -69,39 +69,43 @@ Casca conferida por script nas 25 telas:
 - modo `web` explícito em todas;
 - todas com 1280 de largura.
 
-## 5 · Diverge do blueprint (não mexido; os blueprints ficaram intocados)
-1. **Entrada G2** ("Define o caixa padrão no tipo") e **I4** ("o caixa padrão passa a ser definido no tipo de pedido, não no cadastro do caixa") contradizem a call com a Fernanda (09/12). Pela call, o padrão é só de pagamento online e se marca no cadastro do caixa (CX-02).
-   - Também ficaram desatualizados: o subtítulo da Entrada ("conclusões automáticas vão ao caixa padrão do tipo"), P2, D1 e o conector 2 "CAIXA PADRÃO DO TIPO".
-2. **Ciclo P3** diz "Sangria vira transferência para o cofre". As telas dizem "conta do tipo Dinheiro".
-3. **Ciclo P2** ("pendências colapsadas e com paginação") × **O3** e a CX-08b (lista aberta com paginação). Continua aberto.
-4. **Ciclo P1**:
-   - "Um caixa aberto: entra direto" não tem tela;
-   - a CX-06c trata de um caixa atrelado, não de um caixa aberto.
-5. **Matriz do Ciclo**:
-   - R2 ("o destino aparece desabilitado com o caixa padrão") ficou velho: a coluna Destino da fila virou "Autoria e motivo";
-   - o subtítulo da Matriz ainda está na v1.0, e o blueprint já está na v1.3.
-6. **G5 × CX-00**: a CX-01a mostra "O controle de caixa ainda não está ativo", e a CX-00 (passo anterior, loja nova) não mostra. Pela ordem do happy path, a loja nova já estaria ativa.
-7. A **CX-01a** (ativar o controle, G5, passo V1 do blueprint) está como variação da CX-01. Se a ativação por botão for confirmada (Aberto do card), ela vira passo da horizontal.
+## 5 · Blueprint × telas (2º passe, 11/12: "a blueprint tem que bater com o fluxo e vice-versa")
+Os blueprints foram alinhados às telas. Versões nomeadas: "Multicaixas · blueprints alinhados às telas · antes / depois · 11/12/2026".
+
+**Entrada do pedido** (`40008459:18875`), agora na v1.2:
+- G1: o Caixa Principal recebe os pagamentos online de todos os tipos, e o Novo caixa tem nome, quem pode abrir e os tipos de pagamento online (CX-00, CX-02).
+- G2: "Marca o padrão de pagamentos online", no cadastro do caixa, com os tipos todos marcados (CX-02).
+- P1: "É pagamento online?". Se não for, lança no caixa aberto de quem marcou como pago; sem caixa aberto, vira pendente. Se for, segue para o caixa padrão online.
+- P2: "Tipo tem caixa padrão online?".
+- Conector 2: virou "CAIXA PADRÃO ONLINE" (camada renomeada).
+- Matriz: D1 trata o tipo sem padrão online; I4 virou "Padrão só para online, no cadastro do caixa" (Call 08/12).
+- Subtítulos do blueprint e da Matriz atualizados.
+
+**Ciclo do caixa** (`40008459:20043`), agora na v1.4:
+- P1: "Quantos caixas atrelados?" (CX-04, CX-06, CX-06a, CX-06c).
+- P2: fila no topo da sessão aberta, em tabela com paginação (CX-08b).
+- P3: conta do tipo Dinheiro (CX-09b).
+- Matriz: a R2 velha (destino desabilitado) virou "Pendente online com o padrão fechado". É a pergunta em aberto do card da CX-08b.
+- Subtítulos do blueprint e da Matriz atualizados.
+
+Visão do operador: é a CX-04 (Jonathan, 11/12). Não falta tela para ela.
+
+**Sobra uma divergência, que depende do Jonathan ou de Produto**:
+- G5 ("Define as permissões e ativa") é passo V1 no blueprint, mas na tela é a CX-01a, uma variação.
+- A CX-00 (loja nova) não mostra o aviso "controle ainda não está ativo".
+- Saídas possíveis: a CX-01a passa para a horizontal, ou o G5 vira passo condicional, conforme a resposta sobre "ativação por botão ou em lote".
+
+Nomenclatura exata não é prioridade (Jonathan, 11/12): nomes de caixa e rótulos ficam como estão.
 
 ## 6 · Falta (não desenhado, só listado)
-1. **CX-05 do operador** ("Meus caixas", sem Ver e operar todos), pelo G2 "Todos veem os próprios caixas". Hoje só existe a visão do gestor (Todos os caixas).
-2. **Fechamento com o esperado visível** (quem tem "Ver valores em caixa"). A CX-10 só mostra o fechamento às cegas. O O7 pede campos abertos e pré-preenchidos, e a regra às cegas é a exceção.
-3. **CX-04 da loja nova**, sem nenhum caixa fechado. O happy path conta a história de um restaurante novo, mas a CX-04 já tem 128 sessões fechadas.
-4. **Estorno ou cancelamento de pagamento** já lançado no caixa (Entrada R2). Desenho depende da regra.
-5. **Pendência que ninguém puxa** (Entrada R3). Depende da regra.
-6. A validar: **suprimento com Gestão Financeira** (transferência da conta do tipo Dinheiro para o Caixa). O blueprint P3 não cita, e as CX-09a e 09b cobrem só pagamento e sangria.
+1. **Fechamento com o esperado visível** (quem tem "Ver valores em caixa"). A CX-10 só mostra o fechamento às cegas.
+2. **CX-04 da loja nova**, sem nenhum caixa fechado.
+3. **Estorno ou cancelamento de pagamento** já lançado no caixa (Entrada R2). Desenho depende da regra.
+4. **Pendência que ninguém puxa** (Entrada R3). Depende da regra.
+5. A validar: **suprimento com Gestão Financeira**.
 
-## 7 · Continuidade de dados que sobrou (lista, não corrigido)
-- **"Balcão Delivery" não existe na CX-01** (Principal, Balcão, Salão), e é o caixa de toda a sessão 0009 (CX-08 a CX-14a).
-  - A CX-05 mostra o Caixa Principal aberto às 18:02 por Marina Costa, com parcial R$ 154,80, que são os números da sessão 0009. Pelos dados, a sessão 0009 é do Caixa Principal.
-  - Renomear exige rever a numeração por caixa: a tabela tem a 0128 do Caixa Principal em 06/12 e a 0009 em 05/12. Decidir o nome antes do handoff.
-- **CX-05 e CX-05d** têm 5 caixas abertos: Salão, Principal, Retirada, Terraço e Bar. A CX-01 cadastra só 3.
-- O fundo da CX-02 já mostra o Caixa Salão na lista, que é o caixa sendo criado no dialog. O fundo deveria ter 2 caixas.
-- A CX-06c diz "É o único caixa a que você está atrelado(a)". Isso não fecha com o Caixa Principal aberto a qualquer atendente.
-- A CX-10 diz "Nenhum pedido ou mesa/comanda esperando conclusão". O resto do fluxo diz "Mesas e comandas".
-
-## 8 · A validar com Produto (Rayra ou Fernanda)
-Os itens que já estão nos cards continuam:
+## 7 · A validar com Produto (Rayra ou Fernanda)
+Os itens "Aberto" dos cards continuam:
 - padrão online duplicado;
 - ativação por botão ou em lote;
 - onde se habilita o aviso de 24 h;
@@ -112,13 +116,9 @@ Os itens que já estão nos cards continuam:
 - nome da permissão Alterar sessão fechada;
 - esperado visível na correção.
 
-Novos desta conferência:
-- nome do caixa da sessão do fluxo (§7);
-- se o operador sem "Ver e operar todos" tem a tela da CX-05 (§6.1);
-- se "qualquer atendente" conta como "atrelado" para o seletor da CX-06 e para a CX-06c.
+Novo: se "qualquer atendente" conta como "atrelado" para o seletor da CX-06 e para a CX-06c.
 
-## 9 · Não mexido
-- Os blueprints e as Matrizes.
+## 8 · Não mexido
 - Componentes do DS.
 - Sections READY_FOR_DEV (não há nesta página).
 - Os cards de comportamento, a não ser pelos códigos, chips e citações da §3.
