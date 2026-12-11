@@ -134,3 +134,24 @@ O doc de "Regras" (09/12, com a RN30) citado pelo dev não está no Drive nem no
 4. **CX-05d, "se habilitado"**: veio do texto do PRD (RF06) e ninguém desenhou essa configuração. Corrigido para a RN30: o card diz "Avisa sempre quem abriu, sem opção de ligar ou desligar (RN30)", e o P7 do blueprint do ciclo (`40008490:198191`) diz "avisa sempre quem abriu, também por notificação". Novo ponto aberto no card: se quem abriu saiu da lista do caixa, o aviso vai para quem pode fechar?
 
 Textos corrigidos com o estilo preservado: `I40008475:199043;3367:117783;40008475:199045`, o texto do card `40008551:223674`, `40008551:223593` e `40008490:198191`. Conferidos por screenshot; 0 sobreposição na section. Sem versão nomeada, porque o passe é pequeno (4 nós).
+
+## 10 · Daily de multicaixas (11/12) no Figma
+
+Fonte: Wispr Flow, "[Daily] Multicaixas", 11/12, com Caio, Fernanda, Lessa e Patrick. Também o resumo do "Handoff - Multicaixas" da manhã.
+
+Decidido na daily e aplicado (versões "Multicaixas · decisões da daily 11/12 · antes/depois · 11/12/2026"):
+- **Fila da loja = pendente do dia seguinte**: é a mesma lista, que aparece quando alguém abre um caixa.
+  - Card da CX-08b: entrou nas Regras e saiu do Aberto.
+  - Matriz do ciclo (v1.5): a R2 ficou oculta como `❌ DEPRECATED - gap · R2 (respondida ...)` e virou a I9 (`40008605:79702`). Contagens: REGRA QUE FALTA · 1, INSIGHT · 9.
+- **iFood com entregador do iFood e pagamento na maquininha**: segue o online, ou seja, o caixa padrão do tipo ou a fila se ele estiver fechado. O aviso de "dinheiro teórico" fica fora das primeiras versões (Lessa).
+  - Matriz da entrada (v1.3): I7 nova (`40008605:79712`), INSIGHT · 7.
+- As sections dos blueprints cresceram para caber as Matrizes: Entrada com 1434 de altura e Ciclo com 1585. Checagem: 0 sobreposição na section mãe e na de telas.
+
+Outros pontos da daily, sem mudança no Figma:
+- O Patrick assume o front e vai passar a jornada e as telas com o Jonathan.
+- O Lessa disse que vale o "DESK" (provavelmente o DS em código) quando um componente do Figma divergir.
+- A migração vai ser gradual, com piloto e feature flag. Cada loja nova ou sem histórico ganha um caixa inicial padrão, o que bate com a CX-00.
+
+Esperando a Fernanda:
+1. O Lessa descreveu o fluxo do PRD: quem marca como pago sem caixa aberto cai no caixa padrão do tipo. Isso conflita com o "padrão só para online" da call de 08/12, que está no I4, no D1, no P1, na CX-02 e nos alertas da CX-00 e da CX-01.
+2. A ativação parece ser por loja, do nosso lado (planejamento do Caio e feature flag). Se for, a CX-01a vira DEPRECATED e o G5 passa a ser passo do sistema.
