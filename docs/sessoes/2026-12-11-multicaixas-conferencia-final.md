@@ -11,6 +11,7 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo e conferir os nós no 
 
 ## 2 · Eliminado
 Nada foi apagado.
+- **Decisão do Jonathan (11/12): manter a CX-14.** A proposta abaixo fica só como registro; não aplicar.
 - **Proposta: apagar a CX-14** (`40008475:146149`, dialog "Alterar a sessão do Balcão Delivery?", e o card `40008551:223724`).
   - Motivo: é uma confirmação antes de entrar na edição, e não antes da ação financeira. A ação financeira é "Salvar correção", na CX-14a.
   - A mensagem do dialog ("a sessão continua fechada, a correção fica no histórico, Modificada após fechamento") já está no alerta do topo da CX-14a.
