@@ -200,7 +200,10 @@ Pedido do Jonathan, repassado pela sessão Multicaixas. Versões "Multicaixas ·
 1. **Componentes**:
    - Desanexados: só os 6 Alerts (CX-00, 05d, 08a, 10, 13, 14a), que ficam como estão por decisão do Jonathan.
    - Componente local: só o `Breadcrumb · proposta`, porque o DS não tem breadcrumb.
-   - Réplicas a trocar: `Selo Novo` (72), que vira `Badge` Yellow Solid SM, e `estado · sem caixa aberto` (5: CX-04, 06, 06a, 06b, 06c), que vira `Card/State/Empty` MD Center (set `913c10ab1dfdfc37583454f6c2327cb61fb82c3a`, importado). A troca foi barrada pelo modo automático, porque em 11/12 o Jonathan tinha dito "deixa como está". Espera a aprovação dele.
+   - Réplicas trocadas (aprovado pelo Jonathan, versões "Multicaixas · réplicas trocadas pelo DS · antes/depois · 14/12/2026"):
+     - os 72 `Selo Novo` da sidebar viraram `Badge · Novo` (Badge Yellow Solid SM, 46×22; o selo antigo media 38×18);
+     - os 5 `estado · sem caixa aberto` viraram `Card/State/Empty` MD Center, com o mesmo título, texto, ícone CashRegister e botão Primary "Abrir caixa": CX-06b `40008619:13127`, CX-06c `40008619:13172`, CX-06a `40008619:13209`, CX-06 `40008619:13246`, CX-04 `40008619:13283`.
+     - Os antigos ficaram ocultos como `❌ DEPRECATED - ...`. Não há sobreposição, e os screenshots da CX-06a e do item CW App Store foram conferidos.
    - A casca (topo e sidebar) continua em frames: o DS não tem peça equivalente.
    - As linhas de checkbox da CX-02 são Checkbox do DS mais texto, porque o Checkbox não tem rótulo.
 2. **Inset 12 do header**: a referência `40008475:145515` é o `g` do Cabeçalho, com vão de 12 ligado a `spacing/inset-sm-plus`. As 24 telas já estavam assim (e o Cabeçalho com `spacing/gap-sm-plus`). Nada foi mudado.
