@@ -1,5 +1,6 @@
 # Sessão · Multicaixas · conferência final antes do handoff (11/12/2026)
 
+Docs anteriores de Multicaixas (07/12 a 09/12) em `docs/sessoes/arquivo/`.
 Sessão filha. Pedido do Jonathan: última conferência entre o blueprint, o happy path (horizontal) e as variações (abaixo de cada tela), sem redundâncias, antes de formalizar o handoff da primeira entrega.
 Quem continuar: carregar a skill `pdcw`, ler este arquivo e conferir os nós no Figma. O Figma é a verdade.
 

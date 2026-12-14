@@ -27,7 +27,7 @@ Antes de iniciar qualquer comando ou atividade, estimar o contexto já usado mai
 
 ## Passagem de sessão (antes de compactar)
 
-Conversa longa (perto de compactar ou já compactada) + pedido novo de trabalho: documentar a sessão em `docs/sessoes/AAAA-MM-DD-<tema>.md` (modelo em `docs/sessoes/_modelo.md`), commitar e abrir uma sessão filha com contexto limpo (`start_session`, context "fresh") cujo brief manda carregar a `pdcw`, ler esse doc e conferir os nós no Figma antes de escrever. Ao começar trabalho que continua outra sessão, procurar primeiro em `docs/sessoes/`.
+Conversa longa (perto de compactar ou já compactada) + pedido novo de trabalho: documentar a sessão em `docs/sessoes/AAAA-MM-DD-<tema>.md` (modelo em `docs/sessoes/_modelo.md`), commitar e abrir uma sessão filha com contexto limpo (`start_session`, context "fresh") cujo brief manda carregar a `pdcw`, ler esse doc e conferir os nós no Figma antes de escrever. Ao começar trabalho que continua outra sessão, procurar primeiro em `docs/sessoes/` (doc vigente de cada tema); docs superados vão para `docs/sessoes/arquivo/`.
 
 ## Limites (conteúdo, não permissão)
 
