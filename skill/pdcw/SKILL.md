@@ -48,6 +48,13 @@ Exigência do Jonathan: nada de fazer o que não foi pedido.
 - **Componente local só em último caso.** Antes de compor qualquer peça, verificar se ela existe no DS Chef (catálogo do Projeto, instâncias já usadas no arquivo e o próprio arquivo do DS). Existindo, instanciar do DS. Não existindo, parar e perguntar antes de compor qualquer peça nova; componente local só com OK explícito do Jonathan.
 - **Ao terminar**, listar exatamente o que foi criado ou alterado (ids e nomes) e mais nada.
 
+## ⚠ Regra número 0.6 · Pedido em texto livre: montar o pedido completo antes de agir
+
+Decisão do Jonathan (14/12/2026): ele pede em texto livre, sem modelo, e a IA DEVE entender e fazer da melhor maneira. Antes do primeiro execute de escrita, preencher por conta própria os campos de `docs/modelo-de-pedido.md` (Tarefa, Onde, Tipo, Superfície e modo, Fazer, Não mexer, Base, Ler, Pronto quando, Retorno):
+- **Onde**: link do pedido → seleção atual no Figma (`snippets/00-conexao.js`) → último alvo da conversa → `docs/sessoes/`. **Tipo**: proposta, salvo "atual", "as-is", "como é hoje" ou "print". **Base**: "igual a", "use como base" ou a tela vizinha já certa. **Ler**: só a referência do índice que a tarefa pede.
+- **Fazer**: quebrar o pedido em passos concretos sem ampliar o escopo (Regra 0.5). **Pronto quando**: um critério com número, conferido por script. **Retorno**: ids e contagens + screenshot de recorte.
+- Anunciar o pedido montado numa frase (Regra 0.5) e executar. Perguntar só o que nada disso resolve (em geral, o alvo ou o "o quê" de um pedido vago): uma pergunta curta, com a leitura mais provável como sugestão.
+
 ## ⚠ Regra número 1 · DS Chef primeiro (forma curta; completa em `references/ds-chef.md`)
 
 - **Existe no DS Chef?** Instanciar o componente publicado (importComponentSetByKeyAsync / importComponentByKeyAsync + `createInstance()`, ou `getMainComponentAsync()` de instância já usada). **É PROIBIDO recriar um frame que imita um componente existente**, inclusive tabela montada à mão (Regra 6). Snippets `03-instanciar-ds.js` e `14-trocar-replica-por-instancia.js`.
