@@ -198,3 +198,14 @@ Versões: `Blueprint as-is Multilojas · usuários e licença · antes · 14/12/
 - D8 `55:924`: usuário criado pelo dono vê todos os estabelecimentos (fonte Jonathan 14/12, no lugar de sandbox). D1 `55:904` e conector 1 `55:1214`: a compra é com o Comercial.
 - Matriz `55:1266` (versão 1.1): P1 ganhou resposta parcial `55:1411` (quem vende é o Comercial; faltam o caminho até a Implantação e o preço) · D3 `55:1412` (sandbox de 30/11 diz "lojas marcadas no usuário"; Jonathan diz que vê todas: conferir no sandbox) · I4 `55:1426` (restringir acesso custa uma licença). Contagens: Regra 0 · Pergunta 3 · Dúvida 3 · Insight 4.
 - Section `55:847` agora 4296 × 1164.
+
+## 18 · As-is 1.2 · o dono escolhe as lojas de cada usuário (14/12/2026)
+Fala do Jonathan: "Ah é vdd... Cada usuário cadastrado, eu como lojista consigo setar quais estabelecimentos a pessoa vai acessar." O sandbox de 30/11 estava certo; o caminho de licença extra para restringir (seção 17) não existe.
+Versões: `Blueprint as-is Multilojas · lojas por usuário · antes · 14/12/2026` e `· depois ·`.
+- D8 `55:924`: ao cadastrar cada usuário, o dono escolhe quais estabelecimentos ele acessa (fonte sandbox).
+- Blueprint voltou a 12 slots: Gestão da rede 9 a 11, Venda 12 (D9), divisor `apos slot 11`.
+- Frame novo `coluna · matriz e arquivo` `55:1440` com a Matriz e `Arquivo · respondidas e substituídas (não apagar)` `55:1441`:
+  - D3 `55:1412` respondida (resposta `55:1446`) · I4 `55:1426` substituída (`55:1447`);
+  - `passos substituídos · versão 1.1` `55:1448`: `❌ DEPRECATED - step-D10` `55:1374`, `❌ DEPRECATED - step-B3` `55:1389` e `❌ DEPRECATED - connect · 12` `55:1404` (oculto).
+- Matriz (versão 1.2): Regra 0 · Pergunta 3 (P1 com resposta parcial: quem vende é o Comercial) · Dúvida 2 · Insight 3.
+- Section `55:847` agora 4116 × 1412.
