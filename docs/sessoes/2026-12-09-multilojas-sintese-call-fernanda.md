@@ -123,3 +123,17 @@ Section `🟡 07 · Jornada · Blueprint da V1 · variante dark kitchen (10/12/2
 - `Arquivo · comparação com a 06` `41:975`: nada respondido ainda; seis cards levam respostas da 06 e dizem como ficam aqui: saiu 06 S1 `41:1892` e 06 B3 `41:1905`; mudou 06 F5 `41:1918` e 06 S4 `41:1931`; vale igual 06 D1 `41:1944` e 06 P1 `41:1957`.
 - Versões: `Blueprint dark kitchen · antes · 10/12/2026` e `· depois ·`.
 - Hipóteses desta variante (nada sobre dark kitchen nas calls de 08 e 09/12): todos os cards DECISÃO e as pendências R, P e D acima. Validar com a Fernanda.
+
+## 13 · Correção do Jonathan: estabelecimentos só pelo Comercial CW (14/12/2026)
+Fala do Jonathan: "O operador não consegue adicionar nem remover estabelecimentos. Quem faz isso é o time Comercial CW. Então, eu como lojista, ao querer adicionar uma nova loja, tenho que ligar na CW, contratar um novo plano, o time comercial adiciona o estabelecimento e aí eu visualizo no meu login de lojista. Logo, a blueprint tem que ser atualizada pra essa nova linha. Toda a jornada de multilojas (visualizar todos os pedidos de todas as lojas e tal) tem que ser feita levando em conta que o lojista vai ver tudo na conta dele (já com o plano contratado e o sistema configurado pela CW)."
+
+Regra nova (vale para a 06 franquia e a 07 dark kitchen):
+1. Adicionar ou remover estabelecimento não é self-service: o lojista liga na CW, contrata o plano, o Comercial CW cadastra a loja e configura o sistema.
+2. A loja aparece pronta na conta do lojista (o login que ele já tem). Toda a jornada multilojas (pedidos unificados, desempenho, faturas, visão da loja) parte desse estado: plano contratado e sistema configurado pela CW.
+3. Ator novo na jornada: Comercial CW (raia própria ou dentro de Billing, a decidir pelo template).
+
+Conflitos com o que estava decidido (registrar na Matriz, não resolver sozinho):
+- 06 B1 / P1 (09/12): "franqueador muda plano e módulos sem o time de parcerias". A nova regra diz que plano é contratado com o Comercial. Dúvida: mudança de plano ou módulo de loja existente continua self-service?
+- 06 S1 / I4 / ML-02: "franqueador compra licença por loja e atribui ao dono da franquia". Com a loja criada pelo Comercial, a compra da licença sai do painel; resta saber se a atribuição do acesso ao dono da franquia também é feita pela CW.
+- 07 O3 a O5 (marcas, status em lote, itens compartilhados) e B3 (licença por marca): revisar com a mesma lógica.
+- Portal (`W81jTjB5rlvo9CmQ7H4Akz`, section `40008553:239165`): ML-01, ML-02 e ML-03 assumem self-service. Fora desta correção; follow-up se o Jonathan pedir.
