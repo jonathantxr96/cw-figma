@@ -137,3 +137,33 @@ Conflitos com o que estava decidido (registrar na Matriz, não resolver sozinho)
 - 06 S1 / I4 / ML-02: "franqueador compra licença por loja e atribui ao dono da franquia". Com a loja criada pelo Comercial, a compra da licença sai do painel; resta saber se a atribuição do acesso ao dono da franquia também é feita pela CW.
 - 07 O3 a O5 (marcas, status em lote, itens compartilhados) e B3 (licença por marca): revisar com a mesma lógica.
 - Portal (`W81jTjB5rlvo9CmQ7H4Akz`, section `40008553:239165`): ML-01, ML-02 e ML-03 assumem self-service. Fora desta correção; follow-up se o Jonathan pedir.
+
+## 14 · Blueprints 06 (v1.2) e 07 (v1.1) com a regra do Comercial CW (14/12/2026)
+Execução: Desktop Bridge (`figma_execute` com `fileKey`). No início o Bridge desta sessão ficou sem plugin (porta ocupada por outras sessões) e a leitura inicial foi pelo MCP oficial, só leitura; tudo o que foi escrito passou pelo Bridge, depois que o Jonathan reabriu o plugin. Screenshots pelo `figma_capture_screenshot` do Bridge.
+Versões: `Blueprints Multilojas · Comercial CW · antes · 14/12/2026` e `· depois ·`.
+
+Igual nas duas:
+- Fase nova `fase · CONTRATAÇÃO COM A CW` (2 slots) antes de Entrada no painel. Todas as raias ganharam `slot-1` e `slot-2` no início; slots, `macro-divider · apos slot N` e `connect · N` renomeados com +2 e deslocados 360. Divisor novo após o slot 2; divisores com 994 de altura.
+- Raia nova `swimlane · C · Comercial CW` (azul 77,163,230, ícone ☎), abaixo de Billing: raia própria em vez de entrar em Billing, porque Comercial é quem contrata e cadastra, e Billing segue sendo assinatura e faturas.
+- Passos novos (status "existe", fonte: fala do Jonathan de 14/12): F0/O0 "Liga na CW e contrata o plano" · C1 "Contrata o plano da loja (marca) nova" · C2 "Cadastra a loja (marca) e configura".
+- Conectores novos: `connect · 1 · →C · CONTRATAÇÃO DO PLANO` (ação humana, por telefone) e `connect · 2 · C→ · LOJA/MARCA PRONTA NA CONTA` (automático, aparece no login que o lojista já tem).
+- F1/O1 e F2/O2: descrição diz que as lojas (marcas) já chegam prontas, cadastradas pelo Comercial CW.
+- Card "a validar": borda tracejada e chip `a validar com Produto` no lugar de `V1`.
+
+Section 06 (`26:620`, agora 4838 × 1433), versão 1.2:
+- Fase `48:652` · raia C `48:671` · F0 `48:752` · C1 `48:765` · C2 `48:778` · conectores `48:791` (1 F→C) e `48:798` (2 C→F) · divisor `48:750`.
+- A validar: F3 `26:705` "Vê plano e módulos das lojas" (D2) · B1 `26:947` (D2) · S1 `26:861` "Libera acesso do dono da loja" (D3) · latência do conector `26:1018` (agora 7).
+- Matriz `26:1066`: D2 `48:811` (F3 · B1 · C1, mudar plano de loja existente continua pelo painel?) · D3 `48:823` (S1 · C2 · I4, quem atribui o acesso ao dono da franquia?) · I5 `48:835` (loja nova só pelo Comercial CW). Texto "vazio" da Dúvida `30:498` oculto. Contagens: Regra 0 · Pergunta 1 · Dúvida 2 · Insight 4.
+- Arquivo `30:485`: I4 `30:511` saiu da Matriz como substituída (resposta `48:845`); P1 `26:1111` ganhou `revisao` `48:846` (em revisão, ver D2). Título e subtítulo atualizados.
+- Cabeçalho `26:623`: subtítulo e `nota-1` com a versão 1.2.
+
+Section 07 (`41:464`, movida para x 19702 para não encostar na 06, agora 5378 × 1524), versão 1.1:
+- Fase `48:464` · raia C `48:483` · O0 `48:572` · C1 `48:585` · C2 `48:598` · conectores `48:611` (1 O→C) e `48:618` (2 C→O) · divisor `48:570`.
+- A validar (D2): O3 `41:1114` "Vê plano e módulos das marcas" · B1 `41:1532` · latência do conector `41:1628` (agora 6).
+- Revisados sem mudar o status: O4 `41:1131` e O5 `41:1150` (só marcas já cadastradas pela CW; não cria nem remove marca) · B3 `41:1584` (cada marca entra por plano contratado com o Comercial; cobrança CW → operador por marca; segue DECISÃO).
+- Matriz `41:904`: D2 `48:629` (O3 · B1 · C1) · I5 `48:641`. Contagens: Regra 3 · Pergunta 4 · Dúvida 2 · Insight 5.
+- Arquivo `41:975`: card 06 P1 `41:1957` ganhou `revisao` `48:651`; subtítulo atualizado.
+- Cabeçalho `41:467`: subtítulo e `nota-1` com a versão 1.1.
+
+Para validar com a Fernanda: D2 (06 e 07) e D3 (06). Nada decidido nesta sessão.
+Pendência fora do escopo: telas do Portal ML-01, ML-02 e ML-03 (`W81jTjB5rlvo9CmQ7H4Akz`, section `40008553:239165`) ainda assumem que o lojista adiciona loja sozinho.
