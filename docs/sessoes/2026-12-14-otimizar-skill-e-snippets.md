@@ -49,3 +49,11 @@ Pedido do Jonathan: "Enxugue e otimize!!!". Objetivo: deixar as requisições ma
 - Não mudar o sentido de nenhuma regra.
 - Não mexer em CLAUDE.md, settings nem permissões.
 - Não tocar no Figma.
+
+## Resultado (14/12/2026)
+
+- `SKILL.md`: 75.984 → 15.342 bytes. Núcleo com as Regras 00, 00.1, 0.1, 0.5 e 2 na íntegra, formas curtas das Regras 1 e 5, regras de ouro, fluxo, execução enxuta e índice.
+- 12 referências em `skill/pdcw/references/` (as 10 do plano mais `tokens.md`, com a Regra 5 completa, e `regras-de-ouro-e-fluxo.md`, com §0, §1 e §7 completos). §3 foi para `operacao-real.md` e §9 para `contexto-cw.md`.
+- Conferência: as 309 linhas não vazias do original estão, idênticas, no núcleo ou numa referência; nenhuma ausente.
+- Snippets 09 a 14 criados (sintaxe conferida com `node --check`; ainda não rodados no Figma).
+- Pendência: o `references/cardapio-web-contexto.md` citado na skill nunca esteve no pacote.

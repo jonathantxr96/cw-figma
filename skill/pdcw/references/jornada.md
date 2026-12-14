@@ -1,0 +1,28 @@
+# Jornada de usuário (§5b)
+
+Referência da skill `pdcw`. Ler quando o pedido for jornada, blueprint ou mapa da jornada. O link do template (§9) está em `contexto-cw.md`. Os números de regra (Regra N) e de seção (§N) são os da skill original; o índice do `SKILL.md` diz em que arquivo cada um mora.
+
+## 5b · Jornada de usuário (template oficial)
+
+Quando Jonathan pedir "jornada de usuário", "jornada", "blueprint" ou "mapa da jornada", seguir SEMPRE o template da jornada do App do Garçom: arquivo Cardápio Digital · FY2026.2, section `🟡 WIP · Jornada App do Garçom` (node `40008029:17957`, link em §9). Só o conteúdo muda (atores, fases, passos, conectores, pendências); estrutura, anatomia, nomes de camada, legenda e lógica de códigos ficam iguais. Antes de montar, abrir o template (screenshot + metadata) e copiar a estrutura dele; no mesmo arquivo, duplicar os frames do template e trocar o conteúdo; em outro arquivo, reconstruir com a mesma anatomia.
+
+**Organização**: uma section externa `🟡 WIP · Jornada <iniciativa>` (status no emoji) com uma section interna por recorte: `Blueprint · <recorte>` (ex.: "Configuração e vínculo", "Operação de salão"). Cada section interna tem o frame do blueprint e, ao lado, o frame `Matriz · lacunas, regras e perguntas` do mesmo recorte.
+
+**Frame do blueprint** (auto-layout vertical, fundo claro, cantos arredondados), nesta ordem:
+1. `diagram-header`: `title-and-badge` (`title-icon` quadrado de 56 com ícone Phosphor da iniciativa + `title-texts` com `titulo` "Jornada do/da <tema>" e `subtitulo` com a pergunta que o mapa responde, versão e data, ex.: "Versão 2.2 (26/10/2026): ...", e o ADR ou decisão que define as partes); `legend` com Status (`+ novo`, `↗ melhoria`, `✓ existe`), Parte ou fase de entrega (ex.: Agora · Próxima rodada · <dependência>, ou MVP · pós-MVP · depois) e o tipo de integração (ícone Lightning = automático, HandPointing = ação humana); `legend-notas` (`nota-1`, `nota-2`) explicando tracejado, DECISÃO, de onde vem o "existe" e o que é seta cheia vs tracejada.
+2. `macro-stages`: `spacer` de 240 (largura do cabeçalho da raia) + uma pílula `fase · <NOME EM CAIXA ALTA>` por fase, com largura = número de slots da fase × 180.
+3. `flowchart-swimlanes`: uma raia por ator, `swimlane · <letra> · <Ator>` (ex.: `C · Cliente`, `G · Garçom`, `A · Administrador`, `K · Cozinha`, `X · Caixa`, `M · Maquininha`, `B · Billing`), altura 184, cada uma com cor própria e fixa por ator. Dentro: `lane-header` de 240 (`header-icon-circle` 44 com ícone Phosphor, `nome` do ator e `sub` com aparelho e contexto, ex.: "App do Garçom · celular Android agora") e `lane-steps` com slots de 180 (`slot-N` vazio ou `step-<código>`). Entre as fases, `macro-divider · apos slot N` (linha vertical tracejada atravessando todas as raias).
+
+**Card de passo** (`step-<código>`, 180 com `card-body` de 168, branco, ligado por `horizontal-connector` aos vizinhos da raia): `card-top` com `number-badge` do código (letra da raia + número sequencial no recorte: G3, X1, A6); no lugar do badge entra uma tag quando o passo é condicional: `Alternativo · <código>` (outro caminho ou exceção), `Com <condição> · <código>` (ex.: "Com tablet") ou `DECISÃO` (escolha com dois ramos, destacada); depois `titulo` (verbo + objeto, curto), `descricao` (1 a 3 linhas: o que acontece e onde) e `chips` com status (novo, melhoria, existe) + parte. Passo condicional tem borda tracejada.
+
+**Conectores entre raias** (`connect · <slot> · <origem>→<destino> · <EVENTO EM CAIXA ALTA>`, ex.: `connect · 14 · G→X · MESA EM FECHANDO`): seta vertical no slot do evento, rótulo em pílula com ícone de integração (automático ou ação humana) e, abaixo, a latência pretendida ("instantâneo, online"). Seta cheia = parte atual; tracejada = fica para depois. **Espera dentro da raia**: `time-gap · <raia> · <de>→<até>` com relógio e duração estimada ("~15-25 min (produção)") sobre linha tracejada.
+
+**Matriz · lacunas, regras e perguntas do mapa** (ao lado do blueprint, mesmo fundo da section): `matriz-header` com `titulo` "Lacunas, regras e perguntas do mapa" e `subtitulo` explicando a leitura (cor = tipo de pendência, código = card do mapa a que se refere, chip = quem responde), versão, data e o que já foi respondido e arquivado. Colunas fixas, cada uma com cor própria, contagem no título e descrição curta:
+- `REGRA QUE FALTA · N` (código R): ninguém decidiu ainda; trava o desenho.
+- `PERGUNTA · N` (código P): alguém sabe; falta perguntar.
+- `DÚVIDA · N` (código D): as fontes divergem ou não provam.
+- `INSIGHT · N` (código I): já sabemos; muda o desenho.
+- `ESCOPO TÉCNICO · <tema> · N` (código T), em faixa larga à direita: aparelho e tecnologia; quem decide é a Engenharia.
+Card de pendência (`gap · <código>`): `number-badge` + `ref` com o card do mapa (`BP1 G8`, `BP2 raia M`, `BP1 conectores`), `titulo`, `descricao` curta (cita quem disse e quando, se houver resposta parcial) e `chips` de dono (Produto, Design, Engenharia, UX writing, Mailton (DS), Comercial/Billing, parceiro) + parte, quando não for a parte atual. Pendência respondida sai da matriz e vai para o Arquivo, com a contagem atualizada no subtítulo.
+
+**Regras de conteúdo**: fases e passos vêm da demanda, do briefing e da Central (o "existe" só com fonte; sem medição vira Dúvida); cada card do mapa que tem pendência é citado pelo código na Matriz; nada de dado real de lojista; sem travessão; textos em pt-BR com maiúscula no início. O blueprint é artefato de discovery: não segue as Regras 1 e 3 de tela, mas segue auto-layout (Regra 2) e nomes de camada funcionais. Antes de montar, anunciar em uma frase (Regra 0.5) o arquivo, a página, os recortes, os atores (raias) e as fases, e seguir.
