@@ -177,3 +177,15 @@ Jornada atual (as-is), nas palavras do Jonathan:
 3. A partir daí, cada estabelecimento é uma instância dentro do login do dono. Para ver a operação de outra loja, ele precisa trocar de instância.
 
 Ainda não confirmado: o que o Jonathan quer construir no lugar das sections 06 e 07 (só esse as-is, ou o as-is mais a V1 proposta a partir dele) e se franquia e dark kitchen continuam separados.
+
+## 16 · Section 06 nova · blueprint as-is (14/12/2026)
+Pedido do Jonathan: "Só o as-is" (no lugar dos blueprints apagados, sem proposta). Execução pelo Desktop Bridge, montado do zero com a anatomia do template §5b (o blueprint antigo, que servia de base, foi apagado). Versões: `Blueprint as-is Multilojas · antes · 14/12/2026` e `· depois ·`.
+
+Section `🟡 06 · Jornada · Blueprint as-is de Multilojas (14/12/2026)` · id `55:847` · x 14624, y 0, 4116 × 1149 · frame `jornada · as-is multilojas` `55:848`.
+- `Blueprint · Dono com várias lojas hoje (AS IS)` `55:849`: `diagram-header` (legenda com Status "existe" e Fonte: Jonathan 14/12, Central, sandbox, relato), `macro-stages`, `flowchart-swimlanes` `55:895`.
+- Raias: `D · Dono da conta` `55:896` · `I · Implantação CW` `55:930` · `S · Sistema CW` `55:964` · `B · Billing` `55:998`. 12 slots de 180.
+- Fases: Contratação (1) · Implantação CW (2-3) · Acesso à conta (4-5) · Operação do dia (6-8) · Gestão da rede (9-11) · Venda (12); divisores após 1, 3, 5, 8 e 11.
+- Passos: D1 `55:904` compra 1 ou N licenças por telefone · B1 `55:1006` · I1 `55:940` configura cada loja com o e-mail do dono · I2 `55:942` (Alternativo: suporte ativa multiestabelecimentos) · S1 `55:976` uma instância por loja · D2 `55:910` · D3 `55:912` · S2 `55:982` · D4 `55:916` · D5 `55:918` troca de instância · S3 `55:986` (A confirmar: loja fora da tela não sinaliza, 2 relatos) · D6 `55:920` · D7 `55:922` · B2 `55:1024` · D8 `55:924` · D9 `55:926` (Alternativo: link multilojas).
+- Conectores: `55:1214` 1 D→B LICENÇAS COMPRADAS · `55:1221` 2 D→I CONFIGURAÇÃO INICIAL · `55:1228` 3 I→S LOJA CONFIGURADA · `55:1235` 6 S→D NOVO PEDIDO · `55:1242` 8 D→S TROCA DE INSTÂNCIA · `55:1249` 10 B→D FATURAS DAS LOJAS.
+- `Matriz · lacunas, regras e perguntas` `55:1266`: Regra 0 · Pergunta P1 `55:1278` (quem vende as licenças), P2 `55:1288` (quem ativa multiestabelecimentos), P3 `55:1300` (o que entra na configuração inicial e prazo) · Dúvida D1 `55:1313` (loja fora da tela para de receber?), D2 `55:1323` (pedidos de várias lojas na mesma tela) · Insight I1 `55:1336` (trocar de instância é a dor central), I2 `55:1346` (loja nova não é self-service), I3 `55:1356` (visão da rede já existe fora dos pedidos).
+- Fontes: fala do Jonathan de 14/12 e section 04. Nada de proposta. "Implantação CW" é o nome usado pelo Jonathan; quem vende a licença ficou como P1.
