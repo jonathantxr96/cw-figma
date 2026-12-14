@@ -167,3 +167,13 @@ Section 07 (`41:464`, movida para x 19702 para não encostar na 06, agora 5378 �
 
 Para validar com a Fernanda: D2 (06 e 07) e D3 (06). Nada decidido nesta sessão.
 Pendência fora do escopo: telas do Portal ML-01, ML-02 e ML-03 (`W81jTjB5rlvo9CmQ7H4Akz`, section `40008553:239165`) ainda assumem que o lojista adiciona loja sozinho.
+
+## 15 · Blueprints 06 e 07 apagados pelo Jonathan; jornada atual (14/12/2026)
+Fala do Jonathan: "As blueprints estavam erradas, por isso eu apaguei." Conferido no board em 14/12: as sections 06 (`26:620`) e 07 (`41:464`) não existem mais; ficam só as sections 01 a 05. As seções 9 a 14 deste doc descrevem nós que não existem mais (histórico; a versão `Blueprints Multilojas · Comercial CW · depois · 14/12/2026` no histórico do board guarda o último estado).
+
+Jornada atual (as-is), nas palavras do Jonathan:
+1. O cliente liga e adquire as licenças: 1 ou N, com N = número de filiais que ele quer.
+2. O time de **Implantação CW** (não "Comercial CW", como estava na seção 13) faz a configuração inicial de cada estabelecimento, atrelado ao e-mail do dono.
+3. A partir daí, cada estabelecimento é uma instância dentro do login do dono. Para ver a operação de outra loja, ele precisa trocar de instância.
+
+Ainda não confirmado: o que o Jonathan quer construir no lugar das sections 06 e 07 (só esse as-is, ou o as-is mais a V1 proposta a partir dele) e se franquia e dark kitchen continuam separados.
