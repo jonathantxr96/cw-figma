@@ -192,3 +192,29 @@ Pedido do Jonathan: o selo (Aberto, Fechado, Modificada após fechamento) fica a
 - O selo "Modificada após fechamento" ainda corta o texto: o `Badge` do DS tem max-width 200, e esse limite não dá para mudar na instância. É pendência para o DS, ou um texto mais curto (UX writing).
 - Checagem: 0 sobreposição. Section de telas com 7845 de altura e mãe com 9821.
 - **Atualização (11/12, Jonathan: "tem que exibir o texto da flag inteiro")**: nos frames `tags` das 14 telas de sessão, os `Table/Status` deram lugar ao `Badge` do DS (mesma variante e mesmo rótulo), instanciado direto e com `maxWidth` removido. O limite de 200 do Badge aninhado dentro do Table/Status não dá para mudar na instância; no Badge de topo, dá. Agora "Modificada após fechamento" aparece inteiro (211). Os 15 Table/Status antigos ficaram ocultos como `❌ DEPRECATED - ...`. Continua para o DS (Mailton): rever o max-width 200 do Badge.
+
+## 14 · Conferência de 14/12: componentes, inset do header e legendas
+
+Pedido do Jonathan, repassado pela sessão Multicaixas. Versões "Multicaixas · inset do header e legendas curtas · antes/depois · 14/12/2026".
+
+1. **Componentes**:
+   - Desanexados: só os 6 Alerts (CX-00, 05d, 08a, 10, 13, 14a), que ficam como estão por decisão do Jonathan.
+   - Componente local: só o `Breadcrumb · proposta`, porque o DS não tem breadcrumb.
+   - Réplicas a trocar: `Selo Novo` (72), que vira `Badge` Yellow Solid SM, e `estado · sem caixa aberto` (5: CX-04, 06, 06a, 06b, 06c), que vira `Card/State/Empty` MD Center (set `913c10ab1dfdfc37583454f6c2327cb61fb82c3a`, importado). A troca foi barrada pelo modo automático, porque em 11/12 o Jonathan tinha dito "deixa como está". Espera a aprovação dele.
+   - A casca (topo e sidebar) continua em frames: o DS não tem peça equivalente.
+   - As linhas de checkbox da CX-02 são Checkbox do DS mais texto, porque o Checkbox não tem rótulo.
+2. **Inset 12 do header**: a referência `40008475:145515` é o `g` do Cabeçalho, com vão de 12 ligado a `spacing/inset-sm-plus`. As 24 telas já estavam assim (e o Cabeçalho com `spacing/gap-sm-plus`). Nada foi mudado.
+3. **Legendas**: a referência `40008460:48043` é o subtítulo do `Table/CardHeader` (CX-08b). No mesmo estilo foram reescritos os subtítulos de card, de modal e do PageHeader, pelas props quando em instância:
+   - Mostrando as 4 movimentações desta sessão, com a correção feita depois do fechamento. → 4 movimentações, com a correção feita após o fechamento. (CX-12a)
+   - Corrija o dinheiro e a retirada. Valores de cartão, Pix e online não mudam. → Corrija dinheiro e retirada. Cartão, Pix e online ficam travados. (CX-14a)
+   - Mostrando as 3 movimentações desta sessão. → 3 movimentações nesta sessão. (11 telas)
+   - Confira o dinheiro. O sistema preenche e bloqueia os valores de cartão, Pix e online. → Confira o dinheiro. Cartão, Pix e online vêm preenchidos e travados. (CX-10)
+   - Defina quem abre, opera e fecha cada caixa e de quais tipos de pedido ele recebe pagamentos online. → Quem abre, opera e fecha cada caixa e de quais tipos recebe o online. (CX-00, 01, 02)
+   - Todo caixa recebe pedidos de qualquer tipo: o pagamento vai para o caixa aberto de quem marcou o pedido como pago. → Recebe pedidos de qualquer tipo. O pagamento vai ao caixa aberto de quem marcou como pago. (modal da CX-02, hoje com o subtítulo oculto)
+   - É o único caixa a que você está atrelado(a). → É o seu único caixa atrelado. (CX-06c)
+   - Sessão 0009 · Balcão Delivery · Marina Costa · fechado em 05/12 às 23:40 → Balcão Delivery · sessão 0009 · fechada em 05/12 às 23:40 (modal da CX-14)
+   - Você tem acesso a todos os caixas da loja. Selecione Meus caixas para ver só os seus. → Todos os caixas da loja. Em Meus caixas, só os seus. (CX-05, 05d)
+   - Abra um caixa para começar ou consulte os caixas fechados. → Abra um caixa ou consulte os fechados. (CX-04, 06, 06a, 06b, 06c)
+   - 22 ago – 20 set · comparado ao período anterior → 22 ago a 20 set · comparado ao período anterior (tirado o travessão; 6 cards na CX-05 e na CX-05d)
+   - Mantidas por já serem curtas: os subtítulos de Card/Header (Entradas e saídas de dinheiro no caixa, Vendas desta sessão, sem os pendentes, Contado no fechamento, etc.), "Uma linha por sessão. Quem abre o caixa é quem fecha.", "Você está atrelado(a) a 2 caixas: Principal e Balcão.", "Aberto por Ana Souza às 10:02" e "Balcão Delivery · sessão 0009". As descrições dos Alerts e do estado vazio não entraram: têm outro papel.
+   - Checagem: 0 sobreposição. Section de telas com 7895 de altura e mãe com 9871. Screenshots da CX-10 e da CX-02 conferidos.
