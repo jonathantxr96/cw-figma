@@ -189,3 +189,12 @@ Section `🟡 06 · Jornada · Blueprint as-is de Multilojas (14/12/2026)` · id
 - Conectores: `55:1214` 1 D→B LICENÇAS COMPRADAS · `55:1221` 2 D→I CONFIGURAÇÃO INICIAL · `55:1228` 3 I→S LOJA CONFIGURADA · `55:1235` 6 S→D NOVO PEDIDO · `55:1242` 8 D→S TROCA DE INSTÂNCIA · `55:1249` 10 B→D FATURAS DAS LOJAS.
 - `Matriz · lacunas, regras e perguntas` `55:1266`: Regra 0 · Pergunta P1 `55:1278` (quem vende as licenças), P2 `55:1288` (quem ativa multiestabelecimentos), P3 `55:1300` (o que entra na configuração inicial e prazo) · Dúvida D1 `55:1313` (loja fora da tela para de receber?), D2 `55:1323` (pedidos de várias lojas na mesma tela) · Insight I1 `55:1336` (trocar de instância é a dor central), I2 `55:1346` (loja nova não é self-service), I3 `55:1356` (visão da rede já existe fora dos pedidos).
 - Fontes: fala do Jonathan de 14/12 e section 04. Nada de proposta. "Implantação CW" é o nome usado pelo Jonathan; quem vende a licença ficou como P1.
+
+## 17 · As-is 1.1 · usuários veem todas as lojas; restringir pede licença (14/12/2026)
+Fala do Jonathan: "eu, como lojista e dono de multilojas, quando crio usuários, eles podem ver todos os meus estabelecimentos. Caso contrário, tem que ligar no comercial, solicitar outra licença só p/ o estabelecimento que eu quero que o fulano veja."
+Versões: `Blueprint as-is Multilojas · usuários e licença · antes · 14/12/2026` e `· depois ·`.
+- Slot novo 12 na fase Gestão da rede (agora 4 slots, 9 a 12); Venda passou para o slot 13; divisor `apos slot 12` (era 11). 13 slots.
+- D10 `55:1374` (Alternativo) "Liga no Comercial para restringir um usuário" · B3 `55:1389` (Alternativo) "Cobra a licença extra" · conector `55:1404` 12 D→B LICENÇA PARA RESTRINGIR ACESSO.
+- D8 `55:924`: usuário criado pelo dono vê todos os estabelecimentos (fonte Jonathan 14/12, no lugar de sandbox). D1 `55:904` e conector 1 `55:1214`: a compra é com o Comercial.
+- Matriz `55:1266` (versão 1.1): P1 ganhou resposta parcial `55:1411` (quem vende é o Comercial; faltam o caminho até a Implantação e o preço) · D3 `55:1412` (sandbox de 30/11 diz "lojas marcadas no usuário"; Jonathan diz que vê todas: conferir no sandbox) · I4 `55:1426` (restringir acesso custa uma licença). Contagens: Regra 0 · Pergunta 3 · Dúvida 3 · Insight 4.
+- Section `55:847` agora 4296 × 1164.
