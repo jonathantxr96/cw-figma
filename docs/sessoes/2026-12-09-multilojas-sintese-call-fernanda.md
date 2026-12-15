@@ -220,3 +220,26 @@ Section `🟡 07 · Jornada · Blueprint da proposta V1 de Multilojas (14/12/202
 - Conectores: `57:1892` 1 D→B · `57:1899` 2 D→I · `57:1906` 3 I→S · `57:1913` 6 S→D NOVO PEDIDO · `57:1920` 8 D→S AÇÃO NO PEDIDO · `57:1927` 11 D→S TELA DE UMA LOJA · `57:1934` 13 B→D.
 - `Matriz · lacunas, regras e perguntas` `57:1953`: R1 `57:1961` status na tela geral (conflita com a decisão de 09/12: agir pelo perfil da loja) · R2 `57:1971` edição de pedido de outra loja · R3 `57:1983` estado "Escolha uma loja" · P1 `57:1998` limite de lojas em tempo real · P2 `57:2008` multiestabelecimentos na implantação · P3 `57:2020` pedido manual · D1 `57:2033` seletor na barra × por tela (testar nas entrevistas) · I1 `57:2048` a I4 `57:2078`.
 - A validar: Fernanda (R1, R2, P2, P3), Lessa (P1, R2), Mailton (R3, D1).
+
+## 20 · Call com a Rayra (15/12/2026) e o que muda na section 07
+Fonte: Wispr Flow, "Multilojas", 15/12/2026, 14h30 a 15h, Jonathan e Rayra Silva (transcrição lida inteira).
+
+Decisões da call:
+- Foco exclusivo na **Gestão unificada de pedidos** (pedidos e operação). Próximo tema: Gestão unificada de cardápio e ações em massa. Depois: juntar números (relatórios). Estoque e CMV bem depois.
+- Problema: quem tem várias lojas ou marcas não vê os pedidos de todas numa tela; trocar de loja deixa a outra sem sinalizar. Caso que puxa: várias marcas na mesma cozinha.
+- Permissionamento e viabilidade técnica fora do desenho: mostrar problema e experiência; Lessa valida. Instância macro (multimarca) sobre micro pode cair.
+- "Ver todas" fica fora da instância de uma loja (não é filtro dentro da loja 2). No gestor de pedidos, todas por padrão, com filtro por loja ou marca. Forma técnica em aberto.
+- Ações na visão geral, sem trocar de instância: mudar status (já existe hoje), editar pedido, incluir ou excluir item, criar pedido manual escolhendo a loja. Jonathan e Rayra preferem assim.
+- Proposta não fechada: 3 ou 4 lojas ou marcas visíveis por vez (maioria da pesquisa tem 2 ou 3).
+- Persona a definir no PRD: gerente da loja (opera) × gestor (visão geral).
+- Link multilojas: a investigar (link agregador × link direto por marca).
+- Próximos passos: Jonathan valida o problema com cliente em 16/12, escreve o PRD (modelo da Rayra), ajusta o fluxo e revisa com a Rayra.
+
+Pedido do Jonathan (15/12): "Atualizar agora" a section 07 com o que a call fechou, sem esperar o PRD. Mudanças pedidas na 07 (`57:1449`):
+1. D5 `57:1523` e D6 `57:1525` saem de DECISÃO para definidos (fonte: call Rayra 15/12); D6 ganha incluir ou excluir item. D7 `57:1527` confirmado.
+2. R1 `57:1961` e R2 `57:1971` vão para o Arquivo com a resposta da call (direção: agir na visão geral; confirmação técnica com o Lessa segue).
+3. D1 `57:2033` ganha resposta parcial: "ver todas" fora da instância da loja, gestor abre com todas e filtra por loja; forma técnica em aberto. P1 `57:1998` ganha a proposta de 3 ou 4 por vez.
+4. S2 `57:1591` e I2 `57:1551`: marcar como hipótese técnica (a validar com Engenharia).
+5. Fora do recorte atual, sem apagar: D9 `57:1531` e B2 `57:1647` (tema juntar números), D12 `57:1537` (link multilojas, a investigar). Marcar como "próximo tema" ou equivalente no template.
+6. Insights novos: foco só em Gestão unificada de pedidos (Rayra 15/12); caso principal é várias marcas na mesma cozinha; persona sai do PRD.
+7. Cabeçalho com versão 1.1 e nota da call de 15/12.
