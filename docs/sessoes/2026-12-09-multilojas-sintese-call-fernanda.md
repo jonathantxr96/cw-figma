@@ -243,3 +243,15 @@ Pedido do Jonathan (15/12): "Atualizar agora" a section 07 com o que a call fech
 5. Fora do recorte atual, sem apagar: D9 `57:1531` e B2 `57:1647` (tema juntar números), D12 `57:1537` (link multilojas, a investigar). Marcar como "próximo tema" ou equivalente no template.
 6. Insights novos: foco só em Gestão unificada de pedidos (Rayra 15/12); caso principal é várias marcas na mesma cozinha; persona sai do PRD.
 7. Cabeçalho com versão 1.1 e nota da call de 15/12.
+
+## 21 · Section 07 v1.1 · call com a Rayra aplicada (15/12/2026)
+Pedido do Jonathan, repassado pela sessão Multilojas: aplicar as 7 mudanças da seção 20 sem esperar o PRD. Execução pelo Desktop Bridge (na primeira tentativa o plugin estava desconectado; seguiu depois do "continue"). Versões: `Blueprint proposta V1 Multilojas · call Rayra 15/12 · antes · 15/12/2026` e `· depois ·`. A section 07 estava em x 19040, y 128 (movida à mão); posição mantida. KDS com cozinha compartilhada não entrou (sem resposta do Jonathan).
+
+1. D5 `57:1523` e D6 `57:1525`: sem tag DECISÃO, sem tracejado, chip `V1`. D6: "Edita, inclui ou exclui item no drawer, no contexto da loja do pedido, sem trocar de instância". D7 `57:1527` com "confirmado na call de 15/12". Latência do conector 8 `57:1920`: "vale na loja do pedido, sem trocar de instância (call 15/12)".
+2. Frame novo `coluna · matriz e arquivo` `74:470` com a Matriz e `Arquivo · pendências respondidas (não apagar)` `74:471`: R1 `57:1961` (resposta `74:476`) e R2 `57:1971` (resposta `74:477`), badge cinza.
+3. Resposta parcial em D1 `57:2033` (`74:478`: ver todas fora da instância, gestor abre com todas e filtra por loja ou marca; forma técnica em aberto) e P1 `57:1998` (`74:479`: 3 ou 4 lojas ou marcas por vez, não fechado).
+4. S2 `57:1591` e I2 `57:1551`: tag `Hipótese técnica` (azul claro), tracejado, chip `a validar com Engenharia`. S2 ganhou a descrição da call.
+5. D9 `57:1531`, B2 `57:1647`, D12 `57:1537`: tag `Próximo tema`, tracejado, chip `próximo tema`, opacidade 55%. Conector 13 `57:1934` com 55% e latência "próximo tema: juntar números". Nada apagado.
+6. Insights: I5 `74:480` foco só na Gestão unificada de pedidos · I6 `74:494` caso principal é várias marcas na mesma cozinha · I7 `74:508` persona sai do PRD. Contagens: Regra 1 (R3) · Pergunta 3 · Dúvida 1 · Insight 7.
+7. Cabeçalho `57:1451`: subtítulo com a versão 1.1 (15/12) e `nota-1` explicando Hipótese técnica e Próximo tema; legenda ganhou os chips `a validar com Engenharia` e `próximo tema`. Subtítulo da Matriz com a versão 1.1.
+Section `57:1449` agora 4656 × 1658.
