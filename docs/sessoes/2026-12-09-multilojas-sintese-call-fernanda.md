@@ -255,3 +255,13 @@ Pedido do Jonathan, repassado pela sessão Multilojas: aplicar as 7 mudanças da
 6. Insights: I5 `74:480` foco só na Gestão unificada de pedidos · I6 `74:494` caso principal é várias marcas na mesma cozinha · I7 `74:508` persona sai do PRD. Contagens: Regra 1 (R3) · Pergunta 3 · Dúvida 1 · Insight 7.
 7. Cabeçalho `57:1451`: subtítulo com a versão 1.1 (15/12) e `nota-1` explicando Hipótese técnica e Próximo tema; legenda ganhou os chips `a validar com Engenharia` e `próximo tema`. Subtítulo da Matriz com a versão 1.1.
 Section `57:1449` agora 4656 × 1658.
+
+## 22 · PRD da Gestão unificada de pedidos no Google Docs (16/12/2026)
+Pedido do Jonathan, repassado pela sessão Multilojas: escrever o PRD da Gestão unificada de pedidos, com a primeira persona (operação de várias marcas na mesma cozinha).
+- Doc: [PRD - Multilojas](https://docs.google.com/document/d/1GxJXO966JoszOfcJ02ctCW7jGruSLpm6inT0jVmxhrg/edit). O link passado como "modelo da Rayra" era esse doc, criado pelo Jonathan em 16/12 com uma lista de temas de roadmap e sem seções de PRD. Resposta do Jonathan: "Escrever nesse doc", sem cópia. O título do doc não mudou.
+- Estrutura escrita acima da lista: Resumo · Contexto · Problema · Persona (principal: quem opera várias marcas na mesma cozinha; futura: gestor de rede ou franquia) · Jornada (as-is e to-be) · Objetivos · Requisitos (RF1 a RF9 e de experiência) · Fora de escopo e próximos temas · Métricas (tudo "a definir com Produto") · Riscos, dúvidas e dependências · Validação com cliente (16/12), para o Jonathan preencher · Próximos passos · Referências · Roadmap de Multilojas (contexto), com a lista original intacta.
+- Dados usados (board, section 01 e 02b): 101 respostas; 54% "acompanhar os pedidos de várias lojas" (56% com 2 lojas, 53% com 3 ou mais); 15 pessoas nos relatos; 46% marcas na mesma cozinha, 37% mesma marca em várias unidades, 5% franquias; lojas: 46% com 2, 40% com 3 a 5, 13% com 6 ou mais; planilha 44%, ERP 36%, WhatsApp 26%. Benchmark (03c): iFood e Takeat têm tela única; 99Food, Saipos e Brendi em parte; CW não.
+- Atenção: o resumo da call de 08/12 no Wispr diz "cardápio igual entre lojas (54%)"; o board mostra que os 54% são de acompanhar pedidos e que cardápio é 44%. O PRD segue o board.
+- Fontes lidas: Wispr Flow, transcrições inteiras de "Multilojas" (15/12, Rayra) e "[Disc] Multilojas" (08/12, Fernanda); board FigJam sections 01, 02b e 03c pelo MCP oficial (Bridge desconectado nessa hora) e 06 e 07 pelo Desktop Bridge depois que ele voltou; seções 15 a 21 deste doc.
+- Anonimização: nenhuma rede, marca ou pessoa de cliente no PRD (exemplo: "uma rede de dark kitchen multimarca com três marcas").
+- Compartilhamento não mudou; o doc não foi enviado a ninguém.
