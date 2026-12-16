@@ -266,3 +266,11 @@ Pedido do Jonathan, repassado pela sessão Multilojas: escrever o PRD da Gestão
 - Anonimização: nenhuma rede, marca ou pessoa de cliente no PRD (exemplo: "uma rede de dark kitchen multimarca com três marcas").
 - Compartilhamento não mudou; o doc não foi enviado a ninguém.
 - Ajuste do Jonathan (16/12): logo da CW no cabeçalho padrão do doc (header `kix.vqyvmpwj957`, imagem `kix.5jq2ysol3g9j`, 62 × 40 pt), que se repete em todas as páginas; sem cabeçalho diferente na primeira página. Imagem pela URL pública do site da CW (`cardapioweb.com/wp-content/uploads/2024/01/Logo-Cardapio-Web.png`, a mesma enviada pelo Jonathan). O sumário lateral do Docs lê os títulos: Título 1 no nome do PRD, Título 2 nas seções e Título 3 nas subseções e nos temas do roadmap; nada foi inserido no corpo.
+
+## 23 · Frill e BeeFood no benchmark 03c (16/12/2026)
+
+- Frill (board Ideias de recursos, ~25 termos de busca, 23 ideias lidas): 3 ideias sustentam a Gestão unificada de pedidos (Integração de uma unidade com as outras, 2 votos; dark kitchen, 1; Nome do estabelecimento na via da cozinha, 4, em desenvolvimento). 4 pedem o mesmo em entregas, app do motoboy e KDS. As mais votadas são de cardápio em várias lojas (4) e fidelidade integrada (5). Jonathan decidiu não levar essas evidências para o PRD.
+- A ideia "dark kitchen" cita a BeeFood. Página lida: beefood.com.br/sistema-dark-kitchen (com as perguntas frequentes).
+- Section 03c (`4:1547`): coluna `coluna · BeeFood` e 7 `célula · BeeFood` entre Brendi e "Cardápio Web hoje" (clones das células da Brendi, com selo de situação trocado). Situação: pedidos numa tela Tem, acesso por loja Não documentado, cardápio central Tem, números Tem, estoque/caixa Parcial, marcas e CNPJs Tem, cliente na loja certa Parcial. Subtítulo, fonte e card de limites citam a BeeFood. Frame e section com 2892 de largura; nada ao lado foi afetado.
+- Cards de leitura ("O que se repete", "O que isso sugere") não mudaram.
+- Versões nomeadas: "03c benchmark · coluna BeeFood · antes/depois · 16/12/2026".
