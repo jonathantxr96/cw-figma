@@ -42,3 +42,38 @@ Quem continuar: carregar a skill `pdcw`, ler este arquivo inteiro, ler `2026-12-
 
 ## 5 · Commits e versões
 - Este doc: commit "Multilojas: passagem de sessão do Gestor da rede em aba nova (happy path no Portal)".
+
+## 6 · Happy path montado (21/12/2026, sessão filha)
+Respostas do Jonathan antes de montar:
+- Cardápio e Gestão de entregas: **só a entrada**. O happy path termina em Pedidos da rede; os dois ficam como itens do menu da aba nova, com nota de que abrem o que já existe.
+- O botão que abre a aba nova **fica no lugar de "Gestão de pedidos"** no menu da loja, quando o usuário tem acesso a mais de um estabelecimento (2 já conta).
+
+Section `🟡 01 · [TO BE] Happy path · Gestor da rede em aba nova (21/12/2026)` · `40009005:139951` · x 0, y 120, 10080 × 1520. Telas de 1920 (template web 1920, grid web-lg) com 80 de vão; notas 40 abaixo de cada tela. Modo `web` explícito herdado da casca.
+
+| Código | Tela | id | Notas | Base clonada |
+|---|---|---|---|---|
+| HP-01 | Portal da loja · Gestão de pedidos abre o Painel do grupo em aba nova | `40009005:139952` | `40009005:149872` | ML-07 (sem breadcrumb e sem o alerta de visão da loja) |
+| HP-02 | Painel do grupo · Início · operação de hoje e ontem | `40009005:140198` | `40009005:149882` | ML-05 |
+| HP-03 | Pedidos da rede · quatro colunas, sem pedido aberto | `40009005:148691` | `40009005:149892` | ML-04 |
+| HP-04 | Pedidos da rede · pedido de Em preparação aberto no drawer | `40009005:146519` | `40009005:149902` | HP-03 + drawer da ML-04b |
+| HP-05 | Pedidos da rede · Pedido pronto: o pedido vai para Pronto | `40009005:147605` | `40009005:149912` | HP-03 + drawer da HP-04 |
+
+O que mudou em relação à ML-04/ML-04b:
+- Menu da aba nova: Início (House), Pedidos da rede, Cardápio (BookOpen), Gestão de entregas (Motorcycle). Cartão "Grupo Sabor da Serra · Painel do grupo · 4 marcas".
+- HP-01: item `Item · Gestão de pedidos · abre o Painel do grupo em aba nova` com ícone ArrowSquareOut à direita.
+- HP-02: cartões Vendas, Pedidos e Ticket médio de hoje com a linha "Ontem" (frame `valor e ontem` no ⇄ Body, porque o slot é horizontal); tabela "Hoje e ontem por marca (4)" com Marca, Pedidos hoje, Vendas hoje, Vendas ontem, Cancelamentos hoje; filtros Marca e Loja.
+- HP-03 a HP-05: quatro blocos `Card/Base` Flush (Em preparação Warning, Pronto Success, Esperando retirada Info, Entregue Neutral), card com a MARCA no lugar do bairro (frame `marca`), filtro Marca antes de Loja, busca "cliente, pedido, marca ou loja", resumo com os 4 status (linha com wrap). Drawer do #4821 (delivery, Sabor da Serra · Aldeota, R$ 86,90): HP-04 Em preparação com Finalizar + Pedido pronto; HP-05 Pronto há 0 min só com Finalizar.
+- Marcas fictícias: Sabor da Serra, Forno da Serra, Poke do Mar, Açaí Serrano.
+
+Auditoria da section: 0 texto sem style, 0 cor sem token, 0 espaçamento solto fora o `paddingLeft 244` do `Topo · mestre` (pendência da casca), 5 de 5 telas com modo explícito.
+Versões: `Multilojas · happy path do Gestor da rede em aba nova · antes · 21/12/2026` e `· depois ·`.
+
+Decisão tomada na execução (dizer ao Jonathan): quatro colunas + drawer de 380 em 1440 deixavam colunas de ~170, ilegíveis; as telas foram para 1920.
+
+Pendências (nas notas): nome do item e da aba (UX writing); se o usuário ainda acessa o gestor só da loja; D-1 até o mesmo horário ou o dia todo; outros números no Início; Gestão de entregas só com o módulo; o card mostra a loja quando a marca está em mais de uma loja; critério de atraso no grupo; CTA de Pronto no delivery (Finalizar ou Saiu para entrega); permissão para mudar status pelo Painel do grupo.
+
+Erros desta etapa (não repetir):
+- Clonar um card que está dentro do slot de outra instância e colocar em outro slot gera nós com proxies quebrados (`node does not exist` ou edição que não pega). Montar o card solto (fora de instância), ajustar e só depois `appendChild` no slot; ou clonar a tela inteira (a cópia nasce limpa).
+- `layoutMode` de SLOT não muda: para empilhar itens num ⇄ Body horizontal, pôr um frame vertical dentro.
+- `Card/Base` tem `maxWidth 1200` e `minWidth 240`: zerar na instância ao passar a tela para 1920 ou ao estreitar colunas.
+- Busca ampla com `findAll` em várias páginas travou o plugin por minutos: buscar numa página de cada vez.
