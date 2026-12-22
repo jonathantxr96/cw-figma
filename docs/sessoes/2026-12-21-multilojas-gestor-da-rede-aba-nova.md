@@ -114,3 +114,12 @@ Pedido do Jonathan: o drawer abre ocupando a lateral toda, com o efeito blur do 
 - HP-04 renomeada "... aberto no drawer em altura total, sobre o scrim"; notas da HP-04 e da HP-05 atualizadas (fechar o drawer ou clicar no scrim volta para a HP-03).
 - Auditoria: 0 texto sem style, 0 cor sem token, 0 espaçamento solto fora o `paddingLeft 244` do topo, 4 de 4 telas com modo. Versões `Multilojas · drawer em altura total com scrim · antes · 22/12/2026` e `· depois ·`.
 - A section estava com 5520 de largura na hora (mexida no arquivo); mantida.
+
+## 12 · Itens do pedido em pai e filhos no drawer (22/12/2026)
+Pedido do Jonathan: os itens do pedido indentados em estrutura de pai e filhos. Pergunta curta; resposta: item e complementos.
+- `seção · itens` dos drawers: um frame `item · <produto>` (vertical) por produto com a linha do produto (pai) e, embaixo, `complemento · ...` (filhos) com `paddingLeft` em `spacing/inset-md`, texto no style e cor da linha "Feito às" (secundário).
+- Conteúdo fictício que mantém subtotal R$ 73,90 e total R$ 86,90: Hambúrguer artesanal R$ 34,00 (1x Bacon extra R$ 4,00; Obs.: sem cebola) · Batata frita média R$ 13,00 (1x Cheddar R$ 3,00) · Milkshake de chocolate R$ 19,90 (Obs.: sem chantilly).
+- Telas novas (clones, mesmo x/y): HP-04 `40009017:162983`, HP-05 `40009017:163896`. Os ids da seção 11 não existem mais. Nota da HP-04 com a regra dos itens.
+- A `linha · Total` tem borda superior e padding 8 que não vieram desta sessão: mantidos.
+- Checagem: 12 textos novos com style e cor ligada, 8 complementos com padding ligado. Versões `Multilojas · itens do pedido em pai e filhos · antes · 22/12/2026` e `· depois ·`.
+- Pegadinha: dentro do slot do drawer, mover nós e depois ler texto também quebra os proxies. Funcionou: clonar a tela, setar os textos antes de mover e criar os filhos com `createFrame`/`createText`.
