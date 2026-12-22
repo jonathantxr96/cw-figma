@@ -107,3 +107,10 @@ Pedido: "número do pedido · tempo / nome do cliente · moto ou pessoa (entrega
 Pedido do Jonathan: a tag de status no card não precisa existir, porque a coluna já diz o status.
 - As 27 instâncias `Table 2/Status` dos cards (HP-03 `40009017:159280`, HP-04 `40009017:160217`, HP-05 `40009017:161328`) foram removidas; o frame ficou `preço e cozinha · bloco`. Mantidos: o resumo por status na barra e a faixa de status do drawer. Ids das telas não mudaram.
 - Nota da HP-03 atualizada. Versões `Multilojas · card sem tag de status · antes · 22/12/2026` e `· depois ·`.
+
+## 11 · Drawer em altura total com o scrim do dialog (22/12/2026)
+Pedido do Jonathan: o drawer abre ocupando a lateral toda, com o efeito blur do dialog do DS Chef.
+- HP-04 `40009017:160217` e HP-05 `40009017:161328`: instância de `Modal/Scrim` do DS Chef (key `f21b47bdb960633f0be3ea11db1749f51e85f26f`; fill `scrim/default`, BACKGROUND_BLUR `scrim/blur`) ABSOLUTE cobrindo a tela inteira; o drawer saiu da `área · pedidos e detalhe` e virou filho ABSOLUTE da tela, 380 × altura da tela, encostado na direita (constraints MAX e STRETCH), ⇄ Body com grow para o rodapé ficar embaixo, cantos da direita em 0, sombra `elevation/level-3` mantida. `minHeight` da área zerado.
+- HP-04 renomeada "... aberto no drawer em altura total, sobre o scrim"; notas da HP-04 e da HP-05 atualizadas (fechar o drawer ou clicar no scrim volta para a HP-03).
+- Auditoria: 0 texto sem style, 0 cor sem token, 0 espaçamento solto fora o `paddingLeft 244` do topo, 4 de 4 telas com modo. Versões `Multilojas · drawer em altura total com scrim · antes · 22/12/2026` e `· depois ·`.
+- A section estava com 5520 de largura na hora (mexida no arquivo); mantida.
