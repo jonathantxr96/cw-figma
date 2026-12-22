@@ -77,3 +77,13 @@ Erros desta etapa (não repetir):
 - `layoutMode` de SLOT não muda: para empilhar itens num ⇄ Body horizontal, pôr um frame vertical dentro.
 - `Card/Base` tem `maxWidth 1200` e `minWidth 240`: zerar na instância ao passar a tela para 1920 ou ao estreitar colunas.
 - Busca ampla com `findAll` em várias páginas travou o plugin por minutos: buscar numa página de cada vez.
+
+## 7 · Telas em 1280 e drawer por cima (22/12/2026)
+Pedido do Jonathan: "A largura dos frames é 1280". As telas e as notas voltaram para 1280 com passo de 1360 (a seção 6 dizia 1920: superado).
+- Em 1280, quatro colunas + drawer de 380 deixavam colunas de ~140. Pergunta com 3 opções; o Jonathan escolheu **drawer por cima** (a opção 3 da ML-04d).
+- HP-04 e HP-05: drawer `layoutPositioning ABSOLUTE` à direita da `área · pedidos e detalhe`, por cima de Esperando retirada e Entregue, sombra DROP_SHADOW ligada a `elevation/level-3/color`, `/y` e `/blur` (coleção `effect`, importadas por chave). As 4 colunas ficam com 239, iguais às da HP-03. `minHeight` da área = altura do drawer.
+- Cards (HP-03 a HP-05): `valor e loja` em FILL com wrap (a marca desce para a linha de baixo quando não cabe), vão de linha ligado ao mesmo token do vão.
+- Notas da HP-03 e da HP-04 reescritas (sai a frase do 1920; HP-04 descreve o drawer por cima).
+- **HP-01 (`40009005:139952`) e `notas · HP-01` (`40009005:149872`) foram apagadas no arquivo durante a sessão**, fora dos meus scripts. Tratado como decisão do Jonathan: não recriadas, e as outras telas não foram movidas (sobra um vão de 1360 à esquerda da section).
+- Section `40009005:139951`: 6880 × 1580. Auditoria: 0 texto sem style, 0 cor sem token, 0 espaçamento solto fora o `paddingLeft 244` do topo, 4 de 4 telas com modo explícito.
+- Versões `Multilojas · happy path em 1280 · antes · 22/12/2026` e `· depois ·`.
