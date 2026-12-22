@@ -94,3 +94,11 @@ Pedido do Jonathan (com print do gestor do iFood): num card de KDS, cozinha ou d
 - Telas novas (clones que substituem as anteriores, mesmo x/y): HP-03 `40009017:153059`, HP-04 `40009017:153981`, HP-05 `40009017:155077`. Os ids `40009005:148691`, `146519` e `147605` não existem mais. Nota da HP-03 (`40009005:149892`) reescrita com a hierarquia.
 - Auditoria: 0 texto sem style, 0 cor sem token, 54 textos de card com style e cor ligada, 0 espaçamento solto fora o `paddingLeft 244` do topo, 4 de 4 telas com modo explícito. Versões `Multilojas · card de pedido com número em destaque · antes · 22/12/2026` e `· depois ·`.
 - Pegadinha (de novo): depois de mexer na estrutura de um card aninhado no slot de outra instância, os textos dele ficam inacessíveis nas chamadas seguintes (`get_characters` falha). Solução que funcionou: clonar a tela inteira e terminar o trabalho na cópia, no mesmo execute; depois apagar a original. Texto novo dentro desses cards: `figma.createText()`, não `clone()`.
+
+## 9 · Prioridade do card definida pelo Jonathan (22/12/2026)
+Pedido: "número do pedido · tempo / nome do cliente · moto ou pessoa (entrega ou retirada) / preço / cozinha".
+- `linha` do card: `número e tempo` (número em `heading/Page Title` à esquerda, tempo à direita) · `cliente e tipo` (cliente secundário à esquerda, Motorcycle ou PersonSimpleWalk à direita) · `valor, loja e status` com `preço e cozinha` empilhados (preço, depois a cozinha = a marca do pedido com Storefront) e o status embaixo (mantido: não foi pedido para sair).
+- Leitura assumida: "cozinha" é a linha da marca do pedido (dark kitchen), sem texto novo.
+- Telas novas (clones, mesmo x/y): HP-03 `40009017:159280`, HP-04 `40009017:160217`, HP-05 `40009017:161328`. Os ids da seção 8 não existem mais. Nota da HP-03 reescrita.
+- Pegadinha: clonar a tela depois de mudar a estrutura do card perdeu as instâncias `Table 2/Status` dos cards. Recriadas por `createInstance()` do main do status da barra de resumo, com Type e label por coluna.
+- Auditoria: 0 texto sem style, 0 cor sem token, 0 vão solto nos cards, 0 espaçamento solto fora o `paddingLeft 244` do topo, 4 de 4 telas com modo. Versões `Multilojas · card de pedido · número e tempo, cliente e tipo · antes · 22/12/2026` e `· depois ·`.
