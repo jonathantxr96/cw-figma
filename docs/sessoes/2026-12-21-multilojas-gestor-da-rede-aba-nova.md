@@ -123,3 +123,9 @@ Pedido do Jonathan: os itens do pedido indentados em estrutura de pai e filhos. 
 - A `linha · Total` tem borda superior e padding 8 que não vieram desta sessão: mantidos.
 - Checagem: 12 textos novos com style e cor ligada, 8 complementos com padding ligado. Versões `Multilojas · itens do pedido em pai e filhos · antes · 22/12/2026` e `· depois ·`.
 - Pegadinha: dentro do slot do drawer, mover nós e depois ler texto também quebra os proxies. Funcionou: clonar a tela, setar os textos antes de mover e criar os filhos com `createFrame`/`createText`.
+
+## 13 · Cartão do grupo no menu lateral (22/12/2026)
+Pedido do Jonathan: ajeitar o `Cartão da loja` (texto estourando e seta para fora do cartão) e replicar em todas as telas.
+- HP-02 `40009005:140198`, HP-03 `40009017:159280`, HP-04 `40009017:162983`, HP-05 `40009017:163896`: `Identificação` e `Nome` em FILL, centro vertical, textos com 1 linha e reticências (`textTruncation ENDING`, `maxLines 1`), seta de volta dentro do cartão, padding vertical ligado a `spacing/inset-sm-plus` (era 0). Cartão 216 × 66.
+- Texto encurtado para caber: "Sabor da Serra" / "Grupo · 4 marcas" (antes "Grupo Sabor da Serra" / "Painel do grupo · 4 marcas").
+- Versão `Multilojas · cartão do grupo no menu ajustado · depois · 22/12/2026` (sem versão "antes": passe pequeno).
