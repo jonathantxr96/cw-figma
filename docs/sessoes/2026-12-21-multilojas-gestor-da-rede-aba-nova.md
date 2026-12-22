@@ -102,3 +102,8 @@ Pedido: "número do pedido · tempo / nome do cliente · moto ou pessoa (entrega
 - Telas novas (clones, mesmo x/y): HP-03 `40009017:159280`, HP-04 `40009017:160217`, HP-05 `40009017:161328`. Os ids da seção 8 não existem mais. Nota da HP-03 reescrita.
 - Pegadinha: clonar a tela depois de mudar a estrutura do card perdeu as instâncias `Table 2/Status` dos cards. Recriadas por `createInstance()` do main do status da barra de resumo, com Type e label por coluna.
 - Auditoria: 0 texto sem style, 0 cor sem token, 0 vão solto nos cards, 0 espaçamento solto fora o `paddingLeft 244` do topo, 4 de 4 telas com modo. Versões `Multilojas · card de pedido · número e tempo, cliente e tipo · antes · 22/12/2026` e `· depois ·`.
+
+## 10 · Card sem tag de status (22/12/2026)
+Pedido do Jonathan: a tag de status no card não precisa existir, porque a coluna já diz o status.
+- As 27 instâncias `Table 2/Status` dos cards (HP-03 `40009017:159280`, HP-04 `40009017:160217`, HP-05 `40009017:161328`) foram removidas; o frame ficou `preço e cozinha · bloco`. Mantidos: o resumo por status na barra e a faixa de status do drawer. Ids das telas não mudaram.
+- Nota da HP-03 atualizada. Versões `Multilojas · card sem tag de status · antes · 22/12/2026` e `· depois ·`.
