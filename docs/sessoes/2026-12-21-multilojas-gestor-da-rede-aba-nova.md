@@ -144,3 +144,9 @@ Pedido do Jonathan: poder clicar e ir para o gestor de pedidos onde estão os at
 - `card · Atrasados agora`: `❖ Show Action` do Card/Header ligado, Button Link XS "Ver no gestor" com seta. Cards da fileira em STRETCH (170) para ficarem com a mesma altura.
 - Nota da HP-02: o link abre Pedidos da rede com filtro de atrasados, todas as marcas e lojas. Estado filtrado não desenhado (pendência).
 - Versão `Multilojas · Atrasados agora com link para o gestor · depois · 22/12/2026`.
+
+## 16 · Atrasados agora com ícone em vez de link (22/12/2026)
+Pedido do Jonathan: o link "Ver no gestor" deixou o card feio; usar o ícone de ir para outra tela ao lado de "3 pedidos".
+- HP-02 agora é `40009017:198403` (card `40009017:198581`). `❖ Show Action` do Card/Header desligado de novo; `ArrowSquareOut` (Phosphor Outline Bold, 20) no frame `valor com alerta`, depois do valor, com a mesma cor do texto. Valor em `WIDTH_AND_HEIGHT` para o ícone não ser cortado. Cards voltaram a 134.
+- Jonathan dispensou a tela de Pedidos da rede filtrada por atrasados: não desenhar.
+- Nota da HP-02 atualizada. Versão `Multilojas · Atrasados agora com ícone para o gestor · depois · 22/12/2026`.
