@@ -129,3 +129,11 @@ Pedido do Jonathan: ajeitar o `Cartão da loja` (texto estourando e seta para fo
 - HP-02 `40009005:140198`, HP-03 `40009017:159280`, HP-04 `40009017:162983`, HP-05 `40009017:163896`: `Identificação` e `Nome` em FILL, centro vertical, textos com 1 linha e reticências (`textTruncation ENDING`, `maxLines 1`), seta de volta dentro do cartão, padding vertical ligado a `spacing/inset-sm-plus` (era 0). Cartão 216 × 66.
 - Texto encurtado para caber: "Sabor da Serra" / "Grupo · 4 marcas" (antes "Grupo Sabor da Serra" / "Painel do grupo · 4 marcas").
 - Versão `Multilojas · cartão do grupo no menu ajustado · depois · 22/12/2026` (sem versão "antes": passe pequeno).
+
+## 14 · Início com indicadores de operação (22/12/2026)
+Pedido do Jonathan: o gestor de dark kitchen ou franqueador quer, além do faturamento, ver a operação: tempo de preparo, tempo de entrega, se está no tempo ou atrasando.
+- HP-02 agora é `40009017:181561` (clone, mesmo x/y; `40009005:140198` não existe mais), renomeada "... Início · vendas e operação de hoje e ontem".
+- Nova fileira `operação · tempos e prazo` (4 cards Card/Base, FILL): Preparo médio hoje 18 min (Meta 20 min · ontem 19 min) · Entrega média hoje 33 min (Meta 40 min · ontem 35 min) · Pedidos no prazo 92% (160 de 174 · ontem 94%) · Atrasados agora 3 pedidos em vermelho com ícone Warning (Mais antigo há 31 min).
+- Nova tabela `tabela · tempos por marca` (clone da de vendas, só textos): Marca, Preparo, Entrega, No prazo, Atrasados agora. Dados fictícios coerentes com os 174 pedidos.
+- Nota da HP-02 com a regra e o aberto: metas de 20 e 40 min são exemplo; a validar com Produto se a meta é por loja ou por grupo e de onde conta o tempo de entrega.
+- Auditoria: 0 texto sem style, 0 cor sem token (147 textos do conteúdo), só o `paddingLeft 244` do topo, modo ok. Versões `Multilojas · Início com indicadores de operação · antes · 22/12/2026` e `· depois ·`.
