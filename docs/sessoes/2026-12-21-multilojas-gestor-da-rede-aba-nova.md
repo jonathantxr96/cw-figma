@@ -137,3 +137,10 @@ Pedido do Jonathan: o gestor de dark kitchen ou franqueador quer, além do fatur
 - Nova tabela `tabela · tempos por marca` (clone da de vendas, só textos): Marca, Preparo, Entrega, No prazo, Atrasados agora. Dados fictícios coerentes com os 174 pedidos.
 - Nota da HP-02 com a regra e o aberto: metas de 20 e 40 min são exemplo; a validar com Produto se a meta é por loja ou por grupo e de onde conta o tempo de entrega.
 - Auditoria: 0 texto sem style, 0 cor sem token (147 textos do conteúdo), só o `paddingLeft 244` do topo, modo ok. Versões `Multilojas · Início com indicadores de operação · antes · 22/12/2026` e `· depois ·`.
+
+## 15 · Atrasados agora leva ao gestor (22/12/2026)
+Pedido do Jonathan: poder clicar e ir para o gestor de pedidos onde estão os atrasados.
+- HP-02 agora é `40009017:196105` (clone; ids `40009017:181561` e `40009017:195145` não existem mais). A ordem que o Jonathan arrumou à mão (vendas, tabela de vendas, operação, tempos por marca) foi mantida.
+- `card · Atrasados agora`: `❖ Show Action` do Card/Header ligado, Button Link XS "Ver no gestor" com seta. Cards da fileira em STRETCH (170) para ficarem com a mesma altura.
+- Nota da HP-02: o link abre Pedidos da rede com filtro de atrasados, todas as marcas e lojas. Estado filtrado não desenhado (pendência).
+- Versão `Multilojas · Atrasados agora com link para o gestor · depois · 22/12/2026`.
